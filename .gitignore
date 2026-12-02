@@ -19,3 +19,4 @@ launcher.ini
 *_explored.dat
 *_log.txt
 !Play/games/*/Data/
+release/
