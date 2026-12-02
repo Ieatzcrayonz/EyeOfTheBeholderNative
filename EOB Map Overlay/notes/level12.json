@@ -1,0 +1,392 @@
+{
+ "level": 12,
+ "name": "Xanathar's Inner Sanctum",
+ "summary": "Opulent decor. Stone golems and Xanathar himself. Orb pedestals, invisibility traps, the spike trap at 49.",
+ "source": "Location numbers from the SSI clue book map (p.27); notes summarised in our own words.",
+ "notes": [
+  {
+   "n": "16",
+   "x": 1,
+   "y": 1,
+   "text": "Where the stone golem made at 17 appears."
+  },
+  {
+   "n": "17",
+   "x": 3,
+   "y": 2,
+   "text": "Three pedestals on the north wall, signed \"Stone for substance\", \"Potion for strength\", \"Sphere for animation\": a rock, a potion and an orb, then the north-wall button, make a stone golem at 16 - only if you want more fights and XP."
+  },
+  {
+   "n": "18",
+   "x": 6,
+   "y": 2,
+   "text": "This door opens only from the east."
+  },
+  {
+   "n": "19",
+   "x": 9,
+   "y": 2,
+   "text": "This room can only be entered from the south; its east and west doors open only from inside."
+  },
+  {
+   "n": "28B",
+   "x": 12,
+   "y": 2,
+   "text": "This door opens only from the other side."
+  },
+  {
+   "n": "28A",
+   "x": 13,
+   "y": 2,
+   "text": "Three Orbs of Power."
+  },
+  {
+   "n": "29",
+   "x": 14,
+   "y": 3,
+   "text": "Secret button on the south wall opens the south door."
+  },
+  {
+   "n": "22",
+   "x": 8,
+   "y": 4,
+   "text": "Pedestal: put an Orb of Power on it (see 20)."
+  },
+  {
+   "n": "20",
+   "x": 9,
+   "y": 4,
+   "text": "Pedestal with a large eye. Put an Orb of Power on the pedestals at 21 (east) and 22 (west): they and the eye vanish. An orb on 20 makes it vanish too."
+  },
+  {
+   "n": "21",
+   "x": 10,
+   "y": 4,
+   "text": "Pedestal: put an Orb of Power on it (see 20)."
+  },
+  {
+   "n": "23",
+   "x": 9,
+   "y": 7,
+   "text": "West-wall text: \"Room of the spheres.\""
+  },
+  {
+   "n": "8",
+   "x": 1,
+   "y": 10,
+   "text": "This door opens only from the other side."
+  },
+  {
+   "n": "7",
+   "x": 7,
+   "y": 10,
+   "text": "East-wall button opens the way north."
+  },
+  {
+   "n": "2",
+   "x": 13,
+   "y": 10,
+   "text": "A hole in the west wall that reeks of smoke."
+  },
+  {
+   "n": "6",
+   "x": 5,
+   "y": 11,
+   "text": "Plate shuts the east door. Four stone golems here - one carries a skull key."
+  },
+  {
+   "n": "5",
+   "x": 7,
+   "y": 11,
+   "text": "An ordinary door."
+  },
+  {
+   "n": "4",
+   "x": 11,
+   "y": 11,
+   "text": "West-wall sign: \"Turn back, no trespassing.\""
+  },
+  {
+   "n": "3",
+   "x": 13,
+   "y": 11,
+   "text": "Push the wall ornament: a hidden way opens west."
+  },
+  {
+   "n": "1",
+   "x": 15,
+   "y": 11,
+   "text": "West-wall portal, key = stone orb (blank brick): to level 11, location 19."
+  },
+  {
+   "n": "9",
+   "x": 4,
+   "y": 14,
+   "text": "East-wall button teleports you one square east, into the wall: step forward into the room with 12-15, or back."
+  },
+  {
+   "n": "12",
+   "x": 8,
+   "y": 14,
+   "text": "This door opens only with a skull key in the keyhole."
+  },
+  {
+   "n": "10",
+   "x": 4,
+   "y": 15,
+   "text": "East-wall button teleports you to 26."
+  },
+  {
+   "n": "13",
+   "x": 7,
+   "y": 15,
+   "text": "Plain ring and Potion of Healing on a pedestal. Walk straight over and take them and other items are stolen from the party for good - drop your own small items first."
+  },
+  {
+   "n": "30",
+   "x": 18,
+   "y": 1,
+   "text": "South-wall button opens the south door."
+  },
+  {
+   "n": "32",
+   "x": 24,
+   "y": 1,
+   "text": "South-wall keyhole: a skull key opens the south door, revealing a Wand of Magic Missiles."
+  },
+  {
+   "n": "34",
+   "x": 28,
+   "y": 1,
+   "text": "One of four turning shelves (34-37) that hand out four iron rations between them."
+  },
+  {
+   "n": "35",
+   "x": 30,
+   "y": 2,
+   "text": "One of four turning shelves (34-37) that hand out four iron rations between them."
+  },
+  {
+   "n": "43",
+   "x": 17,
+   "y": 3,
+   "text": "Two Potions of Invisibility."
+  },
+  {
+   "n": "31",
+   "x": 19,
+   "y": 3,
+   "text": "One stone golem."
+  },
+  {
+   "n": "37",
+   "x": 27,
+   "y": 3,
+   "text": "One of four turning shelves (34-37) that hand out four iron rations between them."
+  },
+  {
+   "n": "33",
+   "x": 22,
+   "y": 4,
+   "text": "North-wall keyhole: a skull key opens the north door and reveals a Wand of Magic Missiles."
+  },
+  {
+   "n": "36",
+   "x": 29,
+   "y": 4,
+   "text": "One of four turning shelves (34-37) that hand out four iron rations between them."
+  },
+  {
+   "n": "42",
+   "x": 17,
+   "y": 5,
+   "text": "Secret button on the west wall opens the alcove to the north."
+  },
+  {
+   "n": "44",
+   "x": 29,
+   "y": 6,
+   "text": "Hole in the north wall that reeks of smoke - it launches Fireballs south."
+  },
+  {
+   "n": "38",
+   "x": 21,
+   "y": 7,
+   "text": "One of the plates 38-41: stepping on it shuts every door of this room."
+  },
+  {
+   "n": "39",
+   "x": 22,
+   "y": 7,
+   "text": "One of the plates 38-41: stepping on it shuts every door of this room."
+  },
+  {
+   "n": "45",
+   "x": 29,
+   "y": 7,
+   "text": "Xanathar lives here - BEWARE! Best way: the Wand of Silvias (from the dwarves, once their king is revived) to push him into his spike trap at 49."
+  },
+  {
+   "n": "40",
+   "x": 21,
+   "y": 8,
+   "text": "One of the plates 38-41: stepping on it shuts every door of this room."
+  },
+  {
+   "n": "41",
+   "x": 22,
+   "y": 8,
+   "text": "One of the plates 38-41: stepping on it shuts every door of this room."
+  },
+  {
+   "n": "46",
+   "x": 29,
+   "y": 9,
+   "text": "Light-beam projectors east and west: breaking the hidden beam while visible fires a Fireball from 44. Safe if every character is invisible."
+  },
+  {
+   "n": "52",
+   "x": 27,
+   "y": 10,
+   "text": "East-wall button makes a north-wall shelf with a Potion of Speed."
+  },
+  {
+   "n": "24",
+   "x": 19,
+   "y": 11,
+   "text": "Plate shuts the east door. Opening it shows an east-wall button that makes a Wand of Fireballs in a shelf in the south alcove."
+  },
+  {
+   "n": "50",
+   "x": 24,
+   "y": 11,
+   "text": "Plate shuts the east door."
+  },
+  {
+   "n": "51",
+   "x": 26,
+   "y": 11,
+   "text": "Plate shuts the west door."
+  },
+  {
+   "n": "53",
+   "x": 27,
+   "y": 11,
+   "text": "East-wall button fires two Fireballs from holes west of 52 and 54 - they fly one square, then turn to hit you here."
+  },
+  {
+   "n": "54",
+   "x": 27,
+   "y": 12,
+   "text": "East-wall button makes a south-wall shelf with an Orb of Power."
+  },
+  {
+   "n": "25",
+   "x": 20,
+   "y": 14,
+   "text": "East-wall button teleports you to 9."
+  },
+  {
+   "n": "55",
+   "x": 25,
+   "y": 14,
+   "text": "East-wall button teleports you to 9."
+  },
+  {
+   "n": "26",
+   "x": 20,
+   "y": 15,
+   "text": "East-wall button teleports you one square east, into the wall: step forward into the room with 55-57, or back."
+  },
+  {
+   "n": "56",
+   "x": 25,
+   "y": 15,
+   "text": "East-wall button teleports you to 26."
+  },
+  {
+   "n": "11",
+   "x": 4,
+   "y": 16,
+   "text": "East-wall button teleports you to 57."
+  },
+  {
+   "n": "14",
+   "x": 7,
+   "y": 16,
+   "text": "A skull key."
+  },
+  {
+   "n": "15",
+   "x": 7,
+   "y": 17,
+   "text": "Plain necklace and Potion of Healing on a pedestal - same trap as 13."
+  },
+  {
+   "n": "58",
+   "x": 10,
+   "y": 21,
+   "text": "Pedestals with large eyes either side: unless everyone is invisible they release 3 stone golem guards from the south."
+  },
+  {
+   "n": "60",
+   "x": 9,
+   "y": 22,
+   "text": "Potion of Vitality and Potion of Invisibility."
+  },
+  {
+   "n": "59",
+   "x": 11,
+   "y": 22,
+   "text": "Potion of Vitality and Potion of Invisibility."
+  },
+  {
+   "n": "G",
+   "x": 10,
+   "y": 23,
+   "text": "Stone golem guard (released by the eyes at 58)."
+  },
+  {
+   "n": "G",
+   "x": 10,
+   "y": 24,
+   "text": "Stone golem guard (released by the eyes at 58)."
+  },
+  {
+   "n": "G",
+   "x": 10,
+   "y": 25,
+   "text": "Stone golem guard (released by the eyes at 58)."
+  },
+  {
+   "n": "27",
+   "x": 20,
+   "y": 16,
+   "text": "East-wall button teleports you to 57."
+  },
+  {
+   "n": "57",
+   "x": 25,
+   "y": 16,
+   "text": "East-wall button teleports you one square east, into the wall: you see into the room with 47-49 but must step back."
+  },
+  {
+   "n": "48",
+   "x": 27,
+   "y": 16,
+   "text": "A large eye on the pedestal."
+  },
+  {
+   "n": "47",
+   "x": 29,
+   "y": 16,
+   "text": "A large eye on the pedestal."
+  },
+  {
+   "n": "49",
+   "x": 28,
+   "y": 17,
+   "text": "Light-beam projectors east and west: break the beam while visible and spikes fire at the party - go in with everyone invisible. South shelf: copies of all seven stone portal keys."
+  }
+ ]
+}

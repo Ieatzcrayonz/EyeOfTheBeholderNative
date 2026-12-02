@@ -1,0 +1,104 @@
+{
+ "level": 4,
+ "name": "Forest Area",
+ "summary": "The small forest around Temple Darkmoon. Wolves and dire wolves roam.",
+ "source": "Location numbers from the SSI clue book map (p.14); notes summarised in our own words. Coordinates matched to the game data.",
+ "notes": [
+  {
+   "n": "X",
+   "x": 11,
+   "y": 5,
+   "text": "Start."
+  },
+  {
+   "n": "1",
+   "x": 13,
+   "y": 6,
+   "text": "A rock."
+  },
+  {
+   "n": "1",
+   "x": 10,
+   "y": 12,
+   "text": "A rock."
+  },
+  {
+   "n": "1",
+   "x": 17,
+   "y": 12,
+   "text": "A rock."
+  },
+  {
+   "n": "1",
+   "x": 21,
+   "y": 11,
+   "text": "A rock."
+  },
+  {
+   "n": "2",
+   "x": 12,
+   "y": 11,
+   "text": "An old woman may be here. Ask about the temple and she leads you to the entrance; attack her and you find a scroll tying her to the temple."
+  },
+  {
+   "n": "2",
+   "x": 19,
+   "y": 10,
+   "text": "An old woman may be here (see the other 2)."
+  },
+  {
+   "n": "3",
+   "x": 17,
+   "y": 13,
+   "text": "A rusted dagger."
+  },
+  {
+   "n": "4",
+   "x": 17,
+   "y": 15,
+   "text": "The trees to the south are an illusion: walk through to stairs down to sublevel 1 (location 5)."
+  },
+  {
+   "n": "8",
+   "x": 23,
+   "y": 9,
+   "text": "Two arrows."
+  },
+  {
+   "n": "9",
+   "x": 17,
+   "y": 4,
+   "text": "Shallow grave: dig it up for a few femurs or skulls."
+  },
+  {
+   "n": "9",
+   "x": 19,
+   "y": 4,
+   "text": "Shallow grave: dig it up for a few femurs or skulls."
+  },
+  {
+   "n": "9",
+   "x": 16,
+   "y": 6,
+   "text": "Shallow grave: dig it up for a few femurs or skulls."
+  },
+  {
+   "n": "9",
+   "x": 21,
+   "y": 6,
+   "text": "Shallow grave: dig it up for a few femurs or skulls."
+  },
+  {
+   "n": "9",
+   "x": 20,
+   "y": 7,
+   "text": "Shallow grave: dig it up for a few femurs or skulls."
+  },
+  {
+   "n": "10",
+   "x": 15,
+   "y": 11,
+   "text": "Entrance to Temple Darkmoon (the gap in the trees to the north)."
+  }
+ ]
+}

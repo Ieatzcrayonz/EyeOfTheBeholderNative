@@ -1,0 +1,434 @@
+{
+ "level": 9,
+ "name": "Silver Tower Level 3",
+ "summary": "Glossy carved stone. Beholders and will o'wisps. Gets you the Mark of Darkmoon and the crystal hammer.",
+ "source": "Location numbers from the SSI clue book map (p.39); notes summarised in our own words. Coordinates matched to the game data.",
+ "notes": [
+  {
+   "n": "1",
+   "x": 2,
+   "y": 4,
+   "text": "Stairs east down to silver tower level 2, location 49."
+  },
+  {
+   "n": "2",
+   "x": 3,
+   "y": 2,
+   "text": "Stairs east up to location 3."
+  },
+  {
+   "n": "3",
+   "x": 5,
+   "y": 8,
+   "text": "Stairs west down to location 2. Plaque on the north wall: four keys and one door."
+  },
+  {
+   "n": "4A",
+   "x": 9,
+   "y": 8,
+   "text": "Teleporter with a random destination. Keep hopping between 4B, 4C, 4D and 4F to collect the four darkmoon keys."
+  },
+  {
+   "n": "4B",
+   "x": 8,
+   "y": 3,
+   "text": "Teleporter with a random destination. Keep hopping between 4B, 4C, 4D and 4F to collect the four darkmoon keys."
+  },
+  {
+   "n": "4C",
+   "x": 8,
+   "y": 13,
+   "text": "Teleporter with a random destination. Keep hopping between 4B, 4C, 4D and 4F to collect the four darkmoon keys."
+  },
+  {
+   "n": "4D",
+   "x": 12,
+   "y": 3,
+   "text": "Teleporter with a random destination. Keep hopping between 4B, 4C, 4D and 4F to collect the four darkmoon keys."
+  },
+  {
+   "n": "4E",
+   "x": 11,
+   "y": 8,
+   "text": "Teleporter with a random destination. Keep hopping between 4B, 4C, 4D and 4F to collect the four darkmoon keys."
+  },
+  {
+   "n": "4F",
+   "x": 12,
+   "y": 13,
+   "text": "Teleporter with a random destination. Keep hopping between 4B, 4C, 4D and 4F to collect the four darkmoon keys."
+  },
+  {
+   "n": "5",
+   "x": 6,
+   "y": 3,
+   "text": "A hand-shaped shelf at the end of the corridor holds a darkmoon key."
+  },
+  {
+   "n": "5",
+   "x": 14,
+   "y": 2,
+   "text": "A hand-shaped shelf at the end of the corridor holds a darkmoon key."
+  },
+  {
+   "n": "5",
+   "x": 6,
+   "y": 13,
+   "text": "A hand-shaped shelf at the end of the corridor holds a darkmoon key."
+  },
+  {
+   "n": "5",
+   "x": 14,
+   "y": 14,
+   "text": "A hand-shaped shelf at the end of the corridor holds a darkmoon key."
+  },
+  {
+   "n": "6",
+   "x": 11,
+   "y": 7,
+   "text": "Darkmoon lock: darkmoon key opens the east door."
+  },
+  {
+   "n": "6",
+   "x": 12,
+   "y": 7,
+   "text": "Darkmoon lock: darkmoon key opens the east door."
+  },
+  {
+   "n": "6",
+   "x": 11,
+   "y": 9,
+   "text": "Darkmoon lock: darkmoon key opens the east door."
+  },
+  {
+   "n": "6",
+   "x": 12,
+   "y": 9,
+   "text": "Darkmoon lock: darkmoon key opens the east door."
+  },
+  {
+   "n": "7",
+   "x": 20,
+   "y": 6,
+   "text": "A beholder lies in wait. A femur here; it drops another."
+  },
+  {
+   "n": "8",
+   "x": 18,
+   "y": 8,
+   "text": "The south door opens and a beholder attacks."
+  },
+  {
+   "n": "9",
+   "x": 18,
+   "y": 10,
+   "text": "Secret button low on the south wall: an alcove with three potions of healing. The wall south of here is an illusion (see 15)."
+  },
+  {
+   "n": "10",
+   "x": 22,
+   "y": 9,
+   "text": "A beholder guards the corridor."
+  },
+  {
+   "n": "11",
+   "x": 29,
+   "y": 17,
+   "text": "Plaque on the north wall: a shelter from all, meditate freely."
+  },
+  {
+   "n": "12A",
+   "x": 25,
+   "y": 23,
+   "text": "A will o'wisp lures you here. Hit it and it backs off to 12B, then round to 12C - but 12B has a pressure plate and a scorching fireball hole."
+  },
+  {
+   "n": "12A",
+   "x": 28,
+   "y": 23,
+   "text": "A will o'wisp lures you here (see the other 12A)."
+  },
+  {
+   "n": "12B",
+   "x": 25,
+   "y": 24,
+   "text": "Pressure plate and fireball hole (see 12A)."
+  },
+  {
+   "n": "12B",
+   "x": 28,
+   "y": 24,
+   "text": "Pressure plate and fireball hole (see 12A)."
+  },
+  {
+   "n": "12C",
+   "x": 26,
+   "y": 24,
+   "text": "The will o'wisp makes its stand here."
+  },
+  {
+   "n": "12C",
+   "x": 27,
+   "y": 24,
+   "text": "The will o'wisp makes its stand here."
+  },
+  {
+   "n": "13a",
+   "x": 24,
+   "y": 17,
+   "text": "Plaque on the west wall: the alcove is safe - rest and prepare."
+  },
+  {
+   "n": "13b",
+   "x": 24,
+   "y": 18,
+   "text": "Button in the west wall: opens the way to 16A-16C."
+  },
+  {
+   "n": "14",
+   "x": 22,
+   "y": 12,
+   "text": "A dagger and a femur."
+  },
+  {
+   "n": "15",
+   "x": 18,
+   "y": 13,
+   "text": "The north wall is an illusion, passable both ways."
+  },
+  {
+   "n": "16",
+   "x": 18,
+   "y": 18,
+   "text": "Illusionary and moving walls (16A-16C). At first the 16A walls are fixed and the 16C walls move; the button at 16B swaps that."
+  },
+  {
+   "n": "16B",
+   "x": 14,
+   "y": 20,
+   "text": "Plaque on the north wall: in case of emergency press button. The button is in the west wall - it swaps which walls move (16A/16C)."
+  },
+  {
+   "n": "17",
+   "x": 20,
+   "y": 26,
+   "text": "A beholder stuck in a pit in the ceiling. Help it and it attacks once free; attack it and it wriggles up. The button in the south wall lifts you up to 18 - where it waits if you attacked it."
+  },
+  {
+   "n": "18",
+   "x": 27,
+   "y": 6,
+   "text": "Button in the south wall takes you back down to 17. This pit doesn't drop you."
+  },
+  {
+   "n": "19",
+   "x": 22,
+   "y": 4,
+   "text": "A beholder guards this room."
+  },
+  {
+   "n": "20",
+   "x": 22,
+   "y": 3,
+   "text": "Two femurs and cursed bracers of protection -2."
+  },
+  {
+   "n": "21",
+   "x": 19,
+   "y": 3,
+   "text": "Leather boots, two daggers, a staff and a potion of healing."
+  },
+  {
+   "n": "22",
+   "x": 19,
+   "y": 4,
+   "text": "Shield +3, halberd +2 and the crystal hammer +2 \"Shieldbreaker\" - needed to bash the azure seal (temple level 2, location 42)."
+  },
+  {
+   "n": "23",
+   "x": 24,
+   "y": 0,
+   "text": "Two beholders. A femur, an iron ration and rotten food."
+  },
+  {
+   "n": "24",
+   "x": 26,
+   "y": 2,
+   "text": "A mace and a mage scroll of Fireball."
+  },
+  {
+   "n": "25",
+   "x": 28,
+   "y": 2,
+   "text": "A beholder. Short sword +2 and dragonskin armour +4."
+  },
+  {
+   "n": "26",
+   "x": 30,
+   "y": 0,
+   "text": "A beholder finishing a meal. A femur, a skull and a wand of dispel magic (7 charges)."
+  },
+  {
+   "n": "27",
+   "x": 13,
+   "y": 18,
+   "text": "A will o'wisp roams here."
+  },
+  {
+   "n": "28",
+   "x": 11,
+   "y": 18,
+   "text": "Plaque on the west wall: a test of vision, it may change without warning."
+  },
+  {
+   "n": "29A",
+   "x": 12,
+   "y": 21,
+   "text": "Pressure plate: puts up walls at 29B."
+  },
+  {
+   "n": "29B",
+   "x": 11,
+   "y": 19,
+   "text": "A wall appears here (29A)."
+  },
+  {
+   "n": "29B",
+   "x": 8,
+   "y": 20,
+   "text": "A wall appears here (29A)."
+  },
+  {
+   "n": "30",
+   "x": 3,
+   "y": 17,
+   "text": "Two will o'wisps guard this corridor."
+  },
+  {
+   "n": "31A",
+   "x": 6,
+   "y": 16,
+   "text": "Pressure plate: a wall goes up at 31B and the east wall at 31C goes."
+  },
+  {
+   "n": "31B",
+   "x": 7,
+   "y": 18,
+   "text": "A wall appears here (31A)."
+  },
+  {
+   "n": "31C",
+   "x": 8,
+   "y": 21,
+   "text": "The east wall vanishes (31A)."
+  },
+  {
+   "n": "32A",
+   "x": 0,
+   "y": 12,
+   "text": "Pressure plate: releases a will o'wisp at 32B."
+  },
+  {
+   "n": "32B",
+   "x": 1,
+   "y": 17,
+   "text": "A will o'wisp (32A)."
+  },
+  {
+   "n": "33A",
+   "x": 3,
+   "y": 24,
+   "text": "Invisible teleporter to 33B - you won't notice."
+  },
+  {
+   "n": "33B",
+   "x": 5,
+   "y": 24,
+   "text": "You arrive here from 33A."
+  },
+  {
+   "n": "34",
+   "x": 8,
+   "y": 26,
+   "text": "Spinner: turned 180 degrees - check the compass."
+  },
+  {
+   "n": "35A",
+   "x": 9,
+   "y": 27,
+   "text": "The south wall is an illusion; going through releases a will o'wisp at 35B."
+  },
+  {
+   "n": "35B",
+   "x": 12,
+   "y": 30,
+   "text": "Will o'wisp (35A)."
+  },
+  {
+   "n": "36A",
+   "x": 2,
+   "y": 31,
+   "text": "Invisible teleporter to 36B (walk into it; facing kept)."
+  },
+  {
+   "n": "36B",
+   "x": 6,
+   "y": 31,
+   "text": "Invisible teleporter back to 36A."
+  },
+  {
+   "n": "37A",
+   "x": 12,
+   "y": 24,
+   "text": "Pressure plate: a wall goes up at 37B and the north wall here opens."
+  },
+  {
+   "n": "37B",
+   "x": 0,
+   "y": 27,
+   "text": "A wall appears here (37A)."
+  },
+  {
+   "n": "38",
+   "x": 16,
+   "y": 25,
+   "text": "A beholder and a will o'wisp. Chain mail, rations and a ring of sustenance."
+  },
+  {
+   "n": "39",
+   "x": 17,
+   "y": 29,
+   "text": "Secret button on the east wall reveals a hidden passage."
+  },
+  {
+   "n": "40A",
+   "x": 24,
+   "y": 29,
+   "text": "SAVE FIRST. The apparition appears, then two beholders at 40B with disintegrate spells, and a wall at 40C."
+  },
+  {
+   "n": "40B",
+   "x": 26,
+   "y": 28,
+   "text": "Beholder (see 40A)."
+  },
+  {
+   "n": "40B",
+   "x": 26,
+   "y": 30,
+   "text": "Beholder (see 40A)."
+  },
+  {
+   "n": "40C",
+   "x": 19,
+   "y": 29,
+   "text": "A wall appears here (see 40A)."
+  },
+  {
+   "n": "41",
+   "x": 28,
+   "y": 29,
+   "text": "Pedestal with a hand imprint: the Mark of Darkmoon (needed at temple level 2, location 11). You pass out and wake on temple level 1, location 3."
+  }
+ ]
+}

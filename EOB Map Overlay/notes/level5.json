@@ -1,0 +1,614 @@
+{
+ "level": 5,
+ "name": "Dwarven Ruins and Camp",
+ "summary": "Fitted stone. Dwarves (maybe friendly) and giant spiders. Rune-marked illusory walls, teleporter maze A-O.",
+ "source": "Location numbers from the SSI clue book map (p.20); notes summarised in our own words.",
+ "notes": [
+  {
+   "n": "21",
+   "x": 1,
+   "y": 1,
+   "text": "Cleric scroll of Hold Person."
+  },
+  {
+   "n": "28",
+   "x": 14,
+   "y": 1,
+   "text": "Dwarvish rune of safe passage: the west wall here is an illusion (the runes mark the dwarves' maze of illusory walls)."
+  },
+  {
+   "n": "20",
+   "x": 1,
+   "y": 2,
+   "text": "Spider area."
+  },
+  {
+   "n": "29",
+   "x": 12,
+   "y": 3,
+   "text": "Three pits in the ceiling here, from level 4."
+  },
+  {
+   "n": "19",
+   "x": 2,
+   "y": 5,
+   "text": "Spider area."
+  },
+  {
+   "n": "24",
+   "x": 10,
+   "y": 5,
+   "text": "Portal on the north wall: the stone necklace is its key, to level 7, location 67."
+  },
+  {
+   "n": "26",
+   "x": 15,
+   "y": 5,
+   "text": "Stone necklace portal key on a shelf in the east wall."
+  },
+  {
+   "n": "67",
+   "x": 5,
+   "y": 6,
+   "text": "Cleric scroll of Aid."
+  },
+  {
+   "n": "25",
+   "x": 6,
+   "y": 6,
+   "text": "Mage scroll of Haste."
+  },
+  {
+   "n": "22",
+   "x": 8,
+   "y": 7,
+   "text": "Iron rations."
+  },
+  {
+   "n": "23",
+   "x": 10,
+   "y": 7,
+   "text": "Gargoyle decoration on the illusory north wall."
+  },
+  {
+   "n": "14",
+   "x": 6,
+   "y": 9,
+   "text": "Secret button on the west wall opens the west door."
+  },
+  {
+   "n": "15",
+   "x": 4,
+   "y": 10,
+   "text": "Dwarvish rune of safe passage: the west wall here is an illusion (the runes mark the dwarves' maze of illusory walls)."
+  },
+  {
+   "n": "13",
+   "x": 9,
+   "y": 10,
+   "text": "Door stuck part open - force it."
+  },
+  {
+   "n": "68",
+   "x": 12,
+   "y": 10,
+   "text": "Iron rations."
+  },
+  {
+   "n": "27",
+   "x": 15,
+   "y": 10,
+   "text": "Armun, leader of the dwarven camp: help the dwarves and get six rations and a stone medallion portal key. Dorhum, a dwarf fighter, asks to join (he seeks prince Keirgar)."
+  },
+  {
+   "n": "16",
+   "x": 2,
+   "y": 11,
+   "text": "Spider area."
+  },
+  {
+   "n": "18",
+   "x": 1,
+   "y": 12,
+   "text": "Button opens this door - only from this side."
+  },
+  {
+   "n": "17",
+   "x": 3,
+   "y": 12,
+   "text": "Stairs up to level 4, location 78."
+  },
+  {
+   "n": "12",
+   "x": 7,
+   "y": 12,
+   "text": "Iron rations."
+  },
+  {
+   "n": "31",
+   "x": 10,
+   "y": 13,
+   "text": "East-wall text \"Pantry\". A poison potion - do NOT drink it."
+  },
+  {
+   "n": "9",
+   "x": 1,
+   "y": 14,
+   "text": "The door can't be opened from this side - only from the north."
+  },
+  {
+   "n": "11",
+   "x": 6,
+   "y": 14,
+   "text": "Iron rations."
+  },
+  {
+   "n": "69",
+   "x": 2,
+   "y": 15,
+   "text": "Secret button on the east wall makes it vanish."
+  },
+  {
+   "n": "70",
+   "x": 5,
+   "y": 15,
+   "text": "Spider area. Mage scroll of Dispel Magic."
+  },
+  {
+   "n": "66",
+   "x": 26,
+   "y": 1,
+   "text": "Stairs down to level 6, location 2."
+  },
+  {
+   "n": "64",
+   "x": 21,
+   "y": 2,
+   "text": "A spear and iron rations."
+  },
+  {
+   "n": "80",
+   "x": 27,
+   "y": 2,
+   "text": "Door opened by the lever at 79."
+  },
+  {
+   "n": "63",
+   "x": 23,
+   "y": 3,
+   "text": "Dwarvish rune of safe passage: the north wall here is an illusion (the runes mark the dwarves' maze of illusory walls). West-wall text: \"You've made it this far. Good luck.\""
+  },
+  {
+   "n": "65",
+   "x": 19,
+   "y": 4,
+   "text": "Dwarvish rune of safe passage: the east wall here is an illusion (the runes mark the dwarves' maze of illusory walls)."
+  },
+  {
+   "n": "N",
+   "x": 24,
+   "y": 4,
+   "text": "Teleporter to teleporter G."
+  },
+  {
+   "n": "G",
+   "x": 25,
+   "y": 4,
+   "text": "Teleporter to 75."
+  },
+  {
+   "n": "75",
+   "x": 28,
+   "y": 4,
+   "text": "Arrival point of teleporter G. This door opens with the lever at 82."
+  },
+  {
+   "n": "E",
+   "x": 22,
+   "y": 5,
+   "text": "Teleporter to 74."
+  },
+  {
+   "n": "78",
+   "x": 23,
+   "y": 5,
+   "text": "Arrival point of teleporter M."
+  },
+  {
+   "n": "C",
+   "x": 24,
+   "y": 5,
+   "text": "Teleporter to 72."
+  },
+  {
+   "n": "30",
+   "x": 19,
+   "y": 6,
+   "text": "Dwarven cleric: heals the wounded and raises dead NPCs - bring any bones you found."
+  },
+  {
+   "n": "79",
+   "x": 21,
+   "y": 6,
+   "text": "Lever opens the door at 80."
+  },
+  {
+   "n": "D",
+   "x": 22,
+   "y": 6,
+   "text": "Teleporter to 73."
+  },
+  {
+   "n": "M",
+   "x": 23,
+   "y": 6,
+   "text": "Teleporter to 78."
+  },
+  {
+   "n": "82",
+   "x": 25,
+   "y": 6,
+   "text": "Lever opens the door at 75."
+  },
+  {
+   "n": "F",
+   "x": 26,
+   "y": 6,
+   "text": "Teleporter to 74."
+  },
+  {
+   "n": "81",
+   "x": 30,
+   "y": 6,
+   "text": "Door opened by the lever at 73."
+  },
+  {
+   "n": "74",
+   "x": 21,
+   "y": 7,
+   "text": "Arrival point of teleporters E and F."
+  },
+  {
+   "n": "L",
+   "x": 22,
+   "y": 7,
+   "text": "Teleporter to 77."
+  },
+  {
+   "n": "77",
+   "x": 23,
+   "y": 7,
+   "text": "Arrival point of teleporter L. East-wall text: \"Things are not always as they appear.\""
+  },
+  {
+   "n": "O",
+   "x": 26,
+   "y": 7,
+   "text": "Teleporter to teleporter F."
+  },
+  {
+   "n": "B",
+   "x": 21,
+   "y": 8,
+   "text": "Teleporter to 72."
+  },
+  {
+   "n": "76",
+   "x": 22,
+   "y": 8,
+   "text": "Arrival point of teleporter K."
+  },
+  {
+   "n": "K",
+   "x": 23,
+   "y": 8,
+   "text": "Teleporter to 76."
+  },
+  {
+   "n": "J",
+   "x": 24,
+   "y": 8,
+   "text": "Teleporter to teleporter K. A cleric scroll of Detect Magic out of reach."
+  },
+  {
+   "n": "73",
+   "x": 21,
+   "y": 9,
+   "text": "Arrival point of teleporter D; its lever opens the door at 81. (Label read from the scan; printed like a second 78.)"
+  },
+  {
+   "n": "A",
+   "x": 23,
+   "y": 9,
+   "text": "Teleporter to 72."
+  },
+  {
+   "n": "I",
+   "x": 24,
+   "y": 9,
+   "text": "Teleporter to teleporter A."
+  },
+  {
+   "n": "H",
+   "x": 25,
+   "y": 9,
+   "text": "Teleporter to 72."
+  },
+  {
+   "n": "72",
+   "x": 28,
+   "y": 9,
+   "text": "Arrival point of teleporters A, B, C (and H)."
+  },
+  {
+   "n": "83",
+   "x": 25,
+   "y": 10,
+   "text": "A plain long sword you can't reach."
+  },
+  {
+   "n": "62",
+   "x": 21,
+   "y": 11,
+   "text": "A rock."
+  },
+  {
+   "n": "61",
+   "x": 26,
+   "y": 12,
+   "text": "Dwarvish rune of safe passage: the west wall here is an illusion (the runes mark the dwarves' maze of illusory walls)."
+  },
+  {
+   "n": "38",
+   "x": 19,
+   "y": 14,
+   "text": "More dwarves here."
+  },
+  {
+   "n": "59",
+   "x": 22,
+   "y": 14,
+   "text": "Plate opens a pit to the north."
+  },
+  {
+   "n": "55",
+   "x": 23,
+   "y": 14,
+   "text": "Dwarvish rune of safe passage: the east wall here is an illusion (the runes mark the dwarves' maze of illusory walls)."
+  },
+  {
+   "n": "60",
+   "x": 30,
+   "y": 14,
+   "text": "Dwarvish rune of safe passage: the north wall here is an illusion (the runes mark the dwarves' maze of illusory walls). (label read from the scan; printed like an 80)"
+  },
+  {
+   "n": "53",
+   "x": 21,
+   "y": 15,
+   "text": "Spider area."
+  },
+  {
+   "n": "52",
+   "x": 22,
+   "y": 15,
+   "text": "Spider area."
+  },
+  {
+   "n": "7",
+   "x": 1,
+   "y": 16,
+   "text": "Spider area."
+  },
+  {
+   "n": "32",
+   "x": 7,
+   "y": 17,
+   "text": "These doors can't be opened from the north side."
+  },
+  {
+   "n": "32",
+   "x": 10,
+   "y": 17,
+   "text": "These doors can't be opened from the north side."
+  },
+  {
+   "n": "32",
+   "x": 13,
+   "y": 17,
+   "text": "These doors can't be opened from the north side."
+  },
+  {
+   "n": "8",
+   "x": 1,
+   "y": 19,
+   "text": "Illusory wall to the north."
+  },
+  {
+   "n": "10",
+   "x": 6,
+   "y": 19,
+   "text": "Gargoyle keyhole in the north wall: a dwarven key opens the door."
+  },
+  {
+   "n": "33",
+   "x": 9,
+   "y": 19,
+   "text": "Gargoyle keyhole, north wall: a dwarven key opens the north door."
+  },
+  {
+   "n": "34",
+   "x": 12,
+   "y": 19,
+   "text": "Gargoyle keyhole, north wall: a dwarven key opens the north door."
+  },
+  {
+   "n": "6",
+   "x": 6,
+   "y": 21,
+   "text": "Dwarvish rune of safe passage: the west wall here is an illusion (the runes mark the dwarves' maze of illusory walls)."
+  },
+  {
+   "n": "2",
+   "x": 9,
+   "y": 24,
+   "text": "Dwarvish rune of safe passage: the north wall here is an illusion (the runes mark the dwarves' maze of illusory walls)."
+  },
+  {
+   "n": "5",
+   "x": 4,
+   "y": 25,
+   "text": "Scale mail and a dwarven key."
+  },
+  {
+   "n": "1",
+   "x": 10,
+   "y": 24,
+   "text": "Steps east, up to level 4, location 67. (The book draws these one square lower than the game has them.)"
+  },
+  {
+   "n": "71",
+   "x": 3,
+   "y": 26,
+   "text": "Secret button on the south wall opens the way south."
+  },
+  {
+   "n": "43",
+   "x": 14,
+   "y": 28,
+   "text": "A key."
+  },
+  {
+   "n": "4",
+   "x": 6,
+   "y": 29,
+   "text": "Cleric scroll of Prayer."
+  },
+  {
+   "n": "3",
+   "x": 8,
+   "y": 30,
+   "text": "Dwarvish rune of safe passage: the west wall here is an illusion (the runes mark the dwarves' maze of illusory walls)."
+  },
+  {
+   "n": "54",
+   "x": 20,
+   "y": 16,
+   "text": "North-wall button makes the west wall vanish."
+  },
+  {
+   "n": "56",
+   "x": 25,
+   "y": 16,
+   "text": "A rock. The walls to the east are illusions."
+  },
+  {
+   "n": "58B",
+   "x": 27,
+   "y": 16,
+   "text": "North and west walls are illusions. A Wand of Frost."
+  },
+  {
+   "n": "51",
+   "x": 22,
+   "y": 17,
+   "text": "Spider area."
+  },
+  {
+   "n": "58A",
+   "x": 25,
+   "y": 17,
+   "text": "Arrival from 57."
+  },
+  {
+   "n": "57",
+   "x": 28,
+   "y": 17,
+   "text": "Teleports you to 58A turned around - watch the compass."
+  },
+  {
+   "n": "36",
+   "x": 18,
+   "y": 18,
+   "text": "Message: \"Please reset drain holes when finished.\""
+  },
+  {
+   "n": "37",
+   "x": 19,
+   "y": 18,
+   "text": "Gargoyle lever, arm up: pull it down to reset the drain holes - closes most pits on this level."
+  },
+  {
+   "n": "40",
+   "x": 20,
+   "y": 20,
+   "text": "South-wall text: \"Greed will be your downfall.\""
+  },
+  {
+   "n": "35",
+   "x": 16,
+   "y": 21,
+   "text": "Stairs down to level 6, location 1."
+  },
+  {
+   "n": "39",
+   "x": 19,
+   "y": 22,
+   "text": "Jewelled lever (up) on the west wall: pull it down to open the south door. In the maze beyond, pits open behind you - don't double back or get stuck in a dead end."
+  },
+  {
+   "n": "50",
+   "x": 28,
+   "y": 23,
+   "text": "Arrival from 49."
+  },
+  {
+   "n": "46",
+   "x": 28,
+   "y": 25,
+   "text": "A key."
+  },
+  {
+   "n": "41",
+   "x": 19,
+   "y": 26,
+   "text": "A -3 cursed sling, and a -3 cursed axe to the north-east."
+  },
+  {
+   "n": "42",
+   "x": 17,
+   "y": 27,
+   "text": "Teleporter: to just south of 37."
+  },
+  {
+   "n": "45",
+   "x": 22,
+   "y": 27,
+   "text": "Blue-gem ring of Feather Fall."
+  },
+  {
+   "n": "48",
+   "x": 25,
+   "y": 27,
+   "text": "South-wall keyhole: a key opens the east wall. Plate mail and a mage scroll of Invisibility 10'."
+  },
+  {
+   "n": "49",
+   "x": 26,
+   "y": 27,
+   "text": "Teleporter to 50."
+  },
+  {
+   "n": "47",
+   "x": 23,
+   "y": 28,
+   "text": "Ornate keyhole: a key opens the east door."
+  },
+  {
+   "n": "44",
+   "x": 19,
+   "y": 30,
+   "text": "Leather boots."
+  }
+ ]
+}

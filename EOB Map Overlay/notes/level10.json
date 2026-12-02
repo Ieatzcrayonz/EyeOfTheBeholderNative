@@ -1,0 +1,296 @@
+{
+ "level": 10,
+ "name": "Xanathar's Outer Sanctum, Mantis Hive",
+ "summary": "Mossy, slimy fitted stone. Mantis warriors. Prince Keirgar, the sliding block, the pit to level 11.",
+ "source": "Location numbers from the SSI clue book map (p.25); notes summarised in our own words.",
+ "notes": [
+  {
+   "n": "47",
+   "x": 1,
+   "y": 11,
+   "text": "Stairs up to level 9, location 76."
+  },
+  {
+   "n": "46",
+   "x": 4,
+   "y": 11,
+   "text": "An arrow."
+  },
+  {
+   "n": "40",
+   "x": 13,
+   "y": 11,
+   "text": "North-wall text: \"Jump.\" A Potion of Giant Strength."
+  },
+  {
+   "n": "41",
+   "x": 14,
+   "y": 11,
+   "text": "Pit down to level 11, location 1 - the only way to level 11."
+  },
+  {
+   "n": "42",
+   "x": 15,
+   "y": 11,
+   "text": "North-wall text: \"Jump.\" A Ring of Feather Fall."
+  },
+  {
+   "n": "36",
+   "x": 3,
+   "y": 12,
+   "text": "Remains of the ranger Tyrra (the dwarven cleric can raise him) and a skull key."
+  },
+  {
+   "n": "35",
+   "x": 6,
+   "y": 12,
+   "text": "Mantis warriors patrol."
+  },
+  {
+   "n": "38",
+   "x": 13,
+   "y": 14,
+   "text": "Push the west-wall lever twice: the block moves south, opening the room with 40, 41 and 42."
+  },
+  {
+   "n": "39",
+   "x": 15,
+   "y": 14,
+   "text": "Push the east-wall lever twice: the block moves north and opens the south corridor again."
+  },
+  {
+   "n": "34",
+   "x": 10,
+   "y": 15,
+   "text": "Three mantis warriors."
+  },
+  {
+   "n": "43",
+   "x": 19,
+   "y": 13,
+   "text": "Cleric scroll of Neutralize Poison."
+  },
+  {
+   "n": "28",
+   "x": 3,
+   "y": 16,
+   "text": "Ceiling pit from level 9, location 75."
+  },
+  {
+   "n": "27",
+   "x": 2,
+   "y": 17,
+   "text": "A mantis warrior in this room."
+  },
+  {
+   "n": "37",
+   "x": 14,
+   "y": 17,
+   "text": "Sliding block in the corridor north, moved by the levers at 37, 38 and 39. Push the south-wall lever twice: the block moves north, opening 38 and 39."
+  },
+  {
+   "n": "23",
+   "x": 7,
+   "y": 20,
+   "text": "North and south walls: \"Hive.\""
+  },
+  {
+   "n": "29",
+   "x": 1,
+   "y": 22,
+   "text": "If you came in at 33: put weapons on the plates at 29, 30 and 31 (\"slow\" them) to open the north door."
+  },
+  {
+   "n": "24",
+   "x": 9,
+   "y": 22,
+   "text": "Two mantis warriors guard here."
+  },
+  {
+   "n": "30",
+   "x": 1,
+   "y": 23,
+   "text": "Leave this plate alone unless you came in at 33."
+  },
+  {
+   "n": "25",
+   "x": 12,
+   "y": 23,
+   "text": "A mantis warrior."
+  },
+  {
+   "n": "31",
+   "x": 1,
+   "y": 24,
+   "text": "Leave this plate alone unless you came in at 33."
+  },
+  {
+   "n": "26",
+   "x": 15,
+   "y": 24,
+   "text": "An arrow."
+  },
+  {
+   "n": "32",
+   "x": 2,
+   "y": 26,
+   "text": "Wall text to the north: \"Slow yer weapons.\" A mantis warrior guards here."
+  },
+  {
+   "n": "33",
+   "x": 5,
+   "y": 26,
+   "text": "Stairs up to level 9, location 77."
+  },
+  {
+   "n": "14",
+   "x": 14,
+   "y": 27,
+   "text": "The west-wall button makes a mantis warrior appear behind you (east). A useless wand."
+  },
+  {
+   "n": "2",
+   "x": 2,
+   "y": 28,
+   "text": "A suit of plate mail."
+  },
+  {
+   "n": "1",
+   "x": 5,
+   "y": 28,
+   "text": "Stairs up to level 9, location 84."
+  },
+  {
+   "n": "3",
+   "x": 5,
+   "y": 30,
+   "text": "The hall between 3 and 4 is full of teleporters that bounce you around; the plate here switches off all the teleporters down the east wall. Easy way: see 4."
+  },
+  {
+   "n": "44",
+   "x": 27,
+   "y": 18,
+   "text": "Secret button on the west wall opens the way south."
+  },
+  {
+   "n": "18",
+   "x": 19,
+   "y": 19,
+   "text": "North-wall text: \"In case of fire...\""
+  },
+  {
+   "n": "19",
+   "x": 20,
+   "y": 19,
+   "text": "Opening this door shows a north-wall button - it sets off a Magic Missile trap."
+  },
+  {
+   "n": "20",
+   "x": 22,
+   "y": 19,
+   "text": "Opening this door shows a north-wall button - it hits the party with a Fireball."
+  },
+  {
+   "n": "21",
+   "x": 23,
+   "y": 19,
+   "text": "North-wall text: \"In case of flood...\""
+  },
+  {
+   "n": "22",
+   "x": 16,
+   "y": 20,
+   "text": "Two mantis warriors."
+  },
+  {
+   "n": "17",
+   "x": 20,
+   "y": 21,
+   "text": "South-wall keyhole: a skull key opens the south door."
+  },
+  {
+   "n": "45",
+   "x": 25,
+   "y": 22,
+   "text": "Mage scroll of Cone of Cold."
+  },
+  {
+   "n": "16",
+   "x": 21,
+   "y": 24,
+   "text": "East-wall text \"Welcome.\" A Magic Missile trap fires when you step here."
+  },
+  {
+   "n": "10",
+   "x": 25,
+   "y": 24,
+   "text": "Four mantis warrior guardians in the four eastern alcoves."
+  },
+  {
+   "n": "11",
+   "x": 26,
+   "y": 25,
+   "text": "A poison potion."
+  },
+  {
+   "n": "48",
+   "x": 21,
+   "y": 26,
+   "text": "Shindia, Xanathar's drow spy - choose \"Hear her out\" for more information."
+  },
+  {
+   "n": "7",
+   "x": 19,
+   "y": 27,
+   "text": "West-wall portal, key = stone sceptre (blank brick): one way to level 8, location 72."
+  },
+  {
+   "n": "9",
+   "x": 23,
+   "y": 27,
+   "text": "East-wall portal, key = stone ring (blank brick): to and from level 6, location 45."
+  },
+  {
+   "n": "12",
+   "x": 26,
+   "y": 27,
+   "text": "A Wand of Frost."
+  },
+  {
+   "n": "15",
+   "x": 17,
+   "y": 28,
+   "text": "Prince Keirgar - take him back to the dwarven camp on level 5."
+  },
+  {
+   "n": "6",
+   "x": 19,
+   "y": 28,
+   "text": "Cleric scrolls of Remove Paralysis and Flame Blade."
+  },
+  {
+   "n": "8",
+   "x": 23,
+   "y": 28,
+   "text": "Nothing here."
+  },
+  {
+   "n": "13",
+   "x": 26,
+   "y": 29,
+   "text": "Cleric scrolls of Cure Critical Wounds and Flame Blade."
+  },
+  {
+   "n": "4",
+   "x": 20,
+   "y": 30,
+   "text": "South-wall text: \"Proper sequence.\" To skip the hall: step into the first teleporter west of 4, turn around where you land, and step into the next one - you arrive at 3."
+  },
+  {
+   "n": "5",
+   "x": 21,
+   "y": 30,
+   "text": "South-wall text: \"Thirteen.\""
+  }
+ ]
+}

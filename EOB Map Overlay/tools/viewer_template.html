@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Eye of the Beholder — Level Maps</title>
+<style>
+  :root{
+    --bg:#0f1216; --panel:#171b21; --line:#262c35; --text:#d9dde3; --muted:#8a93a0;
+    --floor:#2b3440; --floor2:#303a47; --wall:#0b0d10; --grid:#222a33;
+    --door:#d9893b; --door-open:#7f6a4c; --stairs:#7cc4ff; --item:#f2c84b; --monster:#ff6b6b;
+    --event:#b48cff; --alcove:#3fd0b5; --switch:#f2e25b; --deco:#6c7787; --tele:#ff7ce0; --moving:#9aa7b8; --note:#ffffff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 system-ui,Segoe UI,sans-serif;display:flex;height:100vh;overflow:hidden}
+  aside{width:300px;flex:none;background:var(--panel);border-right:1px solid var(--line);padding:16px;overflow:auto}
+  main{flex:1;display:flex;align-items:center;justify-content:center;overflow:auto;padding:16px}
+  h1{font-size:15px;margin:0 0 2px;letter-spacing:.02em}
+  .sub{color:var(--muted);font-size:12px;margin-bottom:14px}
+  .levels{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin-bottom:16px}
+  .levels button{background:#20262e;border:1px solid var(--line);color:var(--text);border-radius:6px;padding:5px 0;cursor:pointer;font:inherit}
+  .levels button.on{background:#2f6fb0;border-color:#3f86d0}
+  h2{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:16px 0 6px}
+  label.layer{display:flex;align-items:center;gap:8px;padding:3px 0;cursor:pointer}
+  .sw{width:12px;height:12px;border-radius:3px;display:inline-block;flex:none}
+  .count{margin-left:auto;color:var(--muted);font-variant-numeric:tabular-nums}
+  #info{background:#11151a;border:1px solid var(--line);border-radius:8px;padding:10px;min-height:80px;font-size:13px}
+  #info .xy{color:var(--muted);font-variant-numeric:tabular-nums}
+  #info ul{margin:4px 0 0;padding-left:16px}
+  #info .q{color:#c9b8ff;font-style:italic}
+  svg{max-width:100%;max-height:100%;height:calc(100vh - 32px);width:auto}
+  .cell:hover{stroke:#fff;stroke-width:.06}
+  .note{margin:6px 0;padding:6px 8px;background:#1d232b;border-radius:6px}
+  .badge{display:inline-block;background:#fff;color:#111;font-weight:800;border-radius:9px;padding:0 6px;margin-right:6px;font-size:12px}
+  #lvname{color:var(--muted);font-size:12px;margin:-8px 0 8px}
+  .hint{color:var(--muted);font-size:12px;margin-top:10px}
+</style>
+</head>
+<body>
+<aside>
+  <h1>Eye of the Beholder</h1>
+  <div class="sub">Amiga · decoded from the game's own level files</div>
+  <div class="levels" id="levels"></div>
+  <div id="lvname"></div>
+  <h2>Layers</h2>
+  <div id="layers"></div>
+  <h2>Square</h2>
+  <div id="info">Hover or click a square.</div>
+  <div class="hint">North is up. Coordinates are the game's own (x, y), 0–31.</div>
+</aside>
+<main><svg id="map" xmlns="http://www.w3.org/2000/svg"></svg></main>
+<script>
+const LEVELS = /*__DATA__*/null;
+const NS = 'http://www.w3.org/2000/svg';
+const LAYERS = [
+  ['notes','Clue book notes','--note'], ['doors','Doors','--door'], ['stairs','Stairs','--stairs'], ['moving','Moving / illusionary walls','--moving'], ['items','Items','--item'],
+  ['monsters','Monsters','--monster'], ['features','Switches & features','--switch'],
+  ['alcoves','Alcoves','--alcove'], ['events','Event squares','--event'], ['deco','Decorations','--deco'],
+];
+const on = Object.fromEntries(LAYERS.map(l=>[l[0], l[0]!=='deco']));
+let cur = 0, pinned = null;
+const DIRS = ['N','E','S','W'];
+const QUAD = [[.3,.3],[.7,.3],[.3,.7],[.7,.7],[.5,.5]];
+const TRIG = {0x08:'party steps on', 0x10:'party leaves', 0x20:'item dropped', 0x40:'item picked up', 0x80:'monster/other'};
+
+function el(tag, attrs, parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e;}
+function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim();}
+
+function kindOf(L, v){ return (L.legend[v]||{kind:'unknown'}); }
+function isSolidFace(k){ return ['wall','decoration','wall feature','lever (up)','lever (down)','alcove','unknown'].includes(k.kind) || /^special/.test(k.kind) && !(k.flags&1); }
+function blockInfo(L, b){
+  const f = L.faces[b], ks = f.map(v=>kindOf(L,v));
+  const solid = ks.every(isSolidFace);
+  return {f, ks, solid};
+}
+function trigText(fl){
+  if(fl===0) return 'wall / door use';
+  return Object.entries(TRIG).filter(([b])=>fl&b).map(([,t])=>t).join(', ');
+}
+
+function render(){
+  const L = LEVELS[cur], svg = document.getElementById('map');
+  svg.innerHTML=''; svg.setAttribute('viewBox', `-0.6 -0.6 ${L.w+1.2} ${L.h+1.2}`);
+  const g = el('g',{},svg);
+  // index per block
+  const by = (arr, fn)=>{const m={};arr.forEach(o=>{const k=fn(o);(m[k]=m[k]||[]).push(o)});return m;};
+  const items = by(L.items, o=>o.block), mons = by(L.monsters, o=>o.y*32+o.x), trig = by(L.triggers, o=>o.y*32+o.x);
+  const moving = by(L.movingWalls||[], o=>o.y*32+o.x);
+  const notes = by((L.clue&&L.clue.notes)||[], o=>o.y*32+o.x);
+  L._idx = {items, mons, trig, moving, notes};
+  document.getElementById('lvname').textContent = L.clue ? `Level ${L.level} — ${L.clue.name}. ${L.clue.summary}` : `Level ${L.level} — no clue book notes yet.`;
+  const defs = el('defs',{},svg), pat = el('pattern',{id:'hatch',width:.25,height:.25,patternUnits:'userSpaceOnUse',patternTransform:'rotate(45)'},defs);
+  el('line',{x1:0,y1:0,x2:0,y2:.25,stroke:css('--moving'),'stroke-width':.08},pat);
+  el('rect',{x:-.6,y:-.6,width:L.w+1.2,height:L.h+1.2,fill:css('--wall')},g);
+  const deco = el('g',{},svg), marks = el('g',{},svg), hit = el('g',{},svg);
+  let counts = Object.fromEntries(LAYERS.map(l=>[l[0],0]));
+  for(let y=0;y<L.h;y++) for(let x=0;x<L.w;x++){
+    const b=y*32+x, B=blockInfo(L,b);
+    if(!B.solid){
+      el('rect',{x,y,width:1,height:1,fill:(x+y)%2?css('--floor'):css('--floor2')},g);
+    }
+    // faces
+    B.ks.forEach((k,d)=>{
+      const v=B.f[d];
+      const edge = [[x,y,x+1,y],[x+1,y,x+1,y+1],[x,y+1,x+1,y+1],[x,y,x,y+1]][d];
+      if(k.kind==='door' && !B.solid){
+        // door block: draw panel across the middle, perpendicular to travel
+        if(d===0||d===1){
+          const horiz = (d===0);
+          const open = k.state==='open';
+          counts.doors+= (d===0||d===1)?.5:0;
+          if(on.doors) el('line',{x1:horiz?x+.08:x+.5,y1:horiz?y+.5:y+.08,x2:horiz?x+.92:x+.5,y2:horiz?y+.5:y+.92,
+            stroke:open?css('--door-open'):css('--door'),'stroke-width':.16,'stroke-linecap':'round','stroke-dasharray':open?'.12 .1':'none'},marks);
+        }
+      }
+      if(B.solid && k.kind!=='wall'){
+        const n = [[0,-1],[1,0],[0,1],[-1,0]][d], nb=(y+n[1])*32+(x+n[0]);
+        if(x+n[0]<0||y+n[1]<0||x+n[0]>=L.w||y+n[1]>=L.h) return;
+        if(blockInfo(L,nb).solid) return;
+        let layer, color;
+        if(k.kind==='alcove'){layer='alcoves';color='--alcove';}
+        else if(k.kind==='decoration'){layer='deco';color='--deco';}
+        else {layer='features';color='--switch';}
+        counts[layer]++;
+        if(!on[layer]) return;
+        // marker on the face, inset slightly toward the open side
+        const cx=x+.5+n[0]*.42, cy=y+.5+n[1]*.42;
+        const along = (d%2===0);
+        el('rect',{x:along?cx-.28:cx-.07,y:along?cy-.07:cy-.28,width:along?.56:.14,height:along?.14:.56,rx:.04,fill:css(color)},marks);
+      }
+    });
+    if(moving[b]){
+      counts.moving++;
+      if(on.moving){
+        el('rect',{x:x+.06,y:y+.06,width:.88,height:.88,fill:'url(#hatch)',stroke:css('--moving'),'stroke-width':.05},marks);
+      }
+    }
+    const k0 = B.ks.find(k=>k.kind==='stairs');
+    if(k0){
+      counts.stairs++;
+      if(on.stairs){
+        el('rect',{x:x+.12,y:y+.12,width:.76,height:.76,rx:.1,fill:'none',stroke:css('--stairs'),'stroke-width':.07},marks);
+        for(let i=0;i<3;i++) el('line',{x1:x+.25,x2:x+.75,y1:y+.32+i*.18,y2:y+.32+i*.18,stroke:css('--stairs'),'stroke-width':.06},marks);
+        const t=el('text',{x:x+.5,y:y-.08,'font-size':.36,'text-anchor':'middle',fill:css('--stairs'),'font-weight':700},marks);
+        t.textContent = k0.dir==='up'?'▲ UP':'▼ DOWN';
+      }
+    }
+    const fd = B.ks.find(k=>k.kind==='floordeco'||k.kind==='teleporter');
+    if(fd && !B.solid){
+      const tele = fd.kind==='teleporter';
+      counts[tele?'features':'deco']++;
+      if(on[tele?'features':'deco']) el('circle',{cx:x+.5,cy:y+.5,r:.22,fill:'none',stroke:css(tele?'--tele':'--deco'),'stroke-width':.07,'stroke-dasharray':'.08 .06'},deco);
+    }
+    if(trig[b]){ counts.events++; if(on.events){
+      if(B.solid) el('circle',{cx:x+.5,cy:y+.5,r:.09,fill:css('--event')},deco);
+      else el('rect',{x:x+.04,y:y+.04,width:.92,height:.92,rx:.12,fill:'none',stroke:css('--event'),'stroke-width':.05,opacity:.9},deco);
+    }}
+    if(items[b]){
+      counts.items+=items[b].length;
+      if(on.items){
+        const qs={};items[b].forEach(it=>{const q=it.pos>4?4:it.pos;qs[q]=(qs[q]||0)+1;});
+        for(const q in qs){
+          let [qx,qy]=QUAD[q];
+          if(items[b][0].pos>4 && B.solid){ // in alcove: pull toward open side
+            const d=B.f.findIndex(v=>kindOf(L,v).kind==='alcove'); const n=[[0,-1],[1,0],[0,1],[-1,0]][d]||[0,0];
+            qx=.5+n[0]*.3; qy=.5+n[1]*.3;
+          }
+          el('circle',{cx:x+qx,cy:y+qy,r:.13,fill:css('--item'),stroke:'#000','stroke-width':.03},marks);
+          if(qs[q]>1){const t=el('text',{x:x+qx,y:y+qy+.07,'font-size':.18,'text-anchor':'middle',fill:'#000','font-weight':800},marks);t.textContent=qs[q];}
+        }
+      }
+    }
+    if(mons[b]){
+      counts.monsters+=mons[b].length;
+      if(on.monsters){
+        const qs={};mons[b].forEach(m=>{const q=m.pos>4?4:m.pos;qs[q]=(qs[q]||0)+1;});
+        for(const q in qs){const [qx,qy]=QUAD[q];const s=.15;
+          el('path',{d:`M${x+qx} ${y+qy-s}L${x+qx+s} ${y+qy}L${x+qx} ${y+qy+s}L${x+qx-s} ${y+qy}Z`,fill:css('--monster'),stroke:'#000','stroke-width':.03},marks);}
+      }
+    }
+    const r=el('rect',{x,y,width:1,height:1,fill:'transparent',class:'cell'},hit);
+    r.addEventListener('mouseenter',()=>{ if(pinned===null) showInfo(b); });
+    r.addEventListener('click',()=>{ pinned = pinned===b?null:b; showInfo(b); });
+  }
+  // clue book note badges (drawn above everything)
+  const nb = el('g',{},svg);
+  for(const b in notes){
+    counts.notes += notes[b].length;
+    if(!on.notes) continue;
+    const x=b%32, y=Math.floor(b/32), lab=notes[b].map(n=>n.n).join('/');
+    const w=Math.max(.6, .2+lab.length*.21);
+    el('rect',{x:x+.5-w/2,y:y-.26,width:w,height:.5,rx:.25,fill:'#fff',stroke:'#000','stroke-width':.03,'pointer-events':'none'},nb);
+    const t=el('text',{x:x+.5,y:y+.11,'font-size':.34,'text-anchor':'middle',fill:'#111','font-weight':800,'pointer-events':'none'},nb);
+    t.textContent=lab;
+  }
+  // grid ticks
+  for(let i=0;i<L.w;i+=4){const t=el('text',{x:i+.5,y:-.15,'font-size':.3,'text-anchor':'middle',fill:css('--muted')},svg);t.textContent=i;}
+  for(let i=0;i<L.h;i+=4){const t=el('text',{x:-.3,y:i+.6,'font-size':.3,'text-anchor':'middle',fill:css('--muted')},svg);t.textContent=i;}
+  if(pinned!==null) el('rect',{x:pinned%32,y:Math.floor(pinned/32),width:1,height:1,fill:'none',stroke:'#fff','stroke-width':.08},svg);
+  buildLayers(counts);
+}
+
+function showInfo(b){
+  const L=LEVELS[cur], x=b%32, y=Math.floor(b/32), B=blockInfo(L,b), I=L._idx;
+  let h=`<div class="xy">Level ${L.level} · square (${x}, ${y})${pinned===b?' · pinned':''}</div>`;
+  if(B.solid){
+    const feats=B.ks.map((k,d)=>k.kind!=='wall'?`${DIRS[d]} face: ${k.kind}`:null).filter(Boolean);
+    h+= `<b>Solid wall</b>` + (feats.length?`<ul>${feats.map(f=>`<li>${f}</li>`).join('')}</ul>`:'');
+  } else {
+    const k=B.ks.find(k=>k.kind!=='open'); h+=`<b>${k?(k.kind==='door'?`Door (${k.state})`:k.kind==='stairs'?`Stairs ${k.dir}`:k.kind):'Floor'}</b>`;
+  }
+  if(I.notes[b]) h+=I.notes[b].map(n=>`<div class="note"><span class="badge">${n.n}</span>${n.text}</div>`).join('');
+  if(I.moving[b]) h+=`<div>Moving or illusionary wall (changed by a level script)</div>`;
+  if(I.items[b]) h+=`<div>Items:<ul>${I.items[b].map(i=>`<li>${i.name}${i.pos===8?' (in alcove)':''}</li>`).join('')}</ul></div>`;
+  if(I.mons[b]) h+=`<div>Monsters:<ul>${I.mons[b].map(m=>`<li>${L.monsterTypes[m.type]||'type '+m.type}${m.carriesName?` — carries ${m.carriesName}`:''}</li>`).join('')}</ul></div>`;
+  if(I.trig[b]) h+=`<div>Event:<ul>${I.trig[b].map(t=>`<li>${trigText(t.flags)}${t.text.map(s=>`<div class="q">“${s}”</div>`).join('')}${(t.goto||[]).map(g=>`<div>→ leads to level ${g.level} (${g.x}, ${g.y})</div>`).join('')}</li>`).join('')}</ul></div>`;
+  document.getElementById('info').innerHTML=h;
+}
+
+function buildLayers(counts){
+  const box=document.getElementById('layers'); box.innerHTML='';
+  LAYERS.forEach(([id,name,c])=>{
+    const l=document.createElement('label'); l.className='layer';
+    l.innerHTML=`<input type="checkbox" ${on[id]?'checked':''}><span class="sw" style="background:var(${c})"></span>${name}<span class="count">${Math.round(counts[id])}</span>`;
+    l.querySelector('input').onchange=e=>{on[id]=e.target.checked;render();};
+    box.appendChild(l);
+  });
+}
+
+const lv=document.getElementById('levels');
+LEVELS.forEach((L,i)=>{const b=document.createElement('button');b.textContent=L.level;b.onclick=()=>{cur=i;pinned=null;document.querySelectorAll('.levels button').forEach((x,j)=>x.classList.toggle('on',j===i));render();document.getElementById('info').textContent='Hover or click a square.';};lv.appendChild(b);});
+/* eob1_maps.html#7 opens level 7 */
+const startLv = parseInt(location.hash.slice(1), 10);
+if (startLv >= 1 && startLv <= LEVELS.length) cur = startLv - 1;
+lv.children[cur].classList.add('on');
+render();
+</script>
+</body>
+</html>

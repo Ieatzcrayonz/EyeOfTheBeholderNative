@@ -1,0 +1,65 @@
+"""Silver Tower Level 3 (game level 9). Clue book p.38-41. Positions read with tools/matchmap.py,
+checked against the darkmoon-key shelves and the item piles (the overlay drifts one square
+in the top-right rooms 23-26, placed by their items)."""
+import json, os
+root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+TELE = "Teleporter with a random destination. Keep hopping between 4B, 4C, 4D and 4F to collect the four darkmoon keys."
+HAND = "A hand-shaped shelf at the end of the corridor holds a darkmoon key."
+LOCK = "Darkmoon lock: darkmoon key opens the east door."
+WALL16 = "Illusionary and moving walls (16A-16C). At first the 16A walls are fixed and the 16C walls move; the button at 16B swaps that."
+N = [
+    ("1", 2, 4, "Stairs east down to silver tower level 2, location 49."),
+    ("2", 3, 2, "Stairs east up to location 3."),
+    ("3", 5, 8, "Stairs west down to location 2. Plaque on the north wall: four keys and one door."),
+    ("4A", 9, 8, TELE), ("4B", 8, 3, TELE), ("4C", 8, 13, TELE), ("4D", 12, 3, TELE), ("4E", 11, 8, TELE), ("4F", 12, 13, TELE),
+    ("5", 6, 3, HAND), ("5", 14, 2, HAND), ("5", 6, 13, HAND), ("5", 14, 14, HAND),
+    ("6", 11, 7, LOCK), ("6", 12, 7, LOCK), ("6", 11, 9, LOCK), ("6", 12, 9, LOCK),
+    ("7", 20, 6, "A beholder lies in wait. A femur here; it drops another."),
+    ("8", 18, 8, "The south door opens and a beholder attacks."),
+    ("9", 18, 10, "Secret button low on the south wall: an alcove with three potions of healing. The wall south of here is an illusion (see 15)."),
+    ("10", 22, 9, "A beholder guards the corridor."),
+    ("11", 29, 17, "Plaque on the north wall: a shelter from all, meditate freely."),
+    ("12A", 25, 23, "A will o'wisp lures you here. Hit it and it backs off to 12B, then round to 12C - but 12B has a pressure plate and a scorching fireball hole."),
+    ("12A", 28, 23, "A will o'wisp lures you here (see the other 12A)."),
+    ("12B", 25, 24, "Pressure plate and fireball hole (see 12A)."), ("12B", 28, 24, "Pressure plate and fireball hole (see 12A)."),
+    ("12C", 26, 24, "The will o'wisp makes its stand here."), ("12C", 27, 24, "The will o'wisp makes its stand here."),
+    ("13a", 24, 17, "Plaque on the west wall: the alcove is safe - rest and prepare."),
+    ("13b", 24, 18, "Button in the west wall: opens the way to 16A-16C."),
+    ("14", 22, 12, "A dagger and a femur."),
+    ("15", 18, 13, "The north wall is an illusion, passable both ways."),
+    ("16", 18, 18, WALL16),
+    ("16B", 14, 20, "Plaque on the north wall: in case of emergency press button. The button is in the west wall - it swaps which walls move (16A/16C)."),
+    ("17", 20, 26, "A beholder stuck in a pit in the ceiling. Help it and it attacks once free; attack it and it wriggles up. The button in the south wall lifts you up to 18 - where it waits if you attacked it."),
+    ("18", 27, 6, "Button in the south wall takes you back down to 17. This pit doesn't drop you."),
+    ("19", 22, 4, "A beholder guards this room."),
+    ("20", 22, 3, "Two femurs and cursed bracers of protection -2."),
+    ("21", 19, 3, "Leather boots, two daggers, a staff and a potion of healing."),
+    ("22", 19, 4, "Shield +3, halberd +2 and the crystal hammer +2 \"Shieldbreaker\" - needed to bash the azure seal (temple level 2, location 42)."),
+    ("23", 24, 0, "Two beholders. A femur, an iron ration and rotten food."),
+    ("24", 26, 2, "A mace and a mage scroll of Fireball."),
+    ("25", 28, 2, "A beholder. Short sword +2 and dragonskin armour +4."),
+    ("26", 30, 0, "A beholder finishing a meal. A femur, a skull and a wand of dispel magic (7 charges)."),
+    ("27", 13, 18, "A will o'wisp roams here."),
+    ("28", 11, 18, "Plaque on the west wall: a test of vision, it may change without warning."),
+    ("29A", 12, 21, "Pressure plate: puts up walls at 29B."),
+    ("29B", 11, 19, "A wall appears here (29A)."), ("29B", 8, 20, "A wall appears here (29A)."),
+    ("30", 3, 17, "Two will o'wisps guard this corridor."),
+    ("31A", 6, 16, "Pressure plate: a wall goes up at 31B and the east wall at 31C goes."),
+    ("31B", 7, 18, "A wall appears here (31A)."), ("31C", 8, 21, "The east wall vanishes (31A)."),
+    ("32A", 0, 12, "Pressure plate: releases a will o'wisp at 32B."), ("32B", 1, 17, "A will o'wisp (32A)."),
+    ("33A", 3, 24, "Invisible teleporter to 33B - you won't notice."), ("33B", 5, 24, "You arrive here from 33A."),
+    ("34", 8, 26, "Spinner: turned 180 degrees - check the compass."),
+    ("35A", 9, 27, "The south wall is an illusion; going through releases a will o'wisp at 35B."), ("35B", 12, 30, "Will o'wisp (35A)."),
+    ("36A", 2, 31, "Invisible teleporter to 36B (walk into it; facing kept)."), ("36B", 6, 31, "Invisible teleporter back to 36A."),
+    ("37A", 12, 24, "Pressure plate: a wall goes up at 37B and the north wall here opens."), ("37B", 0, 27, "A wall appears here (37A)."),
+    ("38", 16, 25, "A beholder and a will o'wisp. Chain mail, rations and a ring of sustenance."),
+    ("39", 17, 29, "Secret button on the east wall reveals a hidden passage."),
+    ("40A", 24, 29, "SAVE FIRST. The apparition appears, then two beholders at 40B with disintegrate spells, and a wall at 40C."),
+    ("40B", 26, 28, "Beholder (see 40A)."), ("40B", 26, 30, "Beholder (see 40A)."), ("40C", 19, 29, "A wall appears here (see 40A)."),
+    ("41", 28, 29, "Pedestal with a hand imprint: the Mark of Darkmoon (needed at temple level 2, location 11). You pass out and wake on temple level 1, location 3."),
+]
+json.dump({"level": 9, "name": "Silver Tower Level 3", "summary": "Glossy carved stone. Beholders and will o'wisps. Gets you the Mark of Darkmoon and the crystal hammer.",
+           "source": "Location numbers from the SSI clue book map (p.39); notes summarised in our own words. Coordinates matched to the game data.",
+           "notes": [{"n": n, "x": x, "y": y, "text": t} for n, x, y, t in N]},
+          open(os.path.join(root, 'notes', 'level9.json'), 'w', encoding='utf-8'), indent=1)
+print('level 9', len(N), 'notes')

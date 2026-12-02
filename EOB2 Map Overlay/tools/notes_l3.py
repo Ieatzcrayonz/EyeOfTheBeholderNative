@@ -1,0 +1,75 @@
+"""Catacomb Level 3 and Catacomb Level 4 - both on game level 3 (catacomb 4 is the west part,
+x 0-11). Clue book p.22-26. Positions read with tools/matchmap.py and checked against the item
+piles; catacomb 4 labels carry a "C4-" prefix."""
+import json, os
+root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+PLATE = "Pressure plate (see 20E)."
+SPIN = "Spinner: each step in turns you 90 degrees anticlockwise, unless the button at 4A was pressed."
+SCRATCH = "Big scratch marks on the walls."
+LAIR = "Ant lair entrance in the north wall - too small for you, but giant ants come out now and then."
+JARS = "Broken clay jars."
+N = [
+    ("1", 26, 2, "Stairs up to catacomb level 2, location 45C."),
+    ("2", 27, 2, "Writing on the east wall: no turning back, all who enter are doomed."),
+    ("3", 27, 5, "Trip stone: stepping over it shuts the door to the north - you are stuck on this level. NOTE: you can't rest anywhere here, so rest, memorise and save before coming down."),
+    ("4A", 22, 5, "Button in the north wall turns off the spinning corridor to the west - press it before reaching 4B."),
+    ("4B", 21, 5, SPIN), ("4C", 19, 3, SPIN), ("4D", 17, 5, SPIN), ("4E", 19, 7, SPIN),
+    ("5", 14, 5, "The west wall is an illusion."),
+    ("6", 13, 9, "A gelatinous cube. Under it: potion of healing, a spider key, a skull. Button on the east wall opens the south door."),
+    ("7", 12, 11, "Pressure plate: opens the south door when you or an item are on it, then stays down."),
+    ("8", 12, 14, "Staff +1 and a skull."),
+    ("9A", 13, 14, "Long sword -2 \"Hath Kull\", shield +1, bracers of protection +5. Take any of them and the walls at 9B and 9C vanish, the door shuts, and the margoyles from 10 attack."),
+    ("9B", 13, 13, "This wall vanishes (see 9A)."), ("9C", 13, 15, "This wall vanishes (see 9A)."),
+    ("10", 15, 13, "Five margoyles wait here (see 9A)."),
+    ("11", 16, 13, "Button on the east wall reopens the door 9A closed."),
+    ("12", 10, 1, "Spider lock in the north wall: a spider key opens the way to the stairs down to catacomb level 4, location 1."),
+    ("13", 24, 18, "Mage scroll of Remove Curse."),
+    ("14", 19, 15, "Two margoyles guard this room."),
+    ("15", 21, 22, "Spider lock in the west wall: spider key opens the west door."),
+    ("16", 17, 22, "Robe +1, mage scroll of Haste and an amulet."),
+    ("17", 17, 23, "Portal on the west wall - needs the stone dagger or the stone gem. The stone gem takes you to temple level 2, location 36."),
+    ("18", 17, 24, "Three iron rations and a spider key."),
+    ("19", 25, 23, "Spider lock in the south wall: spider key opens the door just west of it."),
+    ("20A", 23, 26, PLATE), ("20B", 24, 26, PLATE), ("20C", 25, 26, PLATE), ("20D", 23, 27, PLATE),
+    ("20E", 24, 27, "Nine pressure plates (20A-20I). Wall writing at 20G: leave many things behind. Put an item on 20A, 20C, 20G and 20I, then step on 20E: the south door opens. Leave an item on 20E while standing on it to keep it open."),
+    ("20F", 25, 27, PLATE), ("20G", 23, 28, PLATE), ("20H", 24, 28, PLATE), ("20I", 25, 28, PLATE),
+    ("21", 24, 30, "Secret button on the east wall reveals a hidden passage."),
+    ("22", 21, 29, "Six margoyles guard this area."),
+    ("23", 18, 26, "Secret button on the north wall opens a passage."),
+    ("24", 17, 30, "The west wall is an illusion."),
+    ("25", 15, 29, "Five margoyles guard this area."),
+    ("26", 13, 26, "The north wall is an illusion."),
+    ("27", 14, 22, "North-wall niche: two arrows +1, a darkmoon key, a fire sphere (one fireball, any character can throw it), potion of healing, potion of extra healing."),
+    ("28", 12, 22, "North-wall niche: spider key, fire sphere and the stone gem (a portal key). An axe on the floor."),
+    ("29", 11, 22, "Secret button on the west wall reveals a hidden room."),
+    ("30", 9, 22, "Long bow, eight arrows +2 and the cloak of protection +3 \"Moonshade\"."),
+    ("31", 27, 27, "A margoyle guards this hidden passage."),
+    ("32", 30, 23, "Secret button on the north wall opens a passage."),
+    ("33", 30, 20, "Three margoyles; one drops a grey key."),
+    ("34", 30, 19, "Darkmoon lock in the west wall: darkmoon key opens the north door."),
+    ("35", 30, 16, "Darkmoon lock in the west wall: darkmoon key opens the north door."),
+    ("36", 29, 12, "Spider lock in the west wall: spider key opens the north door."),
+    ("37", 29, 10, "East-wall niche: a darkmoon key and the horn \"South Wind\". Stairs up to location 38."),
+    ("38", 29, 6, "Stairs down to location 37."),
+    ("39", 29, 5, "Stairs up to catacomb level 2 sublevel 2, location 48. A grey lock in the east wall opens a secret niche: mage scrolls of Detect Magic, Shocking Grasp and Fireball, cleric scroll of Raise Dead."),
+    # catacomb level 4 (giant ants)
+    ("C4-1", 5, 1, "Catacomb 4: stairs up to catacomb level 3, location 12."),
+    ("C4-2", 6, 4, SCRATCH), ("C4-2", 10, 7, SCRATCH),
+    ("C4-3", 0, 4, "A rock, a spider key, two femurs, two skulls."),
+    ("C4-4", 0, 3, LAIR), ("C4-4", 1, 19, LAIR),
+    ("C4-5", 5, 9, JARS), ("C4-5", 6, 10, JARS), ("C4-5", 6, 12, JARS), ("C4-5", 0, 13, JARS),
+    ("C4-5", 2, 17, JARS), ("C4-5", 3, 18, JARS), ("C4-5", 5, 18, JARS),
+    ("C4-6", 5, 11, "A femur, a skull, two rocks and the dagger +2 \"Sa Shull\"."),
+    ("C4-7", 5, 13, "Two femurs."),
+    ("C4-8", 7, 11, "Giant ant ichor, three darts, a dagger +1 and a dagger."),
+    ("C4-9", 7, 12, "Leather boots and a femur."),
+    ("C4-10", 7, 13, "Shield +1 and a femur."),
+    ("C4-11", 7, 14, "Chain mail, a dagger, a long sword -2 and a darkmoon key."),
+    ("C4-12", 7, 15, "A skull and a helm."),
+    ("C4-13", 1, 20, "Helm, plate mail, leather boots, potion of cure poison, long sword +1 and the horn \"West Wind\"."),
+]
+json.dump({"level": 3, "name": "Catacomb Levels 3 and 4", "summary": "Fitted stones, dead moss. Margoyles and gelatinous cubes; no resting on catacomb 3. Catacomb 4 (west part, C4- notes) is the giant ant lair.",
+           "source": "Location numbers from the SSI clue book maps (p.23, p.26); notes summarised in our own words. Coordinates matched to the game data.",
+           "notes": [{"n": n, "x": x, "y": y, "text": t} for n, x, y, t in N]},
+          open(os.path.join(root, 'notes', 'level3.json'), 'w', encoding='utf-8'), indent=1)
+print('level 3', len(N), 'notes')

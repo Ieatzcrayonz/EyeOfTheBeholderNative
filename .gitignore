@@ -1,0 +1,21 @@
+# Never commit game data or ROMs
+*.Slave
+*.slave
+kick*.A500
+kick*.A1200
+*.RTB
+*.rom
+*.adf
+*.pdf
+Data/
+*.SAV
+LEVELS.TMP
+# build output
+EyeOfTheBeholder*/port/build/
+EOBLauncher/build/
+__pycache__/
+m68kmake.exe
+launcher.ini
+*_explored.dat
+*_log.txt
+!Play/games/*/Data/

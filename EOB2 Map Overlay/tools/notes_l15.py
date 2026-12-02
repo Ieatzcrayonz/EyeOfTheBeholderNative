@@ -1,0 +1,70 @@
+"""Crimson Tower Level 1 (game level 15). Clue book p.60-63. The map is several areas drawn
+apart; each placed by its stairs (game triggers to level 6), items (13A rings, 8B sticky paper,
+16 Mapaj, 17C plate mail, 17E robe and coin) and the ring pull at 39B (exit to level 16)."""
+import json, os
+root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+MAGE2 = "Two Darkmoon mages; one drops non-magical bracers or ring of protection."
+HOUND = "A hell hound guards the room."
+ILL17 = "Illusionary walls all around (17A-17F)."
+DISKS = "Red disks (see 38A)."
+NICHE39 = "Niche: put a sphere of fire in each 39A niche to vaporise the west wall at 39B (they can't be taken back)."
+N = [
+    ("1", 1, 16, "Stairs east down to temple level 2, location 48. Hell hounds and Darkmoon mages on this level."),
+    ("2A", 4, 15, "Lever in the west wall: turns the invisible teleporters at 2B on (up, as found) and off. On, they send you to 2C."),
+    ("2B", 1, 18, "Invisible teleporter to 2C while the lever at 2A is up."),
+    ("2C", 1, 14, "Arrival from 2B."),
+    ("3A", 8, 16, "Lever in the east wall: turns the invisible teleporters at 3B on (up) and off. On, they send you to 3C."),
+    ("3B", 6, 15, "Invisible teleporter to 3C while the lever at 3A is up."), ("3C", 6, 12, "Arrival from 3B."),
+    ("4", 0, 11, "Triangular niche in the north wall turns any small item into a sphere of fire - every time. A Darkmoon mage patrols here; drops a crimson ring."),
+    ("5", 1, 22, "Stairs east down to temple level 2, location 50."),
+    ("6", 8, 21, "Banner on the north wall: click it for a crimson ring."),
+    ("7A", 8, 24, "Teleporter to 7B."), ("7B", 4, 23, "Arrival from 7A."),
+    ("8A", 9, 25, "One-time teleporter to 8B; once gone you can reach the crimson-ring hole at 8C."),
+    ("8B", 4, 25, "Sticky paper on the floor: in a hand it sticks for good and the hand is useless (the backpack is fine). Needed at 13A."),
+    ("8C", 10, 25, "Crimson-ring hole in the east wall: put a ring in and a hole opens - through it to 8D."),
+    ("8D", 12, 25, "Arrival through the hole at 8C."),
+    ("9", 8, 26, "Teleporter to 8B."),
+    ("10A", 4, 24, "Teleporter to 10B."), ("10B", 3, 21, "Arrival from 10A."),
+    ("11", 3, 25, "Teleporter to location 1 of this level."),
+    ("12A", 4, 26, "Teleporter to 12B."), ("12B", 8, 25, "Arrival from 12A."),
+    ("13A", 12, 23, "Two crimson rings and a mage scroll of Fear - they hop to 13B, 13C, 13D and back as you step in. Put the sticky paper (8B) down with them and you can pick them up."),
+    ("13B", 13, 23, "The hopping treasure (see 13A)."), ("13C", 14, 23, "The hopping treasure (see 13A)."), ("13D", 15, 23, "The hopping treasure (see 13A)."),
+    ("14A", 16, 23, "Plaque on the north wall: ringmaster am I - watch me fly!"),
+    ("14B", 17, 23, "Crimson-ring hole in the east wall: opens a hole through to 14C."), ("14C", 18, 23, "Arrival through the hole at 14B."),
+    ("15", 19, 23, "Plaque on the east wall: one ring to bind them all!"),
+    ("16", 26, 22, "A brass coin, \"Mapaj\" (for Ojel at 22)."),
+    ("17A", 26, 23, ILL17), ("17B", 25, 23, ILL17),
+    ("17C", 23, 22, ILL17 + " Plate mail +3."), ("17D", 24, 23, ILL17),
+    ("17E", 23, 24, ILL17 + " Robe of protection +2 and a brass coin, \"Shall Rejoice\" (for Ojel)."),
+    ("17F", 22, 23, ILL17 + " Stairs west up to location 18."),
+    ("18", 27, 15, "Stairs east down to 17F."),
+    ("19", 26, 15, "The \"living\" room: walls shift at random with every step - keep moving and everything comes within reach."),
+    ("20", 28, 13, "A frost giant Dran shrank; he warns you and turns to stone."),
+    ("21", 26, 20, "Insal hangs on the east wall (if you freed him in catacomb 1). He's sorry for stealing and throws you a coin for a door at 32A/32B."),
+    ("22", 21, 12, "Ojel, a frost giant half turned into a tree. Touch him and give him the coins Mapaj and Shall Rejoice: he gives you a coin for a door at 32A/32B."),
+    ("23", 20, 15, "Stairs west up to location 24."),
+    ("24", 21, 2, "Stairs east down to location 23."),
+    ("25", 22, 4, "The south wall is an illusion."),
+    ("26", 27, 4, "A hell hound guards this corridor."),
+    ("27", 24, 6, "Two Darkmoon mages; one drops non-magical bracers of protection."),
+    ("28", 24, 8, "The south wall is an illusion."),
+    ("29A", 25, 10, "Invisible teleporter to 29B - no sign you've moved."), ("29B", 25, 8, "Arrival from 29A."),
+    ("30", 21, 10, "Stairs west up to location 31."),
+    ("31", 8, 10, "Stairs east down to location 30."),
+    ("32A", 6, 10, "Coin slot in the west wall: a coin (from Insal or Ojel) opens the west door."),
+    ("32B", 7, 9, "Coin slot in the north wall: a coin opens the north door."),
+    ("33", 1, 4, MAGE2), ("33", 6, 4, MAGE2), ("33", 1, 9, MAGE2),
+    ("34", 4, 4, "Stairs north up to location 35."),
+    ("35", 15, 10, "Stairs south down to location 34."),
+    ("36", 16, 4, HOUND), ("36", 16, 5, HOUND), ("36", 14, 9, HOUND),
+    ("37", 13, 5, "Plaque on the north wall: \"Hall of Hells\"."),
+    ("38A", 10, 8, "Two red disks (38A, 38B), notches starting up. Both right: the force wall east of 38D and 38D's west wall go. Both down: the force wall south of 38E and its north wall go. Both up: the force wall north of 38C and its south wall go."),
+    ("38B", 10, 4, DISKS), ("38C", 13, 3, DISKS), ("38D", 17, 6, DISKS), ("38E", 13, 9, DISKS),
+    ("39A", 13, 2, NICHE39), ("39A", 18, 6, NICHE39), ("39A", 13, 10, NICHE39),
+    ("39B", 14, 6, "When the west wall is vaporised (39A): a hole in the ceiling and a big ring - pull it and you're sucked up to crimson tower level 2, location 1."),
+]
+json.dump({"level": 15, "name": "Crimson Tower Level 1", "summary": "Brass walls, carpeted floors. Hell hounds and Darkmoon mages. Coins open the way; spheres of fire lift you to Dran.",
+           "source": "Location numbers from the SSI clue book map (p.61); notes summarised in our own words. Coordinates matched to the game data.",
+           "notes": [{"n": n, "x": x, "y": y, "text": t} for n, x, y, t in N]},
+          open(os.path.join(root, 'notes', 'level15.json'), 'w', encoding='utf-8'), indent=1)
+print('level 15', len(N), 'notes')

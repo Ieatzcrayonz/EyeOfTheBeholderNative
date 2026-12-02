@@ -1,0 +1,602 @@
+{
+ "level": 3,
+ "name": "Lower Sewer Level",
+ "summary": "Slimy red brick. Flinds and kuo-toa. Pits A-R, a museum of statues S-Z, four blue-gem eyes.",
+ "source": "Location numbers from the SSI clue book map (p.18, sublevel inset matched to the game grid); notes summarised in our own words.",
+ "notes": [
+  {
+   "n": "1",
+   "x": 26,
+   "y": 4,
+   "text": "Ladder east, up to level 2, location 68."
+  },
+  {
+   "n": "2",
+   "x": 30,
+   "y": 6,
+   "text": "Spinner: turns you 180 degrees - check the compass and carry on."
+  },
+  {
+   "n": "3",
+   "x": 28,
+   "y": 9,
+   "text": "Silver key in the north-west corner of this room."
+  },
+  {
+   "n": "4",
+   "x": 25,
+   "y": 10,
+   "text": "Spinner like 2, east to west."
+  },
+  {
+   "n": "5",
+   "x": 22,
+   "y": 10,
+   "text": "One flind - it drops a silver key when killed."
+  },
+  {
+   "n": "6",
+   "x": 21,
+   "y": 6,
+   "text": "One kuo-toa (watch for its Lightning Bolt). An arrow here."
+  },
+  {
+   "n": "7",
+   "x": 21,
+   "y": 2,
+   "text": "Teleporter: to just south of 8. The first time you walk west past 7 it sends you to 73."
+  },
+  {
+   "n": "8",
+   "x": 3,
+   "y": 19,
+   "text": "Teleporter: to just north of 7."
+  },
+  {
+   "n": "9",
+   "x": 14,
+   "y": 3,
+   "text": "Secret button in the west wall reveals an alcove."
+  },
+  {
+   "n": "10",
+   "x": 12,
+   "y": 2,
+   "text": "Cleric scroll of Cause Light Wounds."
+  },
+  {
+   "n": "11",
+   "x": 19,
+   "y": 5,
+   "text": "One kuo-toa."
+  },
+  {
+   "n": "12",
+   "x": 16,
+   "y": 13,
+   "text": "One of three south-wall keyholes: a silver key makes a red button appear. Press it and a kuo-toa attacks from behind; it drops a silver key for another keyhole."
+  },
+  {
+   "n": "13",
+   "x": 15,
+   "y": 13,
+   "text": "Silver key here makes a blue button appear: press it to open a secret passage. An arrow."
+  },
+  {
+   "n": "14",
+   "x": 14,
+   "y": 13,
+   "text": "Keyhole: same as 12."
+  },
+  {
+   "n": "15",
+   "x": 12,
+   "y": 15,
+   "text": "Stepping here opens a pit to the west. Mage scroll of Detect Magic just north."
+  },
+  {
+   "n": "16",
+   "x": 10,
+   "y": 15,
+   "text": "Red gem and a +3 dagger, \"Backstabber\"."
+  },
+  {
+   "n": "17",
+   "x": 17,
+   "y": 7,
+   "text": "One kuo-toa."
+  },
+  {
+   "n": "18",
+   "x": 25,
+   "y": 13,
+   "text": "Silver key in the keyhole opens the east door; two kuo-toa appear west and south."
+  },
+  {
+   "n": "19",
+   "x": 26,
+   "y": 16,
+   "text": "Silver key here opens the door at 18."
+  },
+  {
+   "n": "20",
+   "x": 28,
+   "y": 13,
+   "text": "Kuo-toa, Potion of Extra Healing and Potion of Healing."
+  },
+  {
+   "n": "21",
+   "x": 28,
+   "y": 19,
+   "text": "Kuo-toa area."
+  },
+  {
+   "n": "22",
+   "x": 23,
+   "y": 20,
+   "text": "Stepping here opens a pit to the west."
+  },
+  {
+   "n": "23",
+   "x": 21,
+   "y": 23,
+   "text": "Red gem in the hole opens the door."
+  },
+  {
+   "n": "24",
+   "x": 15,
+   "y": 17,
+   "text": "One kuo-toa."
+  },
+  {
+   "n": "25",
+   "x": 17,
+   "y": 24,
+   "text": "Four arrows, a red gem and a Potion of Speed (close pit A from 28 to reach them)."
+  },
+  {
+   "n": "26",
+   "x": 21,
+   "y": 28,
+   "text": "Plate closes pit L."
+  },
+  {
+   "n": "27",
+   "x": 18,
+   "y": 30,
+   "text": "Plate closes pit O."
+  },
+  {
+   "n": "28",
+   "x": 16,
+   "y": 28,
+   "text": "Plate closes pit A for good."
+  },
+  {
+   "n": "29",
+   "x": 20,
+   "y": 26,
+   "text": "Plate opens pit F. One kuo-toa and a rock."
+  },
+  {
+   "n": "30",
+   "x": 19,
+   "y": 24,
+   "text": "Plate also opens pit F."
+  },
+  {
+   "n": "31",
+   "x": 22,
+   "y": 30,
+   "text": "Plate opens pit P."
+  },
+  {
+   "n": "32",
+   "x": 18,
+   "y": 17,
+   "text": "Red gem in the hole opens the south door."
+  },
+  {
+   "n": "33",
+   "x": 18,
+   "y": 19,
+   "text": "Two flinds patrol this chamber."
+  },
+  {
+   "n": "34",
+   "x": 17,
+   "y": 19,
+   "text": "Button opens/closes the north door."
+  },
+  {
+   "n": "35",
+   "x": 15,
+   "y": 22,
+   "text": "Mage scroll of Fireball."
+  },
+  {
+   "n": "36",
+   "x": 16,
+   "y": 22,
+   "text": "Lever opens/closes the south door."
+  },
+  {
+   "n": "37",
+   "x": 13,
+   "y": 26,
+   "text": "Two flinds patrol here."
+  },
+  {
+   "n": "38",
+   "x": 9,
+   "y": 26,
+   "text": "One flind."
+  },
+  {
+   "n": "39",
+   "x": 3,
+   "y": 30,
+   "text": "Two kuo-toa in these halls."
+  },
+  {
+   "n": "40",
+   "x": 1,
+   "y": 30,
+   "text": "Spear, leather armour, long sword and human bones - the fighter Anya, can be raised later."
+  },
+  {
+   "n": "41",
+   "x": 5,
+   "y": 27,
+   "text": "Two flinds patrol here."
+  },
+  {
+   "n": "42",
+   "x": 5,
+   "y": 22,
+   "text": "Secret button on the north wall opens a way north. A rock."
+  },
+  {
+   "n": "43",
+   "x": 6,
+   "y": 17,
+   "text": "One flind."
+  },
+  {
+   "n": "44",
+   "x": 9,
+   "y": 17,
+   "text": "The door won't open from this side - come in through the door at 48."
+  },
+  {
+   "n": "45",
+   "x": 3,
+   "y": 16,
+   "text": "Rations."
+  },
+  {
+   "n": "46",
+   "x": 15,
+   "y": 19,
+   "text": "Trap: spins you 180 degrees and teleports you to the room's south-east corner."
+  },
+  {
+   "n": "47",
+   "x": 17,
+   "y": 17,
+   "text": "Kuo-toa area."
+  },
+  {
+   "n": "48",
+   "x": 11,
+   "y": 17,
+   "text": "Wall text \"Museum\". A lever opens the south door."
+  },
+  {
+   "n": "49",
+   "x": 13,
+   "y": 19,
+   "text": "A shield."
+  },
+  {
+   "n": "50",
+   "x": 8,
+   "y": 19,
+   "text": "Lever on the north wall opens the north door."
+  },
+  {
+   "n": "51",
+   "x": 1,
+   "y": 11,
+   "text": "One-time trap: teleports you to 52."
+  },
+  {
+   "n": "52",
+   "x": 1,
+   "y": 19,
+   "text": "Arrival from 51."
+  },
+  {
+   "n": "53",
+   "x": 2,
+   "y": 6,
+   "text": "Blue gem on the shelf."
+  },
+  {
+   "n": "54",
+   "x": 5,
+   "y": 10,
+   "text": "Blue gem in the left eye on the wall. With all four placed (54, 56, 62, 63) passages open at 56 and 63."
+  },
+  {
+   "n": "55",
+   "x": 6,
+   "y": 14,
+   "text": "A blue gem."
+  },
+  {
+   "n": "56",
+   "x": 10,
+   "y": 11,
+   "text": "Blue gem in the left eye (see 54)."
+  },
+  {
+   "n": "57",
+   "x": 4,
+   "y": 5,
+   "text": "Teleporter: to 68, turned 90 degrees left."
+  },
+  {
+   "n": "58",
+   "x": 11,
+   "y": 12,
+   "text": "Teleporter: to 69, turned 90 degrees left. (Printed as a second 56 in the book's text.)"
+  },
+  {
+   "n": "59",
+   "x": 14,
+   "y": 8,
+   "text": "Two flinds patrol these halls."
+  },
+  {
+   "n": "60",
+   "x": 14,
+   "y": 10,
+   "text": "A blue gem."
+  },
+  {
+   "n": "61",
+   "x": 10,
+   "y": 2,
+   "text": "A blue gem."
+  },
+  {
+   "n": "62",
+   "x": 11,
+   "y": 6,
+   "text": "Blue gem in the left eye (see 54)."
+  },
+  {
+   "n": "63",
+   "x": 6,
+   "y": 5,
+   "text": "Blue gem in the left eye (see 54)."
+  },
+  {
+   "n": "64",
+   "x": 9,
+   "y": 7,
+   "text": "Shield, chain mail and an arrow."
+  },
+  {
+   "n": "65",
+   "x": 7,
+   "y": 9,
+   "text": "Three iron rations."
+  },
+  {
+   "n": "66",
+   "x": 8,
+   "y": 7,
+   "text": "Ladder down to level 4, location 1."
+  },
+  {
+   "n": "67",
+   "x": 8,
+   "y": 9,
+   "text": "Ladder down to level 4, location 2."
+  },
+  {
+   "n": "68",
+   "x": 5,
+   "y": 12,
+   "text": "Arrival from 57."
+  },
+  {
+   "n": "69",
+   "x": 12,
+   "y": 5,
+   "text": "Arrival from 58."
+  },
+  {
+   "n": "70",
+   "x": 29,
+   "y": 25,
+   "text": "Sublevel: teleporter to just west of 23."
+  },
+  {
+   "n": "71",
+   "x": 30,
+   "y": 30,
+   "text": "Sublevel: Wand of Magic Missiles."
+  },
+  {
+   "n": "72",
+   "x": 17,
+   "y": 1,
+   "text": "Walking east through here teleports you to 73."
+  },
+  {
+   "n": "73",
+   "x": 24,
+   "y": 1,
+   "text": "Arrival: first time walking west past 7, and every time walking east past 72."
+  },
+  {
+   "n": "A",
+   "x": 17,
+   "y": 25,
+   "text": "Pit."
+  },
+  {
+   "n": "B",
+   "x": 18,
+   "y": 25,
+   "text": "Pit."
+  },
+  {
+   "n": "C",
+   "x": 19,
+   "y": 25,
+   "text": "Pit."
+  },
+  {
+   "n": "D",
+   "x": 20,
+   "y": 25,
+   "text": "Pit."
+  },
+  {
+   "n": "E",
+   "x": 22,
+   "y": 25,
+   "text": "Pit."
+  },
+  {
+   "n": "F",
+   "x": 19,
+   "y": 26,
+   "text": "Pit."
+  },
+  {
+   "n": "G",
+   "x": 16,
+   "y": 27,
+   "text": "Pit."
+  },
+  {
+   "n": "H",
+   "x": 17,
+   "y": 27,
+   "text": "Pit."
+  },
+  {
+   "n": "I",
+   "x": 19,
+   "y": 27,
+   "text": "Pit."
+  },
+  {
+   "n": "J",
+   "x": 21,
+   "y": 27,
+   "text": "Pit."
+  },
+  {
+   "n": "K",
+   "x": 17,
+   "y": 28,
+   "text": "Pit."
+  },
+  {
+   "n": "L",
+   "x": 20,
+   "y": 28,
+   "text": "Pit."
+  },
+  {
+   "n": "M",
+   "x": 17,
+   "y": 29,
+   "text": "Pit."
+  },
+  {
+   "n": "N",
+   "x": 19,
+   "y": 29,
+   "text": "Pit."
+  },
+  {
+   "n": "O",
+   "x": 21,
+   "y": 29,
+   "text": "Pit."
+  },
+  {
+   "n": "P",
+   "x": 22,
+   "y": 29,
+   "text": "Pit."
+  },
+  {
+   "n": "Q",
+   "x": 17,
+   "y": 30,
+   "text": "Pit."
+  },
+  {
+   "n": "R",
+   "x": 21,
+   "y": 30,
+   "text": "Pit."
+  },
+  {
+   "n": "S",
+   "x": 9,
+   "y": 19,
+   "text": "Safe square."
+  },
+  {
+   "n": "T",
+   "x": 10,
+   "y": 19,
+   "text": "Statue of a flind."
+  },
+  {
+   "n": "U",
+   "x": 12,
+   "y": 19,
+   "text": "Statue of a kuo-toa."
+  },
+  {
+   "n": "V",
+   "x": 10,
+   "y": 20,
+   "text": "Statue of a flind, and rations."
+  },
+  {
+   "n": "W",
+   "x": 9,
+   "y": 21,
+   "text": "Statue of a kuo-toa, and a Potion of Healing."
+  },
+  {
+   "n": "X",
+   "x": 12,
+   "y": 21,
+   "text": "Statue of a kuo-toa."
+  },
+  {
+   "n": "Y",
+   "x": 11,
+   "y": 22,
+   "text": "Statue of a flind, and a cleric scroll of Flame Blade."
+  },
+  {
+   "n": "Z",
+   "x": 13,
+   "y": 22,
+   "text": "Statue of a kuo-toa, and a rock."
+  }
+ ]
+}

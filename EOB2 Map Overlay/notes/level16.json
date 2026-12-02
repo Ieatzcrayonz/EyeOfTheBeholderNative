@@ -1,0 +1,170 @@
+{
+ "level": 16,
+ "name": "Crimson Tower Level 2",
+ "summary": "Brass walls, carpets. Salamanders, mind flayers - and Dran Draggore. Rest before you come up.",
+ "source": "Location numbers from the SSI clue book map (p.64); notes summarised in our own words. Coordinates matched to the game data.",
+ "notes": [
+  {
+   "n": "1",
+   "x": 16,
+   "y": 8,
+   "text": "You arrive here and the hole closes - no turning back. Rest BEFORE coming up: resting on this level brings more mind flayers at 4B. Salamanders and mind flayers here; Dran too."
+  },
+  {
+   "n": "2A",
+   "x": 16,
+   "y": 6,
+   "text": "Illusionary wall (see 1): pass through one and they all vanish - salamanders attack from 3."
+  },
+  {
+   "n": "2B",
+   "x": 14,
+   "y": 8,
+   "text": "Illusionary wall (see 1): pass through one and they all vanish - salamanders attack from 3."
+  },
+  {
+   "n": "2C",
+   "x": 18,
+   "y": 8,
+   "text": "Illusionary wall (see 1): pass through one and they all vanish - salamanders attack from 3."
+  },
+  {
+   "n": "2D",
+   "x": 16,
+   "y": 10,
+   "text": "Illusionary wall (see 1): pass through one and they all vanish - salamanders attack from 3."
+  },
+  {
+   "n": "3",
+   "x": 16,
+   "y": 4,
+   "text": "A salamander - attacks when the illusionary walls 2A-2D vanish."
+  },
+  {
+   "n": "3",
+   "x": 12,
+   "y": 8,
+   "text": "A salamander - attacks when the illusionary walls 2A-2D vanish."
+  },
+  {
+   "n": "3",
+   "x": 20,
+   "y": 8,
+   "text": "A salamander - attacks when the illusionary walls 2A-2D vanish."
+  },
+  {
+   "n": "3",
+   "x": 16,
+   "y": 12,
+   "text": "A salamander - attacks when the illusionary walls 2A-2D vanish."
+  },
+  {
+   "n": "4A",
+   "x": 8,
+   "y": 8,
+   "text": "Invisible pressure plate: the door shuts and two mind flayers come out at each 4B."
+  },
+  {
+   "n": "4B",
+   "x": 7,
+   "y": 5,
+   "text": "Two mind flayers released by the plate at 4A (more of them if you rested on this level)."
+  },
+  {
+   "n": "4B",
+   "x": 9,
+   "y": 5,
+   "text": "Two mind flayers released by the plate at 4A (more of them if you rested on this level)."
+  },
+  {
+   "n": "4B",
+   "x": 5,
+   "y": 7,
+   "text": "Two mind flayers released by the plate at 4A (more of them if you rested on this level)."
+  },
+  {
+   "n": "4B",
+   "x": 5,
+   "y": 9,
+   "text": "Two mind flayers released by the plate at 4A (more of them if you rested on this level)."
+  },
+  {
+   "n": "4B",
+   "x": 7,
+   "y": 11,
+   "text": "Two mind flayers released by the plate at 4A (more of them if you rested on this level)."
+  },
+  {
+   "n": "4B",
+   "x": 9,
+   "y": 11,
+   "text": "Two mind flayers released by the plate at 4A (more of them if you rested on this level)."
+  },
+  {
+   "n": "5",
+   "x": 5,
+   "y": 8,
+   "text": "A big crystal ball fixed in the floor shows visions of your past and future."
+  },
+  {
+   "n": "6A",
+   "x": 16,
+   "y": 3,
+   "text": "Invisible pressure plate: the door opens and salamanders from 6B come out."
+  },
+  {
+   "n": "6B",
+   "x": 15,
+   "y": 1,
+   "text": "Salamanders (6A)."
+  },
+  {
+   "n": "6B",
+   "x": 16,
+   "y": 1,
+   "text": "Salamanders (6A)."
+  },
+  {
+   "n": "6B",
+   "x": 17,
+   "y": 1,
+   "text": "Salamanders (6A)."
+  },
+  {
+   "n": "7A",
+   "x": 21,
+   "y": 7,
+   "text": "Triangular niche in the east wall with the Amulet of Life (one raise: hold it and use it like a weapon). Dispel Magic on both niches opens the east door."
+  },
+  {
+   "n": "7B",
+   "x": 21,
+   "y": 9,
+   "text": "Triangular niche in the east wall with the Amulet of Death (kills whoever uses it - don't). Dispel Magic on both niches opens the east door."
+  },
+  {
+   "n": "8",
+   "x": 23,
+   "y": 9,
+   "text": "One of Dran's servants, dying: Dran is in a foul mood. He vanishes in black smoke, leaving the stone cross portal key."
+  },
+  {
+   "n": "9",
+   "x": 24,
+   "y": 8,
+   "text": "Stairs east up to location 10."
+  },
+  {
+   "n": "10",
+   "x": 27,
+   "y": 8,
+   "text": "The door behind you shuts - no going back."
+  },
+  {
+   "n": "11",
+   "x": 28,
+   "y": 2,
+   "text": "Dran Draggore at his altar - the final battle. Rest, cast your protective spells and SAVE. Ready the starfire scepter (renew its fire protection when it runs out). He has a surprise when you first beat him. Wear him down rather than trade blows."
+  }
+ ]
+}

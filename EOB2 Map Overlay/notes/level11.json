@@ -1,0 +1,890 @@
+{
+ "level": 11,
+ "name": "Azure Tower Level 2",
+ "summary": "Aqua-coloured glossy stone. Basilisks and bulettes everywhere. Fireball trap maze (40-56) - save first.",
+ "source": "Location numbers from the SSI clue book map (p.45); notes summarised in our own words. Coordinates matched to the game data.",
+ "notes": [
+  {
+   "n": "1",
+   "x": 17,
+   "y": 30,
+   "text": "Stairs east down to azure tower level 1, location 24. Basilisks and bulettes on this level."
+  },
+  {
+   "n": "2",
+   "x": 11,
+   "y": 25,
+   "text": "Stone carving of an old elf's head and a pressure plate. Stand in front and cast Dispel Magic on it: one of the three magic walls in the north wall goes (south one first). Three spells in all."
+  },
+  {
+   "n": "2",
+   "x": 15,
+   "y": 25,
+   "text": "Stone carving of an old elf's head and a pressure plate. Stand in front and cast Dispel Magic on it: one of the three magic walls in the north wall goes (south one first). Three spells in all."
+  },
+  {
+   "n": "3",
+   "x": 13,
+   "y": 22,
+   "text": "A bulette guards this passage."
+  },
+  {
+   "n": "4",
+   "x": 11,
+   "y": 29,
+   "text": "Alain, the elf of the carving, trapped on his dais in torment. Let him touch one of you and that character gains a level (in one class)."
+  },
+  {
+   "n": "5",
+   "x": 17,
+   "y": 19,
+   "text": "Basilisks, any number of them."
+  },
+  {
+   "n": "6A",
+   "x": 22,
+   "y": 18,
+   "text": "Cycling pits 6A-6F: each opens ~3 seconds in turn. From the north just follow behind them. From the south: wait for 6F to close, dash to just north of 6D, step east, wait for 6C to close and run past. Falls to azure 1, location 7."
+  },
+  {
+   "n": "6B",
+   "x": 22,
+   "y": 19,
+   "text": "Pit - falls to azure tower level 1, location 6."
+  },
+  {
+   "n": "6C",
+   "x": 22,
+   "y": 20,
+   "text": "Pit - falls to azure tower level 1, location 5."
+  },
+  {
+   "n": "6D",
+   "x": 21,
+   "y": 22,
+   "text": "Pit - falls to azure tower level 1, location 4."
+  },
+  {
+   "n": "6E",
+   "x": 21,
+   "y": 23,
+   "text": "Pit - falls to azure tower level 1, location 3."
+  },
+  {
+   "n": "6F",
+   "x": 21,
+   "y": 24,
+   "text": "Pit - falls to azure tower level 1, location 2."
+  },
+  {
+   "n": "7",
+   "x": 19,
+   "y": 25,
+   "text": "Five basilisks guard this room."
+  },
+  {
+   "n": "8",
+   "x": 18,
+   "y": 28,
+   "text": "A red \"soul gem\" - one of three for the door at 18B."
+  },
+  {
+   "n": "9",
+   "x": 12,
+   "y": 17,
+   "text": "The north wall is an illusion."
+  },
+  {
+   "n": "10",
+   "x": 13,
+   "y": 10,
+   "text": "Basilisks, any number."
+  },
+  {
+   "n": "11",
+   "x": 15,
+   "y": 9,
+   "text": "A red \"body gem\" - one of three for the door at 18B."
+  },
+  {
+   "n": "12A",
+   "x": 11,
+   "y": 17,
+   "text": "Teleporter to 12B."
+  },
+  {
+   "n": "12B",
+   "x": 11,
+   "y": 21,
+   "text": "Arrival from 12A."
+  },
+  {
+   "n": "13A",
+   "x": 10,
+   "y": 18,
+   "text": "Teleporter to 13B."
+  },
+  {
+   "n": "13B",
+   "x": 12,
+   "y": 20,
+   "text": "Arrival from 13A."
+  },
+  {
+   "n": "14A",
+   "x": 10,
+   "y": 20,
+   "text": "Teleporter to 14B."
+  },
+  {
+   "n": "14B",
+   "x": 8,
+   "y": 18,
+   "text": "Arrival from 14A."
+  },
+  {
+   "n": "15A",
+   "x": 12,
+   "y": 21,
+   "text": "Teleporter to 15B."
+  },
+  {
+   "n": "15B",
+   "x": 10,
+   "y": 17,
+   "text": "Arrival from 15A."
+  },
+  {
+   "n": "16",
+   "x": 8,
+   "y": 21,
+   "text": "A red \"heart gem\" - one of three for the door at 18B."
+  },
+  {
+   "n": "17",
+   "x": 14,
+   "y": 13,
+   "text": "Plaque on the west wall: when heart, body and soul meet as one, the future reveals itself."
+  },
+  {
+   "n": "18A",
+   "x": 15,
+   "y": 12,
+   "text": "Big engraving in the north wall: place the soul, body and heart gems (any order) and the door at 18B opens."
+  },
+  {
+   "n": "18B",
+   "x": 19,
+   "y": 15,
+   "text": "Door opened by the gems at 18A."
+  },
+  {
+   "n": "19",
+   "x": 19,
+   "y": 13,
+   "text": "You land here from the pit at azure tower level 3, location 42."
+  },
+  {
+   "n": "20",
+   "x": 17,
+   "y": 20,
+   "text": "You land here from the pit at azure tower level 3, location 41."
+  },
+  {
+   "n": "21",
+   "x": 24,
+   "y": 14,
+   "text": "Plaque on the east wall: \"The sentry\"."
+  },
+  {
+   "n": "22",
+   "x": 25,
+   "y": 17,
+   "text": "A bulette - won't attack unless attacked. Drops a crystal key."
+  },
+  {
+   "n": "23A",
+   "x": 24,
+   "y": 18,
+   "text": "Six pressure plates (23A-23F): stepping on one moves the wall section south to block you. Stand on 23A and throw two items onto 23C (or the other way round) and the wall moves toward the items, letting you by. 23D-23F ignore items."
+  },
+  {
+   "n": "23B",
+   "x": 25,
+   "y": 18,
+   "text": "Pressure plate: the wall section to the south moves to block you (see 23A)."
+  },
+  {
+   "n": "23C",
+   "x": 26,
+   "y": 18,
+   "text": "Pressure plate: the wall section to the south moves to block you (see 23A)."
+  },
+  {
+   "n": "23D",
+   "x": 24,
+   "y": 19,
+   "text": "Pressure plate: the wall section to the south moves to block you (see 23A)."
+  },
+  {
+   "n": "23E",
+   "x": 25,
+   "y": 19,
+   "text": "Pressure plate: the wall section to the south moves to block you (see 23A)."
+  },
+  {
+   "n": "23F",
+   "x": 26,
+   "y": 19,
+   "text": "Pressure plate: the wall section to the south moves to block you (see 23A)."
+  },
+  {
+   "n": "24",
+   "x": 22,
+   "y": 21,
+   "text": "You land here from the pit at azure tower level 3, location 10A."
+  },
+  {
+   "n": "25",
+   "x": 24,
+   "y": 21,
+   "text": "You land here from the pit at azure tower level 3, location 10B."
+  },
+  {
+   "n": "26",
+   "x": 25,
+   "y": 21,
+   "text": "You land here from the pit at azure tower level 3, location 10C."
+  },
+  {
+   "n": "27",
+   "x": 25,
+   "y": 23,
+   "text": "Put the Eye of Talon into the dent in the wall (then take it back): the door opens."
+  },
+  {
+   "n": "28A",
+   "x": 25,
+   "y": 26,
+   "text": "Pressure plate: opens the south, west and east doors - and bulettes from 28B charge. Button on the east wall opens the door at 27."
+  },
+  {
+   "n": "28B",
+   "x": 22,
+   "y": 26,
+   "text": "A bulette waits here."
+  },
+  {
+   "n": "28B",
+   "x": 28,
+   "y": 26,
+   "text": "A bulette waits here."
+  },
+  {
+   "n": "28B",
+   "x": 25,
+   "y": 29,
+   "text": "A bulette waits here."
+  },
+  {
+   "n": "29",
+   "x": 18,
+   "y": 7,
+   "text": "Crystal lock in the south wall: crystal key (from the bulette at 22) opens the door."
+  },
+  {
+   "n": "30A",
+   "x": 20,
+   "y": 3,
+   "text": "Lever in the north wall. Pull 30A and 30B down and press the button at 30D: the transparent wall west of 30E goes, leading round to the Amulet of Life at 30F. Each time, a basilisk is released at 32. Pits from the frost giant prison (8A-8C) land at 30A, 30B or 30D."
+  },
+  {
+   "n": "30B",
+   "x": 21,
+   "y": 3,
+   "text": "Lever in the north wall (see 30A)."
+  },
+  {
+   "n": "30C",
+   "x": 22,
+   "y": 3,
+   "text": "Lever in the north wall (see 30A)."
+  },
+  {
+   "n": "30D",
+   "x": 21,
+   "y": 4,
+   "text": "Button in the south wall (see 30A)."
+  },
+  {
+   "n": "30E",
+   "x": 24,
+   "y": 9,
+   "text": "The transparent wall to the west opens (see 30A)."
+  },
+  {
+   "n": "30F",
+   "x": 20,
+   "y": 9,
+   "text": "The Amulet of Life: raises a dead character once - hold it in a living character's hand and use it like a weapon."
+  },
+  {
+   "n": "31A",
+   "x": 26,
+   "y": 8,
+   "text": "Button in the north wall closes the door."
+  },
+  {
+   "n": "31B",
+   "x": 28,
+   "y": 8,
+   "text": "Pressure plate: opens the door when the basilisk from 32 steps on it."
+  },
+  {
+   "n": "32",
+   "x": 29,
+   "y": 7,
+   "text": "A basilisk is let out here whenever the 30A/30B levers and the 30D button are used."
+  },
+  {
+   "n": "33A",
+   "x": 15,
+   "y": 7,
+   "text": "Button in the south wall: lets a basilisk out at 33B."
+  },
+  {
+   "n": "33B",
+   "x": 11,
+   "y": 3,
+   "text": "A basilisk appears here (33A)."
+  },
+  {
+   "n": "34",
+   "x": 14,
+   "y": 2,
+   "text": "Pit - falls to azure tower level 1, location 12."
+  },
+  {
+   "n": "35",
+   "x": 14,
+   "y": 3,
+   "text": "Pit - falls to azure tower level 1, location 13."
+  },
+  {
+   "n": "36",
+   "x": 14,
+   "y": 4,
+   "text": "Pit - falls to azure tower level 1, location 14."
+  },
+  {
+   "n": "37",
+   "x": 14,
+   "y": 5,
+   "text": "Pit - falls to azure tower level 1, location 15."
+  },
+  {
+   "n": "38",
+   "x": 14,
+   "y": 6,
+   "text": "Pit - falls to azure tower level 1, location 16."
+  },
+  {
+   "n": "39A",
+   "x": 14,
+   "y": 7,
+   "text": "Pit - falls to azure tower level 1, location 17. Closed while the plate at 39B is held down."
+  },
+  {
+   "n": "39B",
+   "x": 13,
+   "y": 2,
+   "text": "Pressure plate that closes the pit at 39A. Trick: press 33A to free a basilisk at 33B, go north to the pit at 34, and when the basilisk steps on 39B throw an item at it - if it hits, it drops onto the plate and holds it down."
+  },
+  {
+   "n": "40A",
+   "x": 3,
+   "y": 7,
+   "text": "Fireball trap area - SAVE FIRST. Bulettes wander here and set the plates off too. Pressure plate: fireball from 40B heading north, every time it's stepped on."
+  },
+  {
+   "n": "40A",
+   "x": 3,
+   "y": 9,
+   "text": "Pressure plate: fireball from 40B heading north, every time it's stepped on."
+  },
+  {
+   "n": "40B",
+   "x": 3,
+   "y": 12,
+   "text": "Fireball hole (see 40A)."
+  },
+  {
+   "n": "41A",
+   "x": 3,
+   "y": 11,
+   "text": "Pressure plate: closes the pit at 41B."
+  },
+  {
+   "n": "41B",
+   "x": 1,
+   "y": 13,
+   "text": "Pit (closed from 41A; 44A opens it)."
+  },
+  {
+   "n": "42A",
+   "x": 1,
+   "y": 7,
+   "text": "Pressure plate: fireball from 42B heading south, every time it's stepped on."
+  },
+  {
+   "n": "42A",
+   "x": 1,
+   "y": 9,
+   "text": "Pressure plate: fireball from 42B heading south, every time it's stepped on."
+  },
+  {
+   "n": "42B",
+   "x": 1,
+   "y": 6,
+   "text": "Fireball hole (see 42A)."
+  },
+  {
+   "n": "43A",
+   "x": 1,
+   "y": 10,
+   "text": "Lever in the west wall. Pull 43A and 43B down: the south door opens for good."
+  },
+  {
+   "n": "43B",
+   "x": 1,
+   "y": 11,
+   "text": "Lever in the west wall (see 43A)."
+  },
+  {
+   "n": "44A",
+   "x": 2,
+   "y": 12,
+   "text": "Pressure plate: fireball from 44C heading west, every time it's stepped on. Also opens the pit at 41B while weighed down."
+  },
+  {
+   "n": "44B",
+   "x": 5,
+   "y": 14,
+   "text": "Pressure plate: fireball from 44C heading west, every time it's stepped on."
+  },
+  {
+   "n": "44C",
+   "x": 5,
+   "y": 12,
+   "text": "Fireball hole (see 44A/44B)."
+  },
+  {
+   "n": "45A",
+   "x": 2,
+   "y": 16,
+   "text": "Pressure plate: fireball from 45B heading north, every time it's stepped on."
+  },
+  {
+   "n": "45B",
+   "x": 1,
+   "y": 16,
+   "text": "Fireball hole (see 45A)."
+  },
+  {
+   "n": "46",
+   "x": 2,
+   "y": 17,
+   "text": "A bulette wanders here."
+  },
+  {
+   "n": "46",
+   "x": 6,
+   "y": 14,
+   "text": "A bulette wanders here."
+  },
+  {
+   "n": "47",
+   "x": 4,
+   "y": 18,
+   "text": "A shell key and a mage scroll of Improved Invisibility."
+  },
+  {
+   "n": "48",
+   "x": 3,
+   "y": 14,
+   "text": "A crimson key - opens the door at temple level 2, location 33."
+  },
+  {
+   "n": "49A",
+   "x": 6,
+   "y": 11,
+   "text": "Fireball trap area - SAVE FIRST. Bulettes wander here and set the plates off too. Pressure plate: fireballs from 49B (south), 49C (west) and 51A (south)."
+  },
+  {
+   "n": "49B",
+   "x": 5,
+   "y": 11,
+   "text": "Fireball hole (see 49A)."
+  },
+  {
+   "n": "49C",
+   "x": 8,
+   "y": 10,
+   "text": "Fireball hole (see 49A)."
+  },
+  {
+   "n": "50A",
+   "x": 7,
+   "y": 12,
+   "text": "Pressure plate: fireballs from 50B heading west and north."
+  },
+  {
+   "n": "50B",
+   "x": 10,
+   "y": 12,
+   "text": "Fireball hole (see 50A)."
+  },
+  {
+   "n": "51A",
+   "x": 9,
+   "y": 12,
+   "text": "Pressure plate: fireballs from 51B (west) and 53A (south)."
+  },
+  {
+   "n": "51B",
+   "x": 7,
+   "y": 11,
+   "text": "Fireball hole (see 51A)."
+  },
+  {
+   "n": "52A",
+   "x": 10,
+   "y": 10,
+   "text": "Pressure plate: fireballs from 52B (north), 52C (west) and 52D (south)."
+  },
+  {
+   "n": "52B",
+   "x": 9,
+   "y": 9,
+   "text": "Fireball hole (see 52A)."
+  },
+  {
+   "n": "52C",
+   "x": 9,
+   "y": 8,
+   "text": "Fireball hole (see 52A)."
+  },
+  {
+   "n": "52D",
+   "x": 8,
+   "y": 7,
+   "text": "Fireball hole (see 52A)."
+  },
+  {
+   "n": "53A",
+   "x": 7,
+   "y": 9,
+   "text": "Pressure plate: fireball from 53B heading west."
+  },
+  {
+   "n": "53B",
+   "x": 10,
+   "y": 7,
+   "text": "Fireball hole (see 53A)."
+  },
+  {
+   "n": "54A",
+   "x": 8,
+   "y": 8,
+   "text": "Pressure plate: fireballs from 54B (south), 54C (west) and 55A (south)."
+  },
+  {
+   "n": "54B",
+   "x": 10,
+   "y": 5,
+   "text": "Fireball hole (see 54A)."
+  },
+  {
+   "n": "54C",
+   "x": 7,
+   "y": 6,
+   "text": "Fireball hole (see 54A)."
+  },
+  {
+   "n": "55A",
+   "x": 5,
+   "y": 7,
+   "text": "Pressure plate: fireball from 55B heading north, every time it's stepped on."
+  },
+  {
+   "n": "55B",
+   "x": 7,
+   "y": 7,
+   "text": "Fireball hole (see 55A)."
+  },
+  {
+   "n": "56A",
+   "x": 7,
+   "y": 5,
+   "text": "Pressure plate: fireball from 56B heading south, every time it's stepped on."
+  },
+  {
+   "n": "56B",
+   "x": 6,
+   "y": 6,
+   "text": "Fireball hole (see 56A)."
+  },
+  {
+   "n": "57",
+   "x": 8,
+   "y": 5,
+   "text": "Polished chrome shield +2 (+2 saves against basilisk/medusa paralysis) - one of six shields needed for azure tower level 4."
+  },
+  {
+   "n": "58",
+   "x": 9,
+   "y": 13,
+   "text": "Shell lock in the west wall: shell key opens the door."
+  },
+  {
+   "n": "59",
+   "x": 5,
+   "y": 20,
+   "text": "Magic mouth in the west wall challenges you: leave ALL spellbooks and holy symbols (paladin's too) in the alcove at 60, then take the teleporter at 61A."
+  },
+  {
+   "n": "60",
+   "x": 6,
+   "y": 21,
+   "text": "Alcove for the challenge (see 59). Your books and symbols turn up at 76 if you win."
+  },
+  {
+   "n": "61A",
+   "x": 5,
+   "y": 19,
+   "text": "Teleporter: to 61C if you left every book and symbol at 60, otherwise to 61B (bulette ambush)."
+  },
+  {
+   "n": "61B",
+   "x": 29,
+   "y": 4,
+   "text": "Arrival if you kept a book or symbol - bulettes at 62 ambush you."
+  },
+  {
+   "n": "61C",
+   "x": 1,
+   "y": 28,
+   "text": "Arrival if you took the challenge properly."
+  },
+  {
+   "n": "62",
+   "x": 28,
+   "y": 4,
+   "text": "A bulette waits here."
+  },
+  {
+   "n": "62",
+   "x": 30,
+   "y": 4,
+   "text": "A bulette waits here."
+  },
+  {
+   "n": "62",
+   "x": 29,
+   "y": 5,
+   "text": "A bulette waits here."
+  },
+  {
+   "n": "63",
+   "x": 29,
+   "y": 3,
+   "text": "Button in the east wall opens the door once the bulettes at 62 are dead."
+  },
+  {
+   "n": "64A",
+   "x": 29,
+   "y": 1,
+   "text": "Teleporter to 64B."
+  },
+  {
+   "n": "64B",
+   "x": 6,
+   "y": 20,
+   "text": "Arrival from 64A."
+  },
+  {
+   "n": "65A",
+   "x": 2,
+   "y": 27,
+   "text": "A bulette waits here."
+  },
+  {
+   "n": "65B",
+   "x": 3,
+   "y": 27,
+   "text": "A bulette waits here."
+  },
+  {
+   "n": "65C",
+   "x": 2,
+   "y": 26,
+   "text": "A bulette waits here."
+  },
+  {
+   "n": "65D",
+   "x": 3,
+   "y": 26,
+   "text": "A bulette waits here. The north wall here is an illusion."
+  },
+  {
+   "n": "66",
+   "x": 3,
+   "y": 23,
+   "text": "Plaque on the north wall: the odds are evened out - come, brave heroes!"
+  },
+  {
+   "n": "67A",
+   "x": 1,
+   "y": 22,
+   "text": "Teleporter to 67B."
+  },
+  {
+   "n": "67B",
+   "x": 3,
+   "y": 21,
+   "text": "Arrival from 67A."
+  },
+  {
+   "n": "68",
+   "x": 3,
+   "y": 19,
+   "text": "Plaque on the north wall: beyond the wall of souls - break through, but it lashes back with every stroke."
+  },
+  {
+   "n": "69",
+   "x": 3,
+   "y": 20,
+   "text": "The wall of souls (west): hit it six times, each hit does 8 damage to the whole party - everyone needs 48+ hit points."
+  },
+  {
+   "n": "70A",
+   "x": 1,
+   "y": 18,
+   "text": "Teleporter to 70B - a greater guardian daemon from 71 rushes you."
+  },
+  {
+   "n": "70B",
+   "x": 0,
+   "y": 30,
+   "text": "Arrival from 70A."
+  },
+  {
+   "n": "71",
+   "x": 5,
+   "y": 30,
+   "text": "A greater guardian daemon. The Eye of Talon lies here."
+  },
+  {
+   "n": "72",
+   "x": 5,
+   "y": 29,
+   "text": "The north wall is an illusion."
+  },
+  {
+   "n": "73A",
+   "x": 6,
+   "y": 23,
+   "text": "Teleporter to 73B."
+  },
+  {
+   "n": "73B",
+   "x": 18,
+   "y": 2,
+   "text": "Arrival from 73A."
+  },
+  {
+   "n": "74",
+   "x": 18,
+   "y": 1,
+   "text": "Polished chrome shield +2 (+2 saves against basilisk/medusa paralysis) - one of six shields needed for azure tower level 4."
+  },
+  {
+   "n": "75",
+   "x": 18,
+   "y": 3,
+   "text": "Plaque on the south wall: who'd guess such a hapless party could beat me - we'll meet again!"
+  },
+  {
+   "n": "76",
+   "x": 17,
+   "y": 1,
+   "text": "Your spellbooks and holy symbols reappear here after winning the challenge (59)."
+  },
+  {
+   "n": "77",
+   "x": 17,
+   "y": 3,
+   "text": "The west wall is an illusion."
+  },
+  {
+   "n": "78",
+   "x": 28,
+   "y": 25,
+   "text": "Stairs north up to azure tower level 3, location 1."
+  },
+  {
+   "n": "79",
+   "x": 22,
+   "y": 5,
+   "text": "You land here from the pits at the frost giant prison level, 7A-7F."
+  },
+  {
+   "n": "79",
+   "x": 23,
+   "y": 5,
+   "text": "You land here from the pits at the frost giant prison level, 7A-7F."
+  },
+  {
+   "n": "79",
+   "x": 24,
+   "y": 5,
+   "text": "You land here from the pits at the frost giant prison level, 7A-7F."
+  },
+  {
+   "n": "79",
+   "x": 25,
+   "y": 5,
+   "text": "You land here from the pits at the frost giant prison level, 7A-7F."
+  },
+  {
+   "n": "79",
+   "x": 26,
+   "y": 5,
+   "text": "You land here from the pits at the frost giant prison level, 7A-7F."
+  },
+  {
+   "n": "79",
+   "x": 25,
+   "y": 6,
+   "text": "You land here from the pits at the frost giant prison level, 7A-7F."
+  },
+  {
+   "n": "80",
+   "x": 24,
+   "y": 3,
+   "text": "You land here from the pits at the frost giant prison level, 9A-9C."
+  },
+  {
+   "n": "80",
+   "x": 25,
+   "y": 3,
+   "text": "You land here from the pits at the frost giant prison level, 9A-9C."
+  },
+  {
+   "n": "80",
+   "x": 26,
+   "y": 3,
+   "text": "You land here from the pits at the frost giant prison level, 9A-9C."
+  }
+ ]
+}

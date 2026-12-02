@@ -1,0 +1,380 @@
+{
+ "level": 14,
+ "name": "Frost Giant Prison Level",
+ "summary": "Aqua-coloured glossy stone. Frost giants imprisoned by Dran. Cycling pit corridors. Save often.",
+ "source": "Location numbers from the SSI clue book maps (p.58, p.51); notes summarised in our own words. Coordinates matched to the game data.",
+ "notes": [
+  {
+   "n": "1",
+   "x": 25,
+   "y": 15,
+   "text": "You land here when Dran opens the pit at azure tower level 4, location 42A. SAVE OFTEN on this level."
+  },
+  {
+   "n": "2",
+   "x": 26,
+   "y": 15,
+   "text": "A mage scroll of Cone of Cold."
+  },
+  {
+   "n": "3",
+   "x": 13,
+   "y": 1,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 16,
+   "y": 1,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 20,
+   "y": 1,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 23,
+   "y": 1,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 28,
+   "y": 1,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 30,
+   "y": 1,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 15,
+   "y": 3,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 18,
+   "y": 3,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 28,
+   "y": 3,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 30,
+   "y": 3,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 31,
+   "y": 4,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 16,
+   "y": 5,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 18,
+   "y": 5,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 28,
+   "y": 5,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 14,
+   "y": 7,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 18,
+   "y": 7,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 22,
+   "y": 7,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 23,
+   "y": 7,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 30,
+   "y": 7,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 15,
+   "y": 8,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 17,
+   "y": 9,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 18,
+   "y": 9,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 22,
+   "y": 9,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 24,
+   "y": 9,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 26,
+   "y": 11,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "3",
+   "x": 26,
+   "y": 14,
+   "text": "A frost giant - attacks on sight and can hurt several of you at once. Save often."
+  },
+  {
+   "n": "4",
+   "x": 21,
+   "y": 1,
+   "text": "The east wall is a one-way illusion: you can walk through going east, not back."
+  },
+  {
+   "n": "5",
+   "x": 15,
+   "y": 10,
+   "text": "The Frost Giant King tells how Dran captured his people, then crumbles to dust. The Tongue of Talon lies where it fell."
+  },
+  {
+   "n": "6",
+   "x": 14,
+   "y": 14,
+   "text": "Portal: stone dagger - to temple level 2, location 36; stone gem - to catacomb level 3, location 17."
+  },
+  {
+   "n": "7A",
+   "x": 26,
+   "y": 5,
+   "text": "Cycling pits 7A-7F. When 7A closes step on; 7B closes soon after - step on. Detour: when 7C closes step onto it and south off the pits; kill the giants to the south. Facing north, wait for 7A-7D to open; after 7A-7C close wait for 7B to open and close again, step to 7B, then onto 7D, 7E, 7F as each closes. Falls to azure tower level 2, location 79."
+  },
+  {
+   "n": "7B",
+   "x": 25,
+   "y": 5,
+   "text": "Cycling pit (see 7A). Falls to azure tower level 2, location 79."
+  },
+  {
+   "n": "7C",
+   "x": 25,
+   "y": 6,
+   "text": "Cycling pit (see 7A). Falls to azure tower level 2, location 79."
+  },
+  {
+   "n": "7D",
+   "x": 24,
+   "y": 5,
+   "text": "Cycling pit (see 7A). Falls to azure tower level 2, location 79."
+  },
+  {
+   "n": "7E",
+   "x": 23,
+   "y": 5,
+   "text": "Cycling pit (see 7A). Falls to azure tower level 2, location 79."
+  },
+  {
+   "n": "7F",
+   "x": 22,
+   "y": 5,
+   "text": "Cycling pit (see 7A). Falls to azure tower level 2, location 79."
+  },
+  {
+   "n": "8A",
+   "x": 21,
+   "y": 4,
+   "text": "Cycling pits 8A-8C. When 8A closes step on; when 8B closes go north onto it and on - kill the giant north of 8B. When 8B closes again step on and face west; 8C stays shut a while: open the west door (a giant comes), back off east then north to 4 to fight. Then cross 8B and go through the west door before 8C opens."
+  },
+  {
+   "n": "8B",
+   "x": 21,
+   "y": 3,
+   "text": "Cycling pit (see 8A). Falls to azure tower level 2, 30A/30B/30D."
+  },
+  {
+   "n": "8C",
+   "x": 20,
+   "y": 3,
+   "text": "Cycling pit (see 8A). Falls to azure tower level 2, 30A/30B/30D."
+  },
+  {
+   "n": "9A",
+   "x": 26,
+   "y": 3,
+   "text": "Cycling pits 9A-9C. Going west: when 9A closes dash to 9B and into the corridor north of it. Going south: when 9A opens go south then west (or wait for 9C and go south then east). Going east: just follow the closing pits 9C-9A. Falls to azure tower level 2, location 80."
+  },
+  {
+   "n": "9B",
+   "x": 25,
+   "y": 3,
+   "text": "Cycling pit (see 9A). Falls to azure tower level 2, location 80."
+  },
+  {
+   "n": "9C",
+   "x": 24,
+   "y": 3,
+   "text": "Cycling pit (see 9A). Falls to azure tower level 2, location 80."
+  },
+  {
+   "n": "44",
+   "x": 6,
+   "y": 2,
+   "text": "Stairs south up to azure tower level 3, location 43."
+  },
+  {
+   "n": "45",
+   "x": 11,
+   "y": 4,
+   "text": "You end up in this room falling through the pits at 48A-48L."
+  },
+  {
+   "n": "46",
+   "x": 12,
+   "y": 8,
+   "text": "Stairs south up to location 47."
+  },
+  {
+   "n": "47",
+   "x": 31,
+   "y": 19,
+   "text": "Stairs north down to location 46."
+  },
+  {
+   "n": "48A",
+   "x": 29,
+   "y": 15,
+   "text": "Pits 48A-48L keep opening and closing. When 48B closes step onto it; 48E and 48H close soon after - go north two onto 48H. When 48K closes step onto it, then onto 48L when it closes, and north to 49. Falling in drops you to 45. (The pits at 51 land you in this room.)"
+  },
+  {
+   "n": "48B",
+   "x": 30,
+   "y": 15,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48C",
+   "x": 31,
+   "y": 15,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48D",
+   "x": 29,
+   "y": 14,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48E",
+   "x": 30,
+   "y": 14,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48F",
+   "x": 31,
+   "y": 14,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48G",
+   "x": 29,
+   "y": 13,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48H",
+   "x": 30,
+   "y": 13,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48I",
+   "x": 31,
+   "y": 13,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48J",
+   "x": 29,
+   "y": 12,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48K",
+   "x": 30,
+   "y": 12,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48L",
+   "x": 31,
+   "y": 12,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "49",
+   "x": 31,
+   "y": 10,
+   "text": "Stairs north up to location 50."
+  },
+  {
+   "n": "52",
+   "x": 3,
+   "y": 16,
+   "text": "Stairs south down to location 53."
+  },
+  {
+   "n": "53",
+   "x": 30,
+   "y": 24,
+   "text": "Stairs north up to location 52."
+  }
+ ]
+}

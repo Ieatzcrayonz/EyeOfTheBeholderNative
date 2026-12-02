@@ -1,0 +1,620 @@
+{
+ "level": 13,
+ "name": "Azure Tower Level 4",
+ "summary": "The medusae's labyrinth: invisible plates release medusae and move walls. Bring all six chrome shields.",
+ "source": "Location numbers from the SSI clue book map (p.55); notes summarised in our own words. Coordinates matched to the game data.",
+ "notes": [
+  {
+   "n": "1",
+   "x": 27,
+   "y": 29,
+   "text": "Stairs north down to azure tower level 3, location 55C. Medusae and aerial servants on this level."
+  },
+  {
+   "n": "2",
+   "x": 29,
+   "y": 29,
+   "text": "An aerial servant - moves in when you reach 1."
+  },
+  {
+   "n": "2",
+   "x": 30,
+   "y": 30,
+   "text": "An aerial servant - moves in when you reach 1."
+  },
+  {
+   "n": "3A",
+   "x": 30,
+   "y": 31,
+   "text": "Teleporter to 3B."
+  },
+  {
+   "n": "3B",
+   "x": 2,
+   "y": 30,
+   "text": "Arrival from 3A."
+  },
+  {
+   "n": "4A",
+   "x": 1,
+   "y": 29,
+   "text": "Teleporter to 4B."
+  },
+  {
+   "n": "4B",
+   "x": 28,
+   "y": 31,
+   "text": "Arrival from 4A."
+  },
+  {
+   "n": "5",
+   "x": 7,
+   "y": 30,
+   "text": "An aerial servant guards the corridor."
+  },
+  {
+   "n": "5",
+   "x": 12,
+   "y": 30,
+   "text": "An aerial servant guards the corridor."
+  },
+  {
+   "n": "6",
+   "x": 16,
+   "y": 28,
+   "text": "Carving of an old elf in the north wall: the guardian of the medusae's labyrinth warns you, then opens the east door."
+  },
+  {
+   "n": "7A",
+   "x": 20,
+   "y": 26,
+   "text": "Six carvings (7A-7F): hang a polished chrome shield in each and the north door opens. Take the shields back afterwards - they protect against the medusae."
+  },
+  {
+   "n": "7B",
+   "x": 20,
+   "y": 28,
+   "text": "Carving: hang a polished chrome shield here (see 7A)."
+  },
+  {
+   "n": "7C",
+   "x": 20,
+   "y": 30,
+   "text": "Carving: hang a polished chrome shield here (see 7A)."
+  },
+  {
+   "n": "7D",
+   "x": 24,
+   "y": 26,
+   "text": "Carving: hang a polished chrome shield here (see 7A)."
+  },
+  {
+   "n": "7E",
+   "x": 24,
+   "y": 28,
+   "text": "Carving: hang a polished chrome shield here (see 7A)."
+  },
+  {
+   "n": "7F",
+   "x": 24,
+   "y": 30,
+   "text": "Carving: hang a polished chrome shield here (see 7A)."
+  },
+  {
+   "n": "8A",
+   "x": 20,
+   "y": 20,
+   "text": "Invisible pressure plate: releases a medusae at each 8B."
+  },
+  {
+   "n": "8B",
+   "x": 19,
+   "y": 18,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "8B",
+   "x": 23,
+   "y": 21,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "8B",
+   "x": 21,
+   "y": 22,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "9A",
+   "x": 28,
+   "y": 24,
+   "text": "Invisible pressure plate: releases a medusae at each 9B."
+  },
+  {
+   "n": "9B",
+   "x": 25,
+   "y": 25,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "9B",
+   "x": 31,
+   "y": 25,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "9B",
+   "x": 28,
+   "y": 27,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "10",
+   "x": 21,
+   "y": 10,
+   "text": "Three medusae attack when the door opens."
+  },
+  {
+   "n": "11A",
+   "x": 17,
+   "y": 23,
+   "text": "Invisible pressure plate: releases a medusae at each 11B."
+  },
+  {
+   "n": "11B",
+   "x": 18,
+   "y": 15,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "11B",
+   "x": 14,
+   "y": 21,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "11B",
+   "x": 15,
+   "y": 23,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "12A",
+   "x": 12,
+   "y": 25,
+   "text": "Invisible plate: toggles - east wall at 12B gone and a wall at 12C, or back again."
+  },
+  {
+   "n": "12B",
+   "x": 13,
+   "y": 22,
+   "text": "Wall toggled by 12A."
+  },
+  {
+   "n": "12C",
+   "x": 14,
+   "y": 25,
+   "text": "Wall toggled by 12A."
+  },
+  {
+   "n": "12C",
+   "x": 17,
+   "y": 20,
+   "text": "Wall toggled by 12A."
+  },
+  {
+   "n": "13",
+   "x": 13,
+   "y": 24,
+   "text": "A tooth key in this alcove."
+  },
+  {
+   "n": "14A",
+   "x": 9,
+   "y": 26,
+   "text": "Invisible pressure plate: releases a medusae at each 14B."
+  },
+  {
+   "n": "14B",
+   "x": 10,
+   "y": 28,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "14B",
+   "x": 11,
+   "y": 28,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "14B",
+   "x": 12,
+   "y": 28,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "15A",
+   "x": 8,
+   "y": 24,
+   "text": "Invisible plate: a wall goes up at 15B (does nothing if 16A was used first)."
+  },
+  {
+   "n": "15B",
+   "x": 4,
+   "y": 24,
+   "text": "Wall (15A)."
+  },
+  {
+   "n": "16A",
+   "x": 7,
+   "y": 25,
+   "text": "Invisible plate: a wall at 16B and the east wall at 16C goes (does nothing if 15A was used first)."
+  },
+  {
+   "n": "16B",
+   "x": 6,
+   "y": 28,
+   "text": "Wall (16A)."
+  },
+  {
+   "n": "16C",
+   "x": 7,
+   "y": 28,
+   "text": "East wall removed (16A)."
+  },
+  {
+   "n": "17A",
+   "x": 7,
+   "y": 20,
+   "text": "Invisible pressure plate: releases two medusae at each 17B."
+  },
+  {
+   "n": "17B",
+   "x": 5,
+   "y": 18,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "17B",
+   "x": 3,
+   "y": 22,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "18A",
+   "x": 1,
+   "y": 22,
+   "text": "Invisible pressure plate: releases two medusae at each 18B."
+  },
+  {
+   "n": "18B",
+   "x": 2,
+   "y": 14,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "18B",
+   "x": 2,
+   "y": 27,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "19",
+   "x": 1,
+   "y": 20,
+   "text": "Spinner: turned 180 degrees - check the compass."
+  },
+  {
+   "n": "20A",
+   "x": 1,
+   "y": 18,
+   "text": "Invisible one-time teleporter to 20B."
+  },
+  {
+   "n": "20B",
+   "x": 1,
+   "y": 24,
+   "text": "Arrival from 20A."
+  },
+  {
+   "n": "21A",
+   "x": 4,
+   "y": 16,
+   "text": "Invisible plate: toggles the west wall at 21B."
+  },
+  {
+   "n": "21B",
+   "x": 5,
+   "y": 14,
+   "text": "Wall toggled by 21A."
+  },
+  {
+   "n": "22A",
+   "x": 5,
+   "y": 8,
+   "text": "Invisible plate: a wall at 22B (does nothing if 28A was used first)."
+  },
+  {
+   "n": "22B",
+   "x": 3,
+   "y": 6,
+   "text": "Wall (22A)."
+  },
+  {
+   "n": "23A",
+   "x": 6,
+   "y": 10,
+   "text": "Invisible pressure plate: releases three medusae at each 23B."
+  },
+  {
+   "n": "23B",
+   "x": 4,
+   "y": 6,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "23B",
+   "x": 4,
+   "y": 9,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "24",
+   "x": 8,
+   "y": 10,
+   "text": "Invisible plate: a wall at 22A and the north door opens - the eleven medusae at 25 come to surround you."
+  },
+  {
+   "n": "25",
+   "x": 8,
+   "y": 9,
+   "text": "Eleven medusae (see 24)."
+  },
+  {
+   "n": "26A",
+   "x": 12,
+   "y": 6,
+   "text": "Invisible plate: removes the south and west walls at 26B."
+  },
+  {
+   "n": "26B",
+   "x": 9,
+   "y": 6,
+   "text": "Walls removed (26A)."
+  },
+  {
+   "n": "27",
+   "x": 11,
+   "y": 3,
+   "text": "A medusa guards a mage scroll of Invisibility 10' and the stone dagger portal key."
+  },
+  {
+   "n": "28A",
+   "x": 3,
+   "y": 8,
+   "text": "Invisible plate: a wall at 28B (does nothing if 22A was used first)."
+  },
+  {
+   "n": "28B",
+   "x": 1,
+   "y": 5,
+   "text": "Wall (28A)."
+  },
+  {
+   "n": "29A",
+   "x": 1,
+   "y": 8,
+   "text": "Invisible plate (one use): south wall at 29B goes, a wall at 29C, east walls at 29D go."
+  },
+  {
+   "n": "29B",
+   "x": 2,
+   "y": 10,
+   "text": "South wall removed (29A)."
+  },
+  {
+   "n": "29C",
+   "x": 1,
+   "y": 12,
+   "text": "Wall (29A)."
+  },
+  {
+   "n": "29C",
+   "x": 3,
+   "y": 12,
+   "text": "Wall (29A)."
+  },
+  {
+   "n": "29C",
+   "x": 1,
+   "y": 14,
+   "text": "Wall (29A)."
+  },
+  {
+   "n": "29C",
+   "x": 3,
+   "y": 14,
+   "text": "Wall (29A)."
+  },
+  {
+   "n": "29D",
+   "x": 1,
+   "y": 15,
+   "text": "East wall removed (29A)."
+  },
+  {
+   "n": "29D",
+   "x": 1,
+   "y": 16,
+   "text": "East wall removed (29A)."
+  },
+  {
+   "n": "30A",
+   "x": 4,
+   "y": 1,
+   "text": "Invisible pressure plate: releases three medusae at each 30B."
+  },
+  {
+   "n": "30B",
+   "x": 2,
+   "y": 1,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "30B",
+   "x": 6,
+   "y": 2,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "30B",
+   "x": 5,
+   "y": 3,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "31A",
+   "x": 14,
+   "y": 1,
+   "text": "Invisible pressure plate: releases three medusae at 31B."
+  },
+  {
+   "n": "31B",
+   "x": 7,
+   "y": 5,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "32B",
+   "x": 16,
+   "y": 4,
+   "text": "Wall put up by 32A (32A does nothing if 33A was used first)."
+  },
+  {
+   "n": "33A",
+   "x": 13,
+   "y": 2,
+   "text": "Invisible plate: a wall at 33B (does nothing if 32A was used first)."
+  },
+  {
+   "n": "33B",
+   "x": 15,
+   "y": 4,
+   "text": "Wall (33A)."
+  },
+  {
+   "n": "34A",
+   "x": 14,
+   "y": 7,
+   "text": "Invisible pressure plate: releases two medusae at 34B."
+  },
+  {
+   "n": "34B",
+   "x": 17,
+   "y": 4,
+   "text": "Medusa (released from its plate)."
+  },
+  {
+   "n": "35A",
+   "x": 15,
+   "y": 13,
+   "text": "This door opens when medusae hold down all four plates 35B-35E. Lure one onto a plate, Hold Person/Hold Monster it, and shut the doors on it; do 35E last. Be quick - they open doors."
+  },
+  {
+   "n": "35B",
+   "x": 11,
+   "y": 14,
+   "text": "Plate for a trapped medusa (see 35A)."
+  },
+  {
+   "n": "35C",
+   "x": 9,
+   "y": 16,
+   "text": "Plate for a trapped medusa (see 35A)."
+  },
+  {
+   "n": "35D",
+   "x": 13,
+   "y": 16,
+   "text": "Plate for a trapped medusa (see 35A)."
+  },
+  {
+   "n": "35E",
+   "x": 11,
+   "y": 18,
+   "text": "Plate for a trapped medusa - do this one last (see 35A)."
+  },
+  {
+   "n": "36",
+   "x": 11,
+   "y": 21,
+   "text": "Plaque on the south wall: trap the ladies to weight the plates."
+  },
+  {
+   "n": "37",
+   "x": 24,
+   "y": 2,
+   "text": "Three femurs, a skull and the Hilt of Talon."
+  },
+  {
+   "n": "38",
+   "x": 25,
+   "y": 2,
+   "text": "Two femurs, a skull and a mage scroll of Flesh to Stone."
+  },
+  {
+   "n": "39",
+   "x": 25,
+   "y": 1,
+   "text": "Secret button low on the north wall opens a passage in the east wall."
+  },
+  {
+   "n": "40",
+   "x": 25,
+   "y": 4,
+   "text": "Tooth lock in the west wall: tooth key opens the door."
+  },
+  {
+   "n": "41A",
+   "x": 25,
+   "y": 9,
+   "text": "Banner on the south wall: click it and a mage scroll of Cone of Cold drops at 41B."
+  },
+  {
+   "n": "41B",
+   "x": 25,
+   "y": 11,
+   "text": "The scroll lands here (41A)."
+  },
+  {
+   "n": "42A",
+   "x": 25,
+   "y": 15,
+   "text": "Pressure plate: transparent walls appear at 42B, then Dran shows up and opens a pit under you - down to the frost giant prison level, location 1."
+  },
+  {
+   "n": "42B",
+   "x": 25,
+   "y": 14,
+   "text": "Transparent wall (42A)."
+  },
+  {
+   "n": "42B",
+   "x": 24,
+   "y": 15,
+   "text": "Transparent wall (42A)."
+  },
+  {
+   "n": "42B",
+   "x": 26,
+   "y": 15,
+   "text": "Transparent wall (42A)."
+  },
+  {
+   "n": "42B",
+   "x": 25,
+   "y": 16,
+   "text": "Transparent wall (42A)."
+  }
+ ]
+}

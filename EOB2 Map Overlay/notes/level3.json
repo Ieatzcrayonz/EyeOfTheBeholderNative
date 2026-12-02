@@ -1,0 +1,452 @@
+{
+ "level": 3,
+ "name": "Catacomb Levels 3 and 4",
+ "summary": "Fitted stones, dead moss. Margoyles and gelatinous cubes; no resting on catacomb 3. Catacomb 4 (west part, C4- notes) is the giant ant lair.",
+ "source": "Location numbers from the SSI clue book maps (p.23, p.26); notes summarised in our own words. Coordinates matched to the game data.",
+ "notes": [
+  {
+   "n": "1",
+   "x": 26,
+   "y": 2,
+   "text": "Stairs up to catacomb level 2, location 45C."
+  },
+  {
+   "n": "2",
+   "x": 27,
+   "y": 2,
+   "text": "Writing on the east wall: no turning back, all who enter are doomed."
+  },
+  {
+   "n": "3",
+   "x": 27,
+   "y": 5,
+   "text": "Trip stone: stepping over it shuts the door to the north - you are stuck on this level. NOTE: you can't rest anywhere here, so rest, memorise and save before coming down."
+  },
+  {
+   "n": "4A",
+   "x": 22,
+   "y": 5,
+   "text": "Button in the north wall turns off the spinning corridor to the west - press it before reaching 4B."
+  },
+  {
+   "n": "4B",
+   "x": 21,
+   "y": 5,
+   "text": "Spinner: each step in turns you 90 degrees anticlockwise, unless the button at 4A was pressed."
+  },
+  {
+   "n": "4C",
+   "x": 19,
+   "y": 3,
+   "text": "Spinner: each step in turns you 90 degrees anticlockwise, unless the button at 4A was pressed."
+  },
+  {
+   "n": "4D",
+   "x": 17,
+   "y": 5,
+   "text": "Spinner: each step in turns you 90 degrees anticlockwise, unless the button at 4A was pressed."
+  },
+  {
+   "n": "4E",
+   "x": 19,
+   "y": 7,
+   "text": "Spinner: each step in turns you 90 degrees anticlockwise, unless the button at 4A was pressed."
+  },
+  {
+   "n": "5",
+   "x": 14,
+   "y": 5,
+   "text": "The west wall is an illusion."
+  },
+  {
+   "n": "6",
+   "x": 13,
+   "y": 9,
+   "text": "A gelatinous cube. Under it: potion of healing, a spider key, a skull. Button on the east wall opens the south door."
+  },
+  {
+   "n": "7",
+   "x": 12,
+   "y": 11,
+   "text": "Pressure plate: opens the south door when you or an item are on it, then stays down."
+  },
+  {
+   "n": "8",
+   "x": 12,
+   "y": 14,
+   "text": "Staff +1 and a skull."
+  },
+  {
+   "n": "9A",
+   "x": 13,
+   "y": 14,
+   "text": "Long sword -2 \"Hath Kull\", shield +1, bracers of protection +5. Take any of them and the walls at 9B and 9C vanish, the door shuts, and the margoyles from 10 attack."
+  },
+  {
+   "n": "9B",
+   "x": 13,
+   "y": 13,
+   "text": "This wall vanishes (see 9A)."
+  },
+  {
+   "n": "9C",
+   "x": 13,
+   "y": 15,
+   "text": "This wall vanishes (see 9A)."
+  },
+  {
+   "n": "10",
+   "x": 15,
+   "y": 13,
+   "text": "Five margoyles wait here (see 9A)."
+  },
+  {
+   "n": "11",
+   "x": 16,
+   "y": 13,
+   "text": "Button on the east wall reopens the door 9A closed."
+  },
+  {
+   "n": "12",
+   "x": 10,
+   "y": 1,
+   "text": "Spider lock in the north wall: a spider key opens the way to the stairs down to catacomb level 4, location 1."
+  },
+  {
+   "n": "13",
+   "x": 24,
+   "y": 18,
+   "text": "Mage scroll of Remove Curse."
+  },
+  {
+   "n": "14",
+   "x": 19,
+   "y": 15,
+   "text": "Two margoyles guard this room."
+  },
+  {
+   "n": "15",
+   "x": 21,
+   "y": 22,
+   "text": "Spider lock in the west wall: spider key opens the west door."
+  },
+  {
+   "n": "16",
+   "x": 17,
+   "y": 22,
+   "text": "Robe +1, mage scroll of Haste and an amulet."
+  },
+  {
+   "n": "17",
+   "x": 17,
+   "y": 23,
+   "text": "Portal on the west wall - needs the stone dagger or the stone gem. The stone gem takes you to temple level 2, location 36."
+  },
+  {
+   "n": "18",
+   "x": 17,
+   "y": 24,
+   "text": "Three iron rations and a spider key."
+  },
+  {
+   "n": "19",
+   "x": 25,
+   "y": 23,
+   "text": "Spider lock in the south wall: spider key opens the door just west of it."
+  },
+  {
+   "n": "20A",
+   "x": 23,
+   "y": 26,
+   "text": "Pressure plate (see 20E)."
+  },
+  {
+   "n": "20B",
+   "x": 24,
+   "y": 26,
+   "text": "Pressure plate (see 20E)."
+  },
+  {
+   "n": "20C",
+   "x": 25,
+   "y": 26,
+   "text": "Pressure plate (see 20E)."
+  },
+  {
+   "n": "20D",
+   "x": 23,
+   "y": 27,
+   "text": "Pressure plate (see 20E)."
+  },
+  {
+   "n": "20E",
+   "x": 24,
+   "y": 27,
+   "text": "Nine pressure plates (20A-20I). Wall writing at 20G: leave many things behind. Put an item on 20A, 20C, 20G and 20I, then step on 20E: the south door opens. Leave an item on 20E while standing on it to keep it open."
+  },
+  {
+   "n": "20F",
+   "x": 25,
+   "y": 27,
+   "text": "Pressure plate (see 20E)."
+  },
+  {
+   "n": "20G",
+   "x": 23,
+   "y": 28,
+   "text": "Pressure plate (see 20E)."
+  },
+  {
+   "n": "20H",
+   "x": 24,
+   "y": 28,
+   "text": "Pressure plate (see 20E)."
+  },
+  {
+   "n": "20I",
+   "x": 25,
+   "y": 28,
+   "text": "Pressure plate (see 20E)."
+  },
+  {
+   "n": "21",
+   "x": 24,
+   "y": 30,
+   "text": "Secret button on the east wall reveals a hidden passage."
+  },
+  {
+   "n": "22",
+   "x": 21,
+   "y": 29,
+   "text": "Six margoyles guard this area."
+  },
+  {
+   "n": "23",
+   "x": 18,
+   "y": 26,
+   "text": "Secret button on the north wall opens a passage."
+  },
+  {
+   "n": "24",
+   "x": 17,
+   "y": 30,
+   "text": "The west wall is an illusion."
+  },
+  {
+   "n": "25",
+   "x": 15,
+   "y": 29,
+   "text": "Five margoyles guard this area."
+  },
+  {
+   "n": "26",
+   "x": 13,
+   "y": 26,
+   "text": "The north wall is an illusion."
+  },
+  {
+   "n": "27",
+   "x": 14,
+   "y": 22,
+   "text": "North-wall niche: two arrows +1, a darkmoon key, a fire sphere (one fireball, any character can throw it), potion of healing, potion of extra healing."
+  },
+  {
+   "n": "28",
+   "x": 12,
+   "y": 22,
+   "text": "North-wall niche: spider key, fire sphere and the stone gem (a portal key). An axe on the floor."
+  },
+  {
+   "n": "29",
+   "x": 11,
+   "y": 22,
+   "text": "Secret button on the west wall reveals a hidden room."
+  },
+  {
+   "n": "30",
+   "x": 9,
+   "y": 22,
+   "text": "Long bow, eight arrows +2 and the cloak of protection +3 \"Moonshade\"."
+  },
+  {
+   "n": "31",
+   "x": 27,
+   "y": 27,
+   "text": "A margoyle guards this hidden passage."
+  },
+  {
+   "n": "32",
+   "x": 30,
+   "y": 23,
+   "text": "Secret button on the north wall opens a passage."
+  },
+  {
+   "n": "33",
+   "x": 30,
+   "y": 20,
+   "text": "Three margoyles; one drops a grey key."
+  },
+  {
+   "n": "34",
+   "x": 30,
+   "y": 19,
+   "text": "Darkmoon lock in the west wall: darkmoon key opens the north door."
+  },
+  {
+   "n": "35",
+   "x": 30,
+   "y": 16,
+   "text": "Darkmoon lock in the west wall: darkmoon key opens the north door."
+  },
+  {
+   "n": "36",
+   "x": 29,
+   "y": 12,
+   "text": "Spider lock in the west wall: spider key opens the north door."
+  },
+  {
+   "n": "37",
+   "x": 29,
+   "y": 10,
+   "text": "East-wall niche: a darkmoon key and the horn \"South Wind\". Stairs up to location 38."
+  },
+  {
+   "n": "38",
+   "x": 29,
+   "y": 6,
+   "text": "Stairs down to location 37."
+  },
+  {
+   "n": "39",
+   "x": 29,
+   "y": 5,
+   "text": "Stairs up to catacomb level 2 sublevel 2, location 48. A grey lock in the east wall opens a secret niche: mage scrolls of Detect Magic, Shocking Grasp and Fireball, cleric scroll of Raise Dead."
+  },
+  {
+   "n": "C4-1",
+   "x": 5,
+   "y": 1,
+   "text": "Catacomb 4: stairs up to catacomb level 3, location 12."
+  },
+  {
+   "n": "C4-2",
+   "x": 6,
+   "y": 4,
+   "text": "Big scratch marks on the walls."
+  },
+  {
+   "n": "C4-2",
+   "x": 10,
+   "y": 7,
+   "text": "Big scratch marks on the walls."
+  },
+  {
+   "n": "C4-3",
+   "x": 0,
+   "y": 4,
+   "text": "A rock, a spider key, two femurs, two skulls."
+  },
+  {
+   "n": "C4-4",
+   "x": 0,
+   "y": 3,
+   "text": "Ant lair entrance in the north wall - too small for you, but giant ants come out now and then."
+  },
+  {
+   "n": "C4-4",
+   "x": 1,
+   "y": 19,
+   "text": "Ant lair entrance in the north wall - too small for you, but giant ants come out now and then."
+  },
+  {
+   "n": "C4-5",
+   "x": 5,
+   "y": 9,
+   "text": "Broken clay jars."
+  },
+  {
+   "n": "C4-5",
+   "x": 6,
+   "y": 10,
+   "text": "Broken clay jars."
+  },
+  {
+   "n": "C4-5",
+   "x": 6,
+   "y": 12,
+   "text": "Broken clay jars."
+  },
+  {
+   "n": "C4-5",
+   "x": 0,
+   "y": 13,
+   "text": "Broken clay jars."
+  },
+  {
+   "n": "C4-5",
+   "x": 2,
+   "y": 17,
+   "text": "Broken clay jars."
+  },
+  {
+   "n": "C4-5",
+   "x": 3,
+   "y": 18,
+   "text": "Broken clay jars."
+  },
+  {
+   "n": "C4-5",
+   "x": 5,
+   "y": 18,
+   "text": "Broken clay jars."
+  },
+  {
+   "n": "C4-6",
+   "x": 5,
+   "y": 11,
+   "text": "A femur, a skull, two rocks and the dagger +2 \"Sa Shull\"."
+  },
+  {
+   "n": "C4-7",
+   "x": 5,
+   "y": 13,
+   "text": "Two femurs."
+  },
+  {
+   "n": "C4-8",
+   "x": 7,
+   "y": 11,
+   "text": "Giant ant ichor, three darts, a dagger +1 and a dagger."
+  },
+  {
+   "n": "C4-9",
+   "x": 7,
+   "y": 12,
+   "text": "Leather boots and a femur."
+  },
+  {
+   "n": "C4-10",
+   "x": 7,
+   "y": 13,
+   "text": "Shield +1 and a femur."
+  },
+  {
+   "n": "C4-11",
+   "x": 7,
+   "y": 14,
+   "text": "Chain mail, a dagger, a long sword -2 and a darkmoon key."
+  },
+  {
+   "n": "C4-12",
+   "x": 7,
+   "y": 15,
+   "text": "A skull and a helm."
+  },
+  {
+   "n": "C4-13",
+   "x": 1,
+   "y": 20,
+   "text": "Helm, plate mail, leather boots, potion of cure poison, long sword +1 and the horn \"West Wind\"."
+  }
+ ]
+}

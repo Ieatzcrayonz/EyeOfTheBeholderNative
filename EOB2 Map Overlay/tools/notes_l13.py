@@ -1,0 +1,66 @@
+"""Azure Tower Level 4 (game level 13). Clue book p.55-57. Read from a fully labelled overlay
+(tools/matchmap.py with FORCE) corrected by +2 rows - checked against the items (27 stone
+dagger, 37 Hilt of Talon, 38, 13 tooth key), the stairs (1) and the pit at 42A."""
+import json, os
+root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+def rel(n, k=""): return "Invisible pressure plate: releases %smedusae at %s." % (k, n)
+MED = "Medusa (released from its plate)."
+CARV = "Carving: hang a polished chrome shield here (see 7A)."
+N = [
+    ("1", 27, 29, "Stairs north down to azure tower level 3, location 55C. Medusae and aerial servants on this level."),
+    ("2", 29, 29, "An aerial servant - moves in when you reach 1."), ("2", 30, 30, "An aerial servant - moves in when you reach 1."),
+    ("3A", 30, 31, "Teleporter to 3B."), ("3B", 2, 30, "Arrival from 3A."),
+    ("4A", 1, 29, "Teleporter to 4B."), ("4B", 28, 31, "Arrival from 4A."),
+    ("5", 7, 30, "An aerial servant guards the corridor."), ("5", 12, 30, "An aerial servant guards the corridor."),
+    ("6", 16, 28, "Carving of an old elf in the north wall: the guardian of the medusae's labyrinth warns you, then opens the east door."),
+    ("7A", 20, 26, "Six carvings (7A-7F): hang a polished chrome shield in each and the north door opens. Take the shields back afterwards - they protect against the medusae."),
+    ("7B", 20, 28, CARV), ("7C", 20, 30, CARV), ("7D", 24, 26, CARV), ("7E", 24, 28, CARV), ("7F", 24, 30, CARV),
+    ("8A", 20, 20, rel("each 8B", "a ")), ("8B", 19, 18, MED), ("8B", 23, 21, MED), ("8B", 21, 22, MED),
+    ("9A", 28, 24, rel("each 9B", "a ")), ("9B", 25, 25, MED), ("9B", 31, 25, MED), ("9B", 28, 27, MED),
+    ("10", 21, 10, "Three medusae attack when the door opens."),
+    ("11A", 17, 23, rel("each 11B", "a ")), ("11B", 18, 15, MED), ("11B", 14, 21, MED), ("11B", 15, 23, MED),
+    ("12A", 12, 25, "Invisible plate: toggles - east wall at 12B gone and a wall at 12C, or back again."),
+    ("12B", 13, 22, "Wall toggled by 12A."), ("12C", 14, 25, "Wall toggled by 12A."), ("12C", 17, 20, "Wall toggled by 12A."),
+    ("13", 13, 24, "A tooth key in this alcove."),
+    ("14A", 9, 26, rel("each 14B", "a ")), ("14B", 10, 28, MED), ("14B", 11, 28, MED), ("14B", 12, 28, MED),
+    ("15A", 8, 24, "Invisible plate: a wall goes up at 15B (does nothing if 16A was used first)."), ("15B", 4, 24, "Wall (15A)."),
+    ("16A", 7, 25, "Invisible plate: a wall at 16B and the east wall at 16C goes (does nothing if 15A was used first)."),
+    ("16B", 6, 28, "Wall (16A)."), ("16C", 7, 28, "East wall removed (16A)."),
+    ("17A", 7, 20, rel("each 17B", "two ")), ("17B", 5, 18, MED), ("17B", 3, 22, MED),
+    ("18A", 1, 22, rel("each 18B", "two ")), ("18B", 2, 14, MED), ("18B", 2, 27, MED),
+    ("19", 1, 20, "Spinner: turned 180 degrees - check the compass."),
+    ("20A", 1, 18, "Invisible one-time teleporter to 20B."), ("20B", 1, 24, "Arrival from 20A."),
+    ("21A", 4, 16, "Invisible plate: toggles the west wall at 21B."), ("21B", 5, 14, "Wall toggled by 21A."),
+    ("22A", 5, 8, "Invisible plate: a wall at 22B (does nothing if 28A was used first)."), ("22B", 3, 6, "Wall (22A)."),
+    ("23A", 6, 10, rel("each 23B", "three ")), ("23B", 4, 6, MED), ("23B", 4, 9, MED),
+    ("24", 8, 10, "Invisible plate: a wall at 22A and the north door opens - the eleven medusae at 25 come to surround you."),
+    ("25", 8, 9, "Eleven medusae (see 24)."),
+    ("26A", 12, 6, "Invisible plate: removes the south and west walls at 26B."), ("26B", 9, 6, "Walls removed (26A)."),
+    ("27", 11, 3, "A medusa guards a mage scroll of Invisibility 10' and the stone dagger portal key."),
+    ("28A", 3, 8, "Invisible plate: a wall at 28B (does nothing if 22A was used first)."), ("28B", 1, 5, "Wall (28A)."),
+    ("29A", 1, 8, "Invisible plate (one use): south wall at 29B goes, a wall at 29C, east walls at 29D go."),
+    ("29B", 2, 10, "South wall removed (29A)."),
+    ("29C", 1, 12, "Wall (29A)."), ("29C", 3, 12, "Wall (29A)."), ("29C", 1, 14, "Wall (29A)."), ("29C", 3, 14, "Wall (29A)."),
+    ("29D", 1, 15, "East wall removed (29A)."), ("29D", 1, 16, "East wall removed (29A)."),
+    ("30A", 4, 1, rel("each 30B", "three ")), ("30B", 2, 1, MED), ("30B", 6, 2, MED), ("30B", 5, 3, MED),
+    ("31A", 14, 1, rel("31B", "three ")), ("31B", 7, 5, MED),
+    ("32B", 16, 4, "Wall put up by 32A (32A does nothing if 33A was used first)."),
+    ("33A", 13, 2, "Invisible plate: a wall at 33B (does nothing if 32A was used first)."), ("33B", 15, 4, "Wall (33A)."),
+    ("34A", 14, 7, rel("34B", "two ")), ("34B", 17, 4, MED),
+    ("35A", 15, 13, "This door opens when medusae hold down all four plates 35B-35E. Lure one onto a plate, Hold Person/Hold Monster it, and shut the doors on it; do 35E last. Be quick - they open doors."),
+    ("35B", 11, 14, "Plate for a trapped medusa (see 35A)."), ("35C", 9, 16, "Plate for a trapped medusa (see 35A)."),
+    ("35D", 13, 16, "Plate for a trapped medusa (see 35A)."), ("35E", 11, 18, "Plate for a trapped medusa - do this one last (see 35A)."),
+    ("36", 11, 21, "Plaque on the south wall: trap the ladies to weight the plates."),
+    ("37", 24, 2, "Three femurs, a skull and the Hilt of Talon."),
+    ("38", 25, 2, "Two femurs, a skull and a mage scroll of Flesh to Stone."),
+    ("39", 25, 1, "Secret button low on the north wall opens a passage in the east wall."),
+    ("40", 25, 4, "Tooth lock in the west wall: tooth key opens the door."),
+    ("41A", 25, 9, "Banner on the south wall: click it and a mage scroll of Cone of Cold drops at 41B."), ("41B", 25, 11, "The scroll lands here (41A)."),
+    ("42A", 25, 15, "Pressure plate: transparent walls appear at 42B, then Dran shows up and opens a pit under you - down to the frost giant prison level, location 1."),
+    ("42B", 25, 14, "Transparent wall (42A)."), ("42B", 24, 15, "Transparent wall (42A)."), ("42B", 26, 15, "Transparent wall (42A)."), ("42B", 25, 16, "Transparent wall (42A)."),
+]
+json.dump({"level": 13, "name": "Azure Tower Level 4", "summary": "The medusae's labyrinth: invisible plates release medusae and move walls. Bring all six chrome shields.",
+           "source": "Location numbers from the SSI clue book map (p.55); notes summarised in our own words. Coordinates matched to the game data.",
+           "notes": [{"n": n, "x": x, "y": y, "text": t} for n, x, y, t in N]},
+          open(os.path.join(root, 'notes', 'level13.json'), 'w', encoding='utf-8'), indent=1)
+print('level 13', len(N), 'notes')

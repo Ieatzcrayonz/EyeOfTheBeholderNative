@@ -1,0 +1,440 @@
+{
+ "level": 15,
+ "name": "Crimson Tower Level 1",
+ "summary": "Brass walls, carpeted floors. Hell hounds and Darkmoon mages. Coins open the way; spheres of fire lift you to Dran.",
+ "source": "Location numbers from the SSI clue book map (p.61); notes summarised in our own words. Coordinates matched to the game data.",
+ "notes": [
+  {
+   "n": "1",
+   "x": 1,
+   "y": 16,
+   "text": "Stairs east down to temple level 2, location 48. Hell hounds and Darkmoon mages on this level."
+  },
+  {
+   "n": "2A",
+   "x": 4,
+   "y": 15,
+   "text": "Lever in the west wall: turns the invisible teleporters at 2B on (up, as found) and off. On, they send you to 2C."
+  },
+  {
+   "n": "2B",
+   "x": 1,
+   "y": 18,
+   "text": "Invisible teleporter to 2C while the lever at 2A is up."
+  },
+  {
+   "n": "2C",
+   "x": 1,
+   "y": 14,
+   "text": "Arrival from 2B."
+  },
+  {
+   "n": "3A",
+   "x": 8,
+   "y": 16,
+   "text": "Lever in the east wall: turns the invisible teleporters at 3B on (up) and off. On, they send you to 3C."
+  },
+  {
+   "n": "3B",
+   "x": 6,
+   "y": 15,
+   "text": "Invisible teleporter to 3C while the lever at 3A is up."
+  },
+  {
+   "n": "3C",
+   "x": 6,
+   "y": 12,
+   "text": "Arrival from 3B."
+  },
+  {
+   "n": "4",
+   "x": 0,
+   "y": 11,
+   "text": "Triangular niche in the north wall turns any small item into a sphere of fire - every time. A Darkmoon mage patrols here; drops a crimson ring."
+  },
+  {
+   "n": "5",
+   "x": 1,
+   "y": 22,
+   "text": "Stairs east down to temple level 2, location 50."
+  },
+  {
+   "n": "6",
+   "x": 8,
+   "y": 21,
+   "text": "Banner on the north wall: click it for a crimson ring."
+  },
+  {
+   "n": "7A",
+   "x": 8,
+   "y": 24,
+   "text": "Teleporter to 7B."
+  },
+  {
+   "n": "7B",
+   "x": 4,
+   "y": 23,
+   "text": "Arrival from 7A."
+  },
+  {
+   "n": "8A",
+   "x": 9,
+   "y": 25,
+   "text": "One-time teleporter to 8B; once gone you can reach the crimson-ring hole at 8C."
+  },
+  {
+   "n": "8B",
+   "x": 4,
+   "y": 25,
+   "text": "Sticky paper on the floor: in a hand it sticks for good and the hand is useless (the backpack is fine). Needed at 13A."
+  },
+  {
+   "n": "8C",
+   "x": 10,
+   "y": 25,
+   "text": "Crimson-ring hole in the east wall: put a ring in and a hole opens - through it to 8D."
+  },
+  {
+   "n": "8D",
+   "x": 12,
+   "y": 25,
+   "text": "Arrival through the hole at 8C."
+  },
+  {
+   "n": "9",
+   "x": 8,
+   "y": 26,
+   "text": "Teleporter to 8B."
+  },
+  {
+   "n": "10A",
+   "x": 4,
+   "y": 24,
+   "text": "Teleporter to 10B."
+  },
+  {
+   "n": "10B",
+   "x": 3,
+   "y": 21,
+   "text": "Arrival from 10A."
+  },
+  {
+   "n": "11",
+   "x": 3,
+   "y": 25,
+   "text": "Teleporter to location 1 of this level."
+  },
+  {
+   "n": "12A",
+   "x": 4,
+   "y": 26,
+   "text": "Teleporter to 12B."
+  },
+  {
+   "n": "12B",
+   "x": 8,
+   "y": 25,
+   "text": "Arrival from 12A."
+  },
+  {
+   "n": "13A",
+   "x": 12,
+   "y": 23,
+   "text": "Two crimson rings and a mage scroll of Fear - they hop to 13B, 13C, 13D and back as you step in. Put the sticky paper (8B) down with them and you can pick them up."
+  },
+  {
+   "n": "13B",
+   "x": 13,
+   "y": 23,
+   "text": "The hopping treasure (see 13A)."
+  },
+  {
+   "n": "13C",
+   "x": 14,
+   "y": 23,
+   "text": "The hopping treasure (see 13A)."
+  },
+  {
+   "n": "13D",
+   "x": 15,
+   "y": 23,
+   "text": "The hopping treasure (see 13A)."
+  },
+  {
+   "n": "14A",
+   "x": 16,
+   "y": 23,
+   "text": "Plaque on the north wall: ringmaster am I - watch me fly!"
+  },
+  {
+   "n": "14B",
+   "x": 17,
+   "y": 23,
+   "text": "Crimson-ring hole in the east wall: opens a hole through to 14C."
+  },
+  {
+   "n": "14C",
+   "x": 18,
+   "y": 23,
+   "text": "Arrival through the hole at 14B."
+  },
+  {
+   "n": "15",
+   "x": 19,
+   "y": 23,
+   "text": "Plaque on the east wall: one ring to bind them all!"
+  },
+  {
+   "n": "16",
+   "x": 26,
+   "y": 22,
+   "text": "A brass coin, \"Mapaj\" (for Ojel at 22)."
+  },
+  {
+   "n": "17A",
+   "x": 26,
+   "y": 23,
+   "text": "Illusionary walls all around (17A-17F)."
+  },
+  {
+   "n": "17B",
+   "x": 25,
+   "y": 23,
+   "text": "Illusionary walls all around (17A-17F)."
+  },
+  {
+   "n": "17C",
+   "x": 23,
+   "y": 22,
+   "text": "Illusionary walls all around (17A-17F). Plate mail +3."
+  },
+  {
+   "n": "17D",
+   "x": 24,
+   "y": 23,
+   "text": "Illusionary walls all around (17A-17F)."
+  },
+  {
+   "n": "17E",
+   "x": 23,
+   "y": 24,
+   "text": "Illusionary walls all around (17A-17F). Robe of protection +2 and a brass coin, \"Shall Rejoice\" (for Ojel)."
+  },
+  {
+   "n": "17F",
+   "x": 22,
+   "y": 23,
+   "text": "Illusionary walls all around (17A-17F). Stairs west up to location 18."
+  },
+  {
+   "n": "18",
+   "x": 27,
+   "y": 15,
+   "text": "Stairs east down to 17F."
+  },
+  {
+   "n": "19",
+   "x": 26,
+   "y": 15,
+   "text": "The \"living\" room: walls shift at random with every step - keep moving and everything comes within reach."
+  },
+  {
+   "n": "20",
+   "x": 28,
+   "y": 13,
+   "text": "A frost giant Dran shrank; he warns you and turns to stone."
+  },
+  {
+   "n": "21",
+   "x": 26,
+   "y": 20,
+   "text": "Insal hangs on the east wall (if you freed him in catacomb 1). He's sorry for stealing and throws you a coin for a door at 32A/32B."
+  },
+  {
+   "n": "22",
+   "x": 21,
+   "y": 12,
+   "text": "Ojel, a frost giant half turned into a tree. Touch him and give him the coins Mapaj and Shall Rejoice: he gives you a coin for a door at 32A/32B."
+  },
+  {
+   "n": "23",
+   "x": 20,
+   "y": 15,
+   "text": "Stairs west up to location 24."
+  },
+  {
+   "n": "24",
+   "x": 21,
+   "y": 2,
+   "text": "Stairs east down to location 23."
+  },
+  {
+   "n": "25",
+   "x": 22,
+   "y": 4,
+   "text": "The south wall is an illusion."
+  },
+  {
+   "n": "26",
+   "x": 27,
+   "y": 4,
+   "text": "A hell hound guards this corridor."
+  },
+  {
+   "n": "27",
+   "x": 24,
+   "y": 6,
+   "text": "Two Darkmoon mages; one drops non-magical bracers of protection."
+  },
+  {
+   "n": "28",
+   "x": 24,
+   "y": 8,
+   "text": "The south wall is an illusion."
+  },
+  {
+   "n": "29A",
+   "x": 25,
+   "y": 10,
+   "text": "Invisible teleporter to 29B - no sign you've moved."
+  },
+  {
+   "n": "29B",
+   "x": 25,
+   "y": 8,
+   "text": "Arrival from 29A."
+  },
+  {
+   "n": "30",
+   "x": 21,
+   "y": 10,
+   "text": "Stairs west up to location 31."
+  },
+  {
+   "n": "31",
+   "x": 8,
+   "y": 10,
+   "text": "Stairs east down to location 30."
+  },
+  {
+   "n": "32A",
+   "x": 6,
+   "y": 10,
+   "text": "Coin slot in the west wall: a coin (from Insal or Ojel) opens the west door."
+  },
+  {
+   "n": "32B",
+   "x": 7,
+   "y": 9,
+   "text": "Coin slot in the north wall: a coin opens the north door."
+  },
+  {
+   "n": "33",
+   "x": 1,
+   "y": 4,
+   "text": "Two Darkmoon mages; one drops non-magical bracers or ring of protection."
+  },
+  {
+   "n": "33",
+   "x": 6,
+   "y": 4,
+   "text": "Two Darkmoon mages; one drops non-magical bracers or ring of protection."
+  },
+  {
+   "n": "33",
+   "x": 1,
+   "y": 9,
+   "text": "Two Darkmoon mages; one drops non-magical bracers or ring of protection."
+  },
+  {
+   "n": "34",
+   "x": 4,
+   "y": 4,
+   "text": "Stairs north up to location 35."
+  },
+  {
+   "n": "35",
+   "x": 15,
+   "y": 10,
+   "text": "Stairs south down to location 34."
+  },
+  {
+   "n": "36",
+   "x": 16,
+   "y": 4,
+   "text": "A hell hound guards the room."
+  },
+  {
+   "n": "36",
+   "x": 16,
+   "y": 5,
+   "text": "A hell hound guards the room."
+  },
+  {
+   "n": "36",
+   "x": 14,
+   "y": 9,
+   "text": "A hell hound guards the room."
+  },
+  {
+   "n": "37",
+   "x": 13,
+   "y": 5,
+   "text": "Plaque on the north wall: \"Hall of Hells\"."
+  },
+  {
+   "n": "38A",
+   "x": 10,
+   "y": 8,
+   "text": "Two red disks (38A, 38B), notches starting up. Both right: the force wall east of 38D and 38D's west wall go. Both down: the force wall south of 38E and its north wall go. Both up: the force wall north of 38C and its south wall go."
+  },
+  {
+   "n": "38B",
+   "x": 10,
+   "y": 4,
+   "text": "Red disks (see 38A)."
+  },
+  {
+   "n": "38C",
+   "x": 13,
+   "y": 3,
+   "text": "Red disks (see 38A)."
+  },
+  {
+   "n": "38D",
+   "x": 17,
+   "y": 6,
+   "text": "Red disks (see 38A)."
+  },
+  {
+   "n": "38E",
+   "x": 13,
+   "y": 9,
+   "text": "Red disks (see 38A)."
+  },
+  {
+   "n": "39A",
+   "x": 13,
+   "y": 2,
+   "text": "Niche: put a sphere of fire in each 39A niche to vaporise the west wall at 39B (they can't be taken back)."
+  },
+  {
+   "n": "39A",
+   "x": 18,
+   "y": 6,
+   "text": "Niche: put a sphere of fire in each 39A niche to vaporise the west wall at 39B (they can't be taken back)."
+  },
+  {
+   "n": "39A",
+   "x": 13,
+   "y": 10,
+   "text": "Niche: put a sphere of fire in each 39A niche to vaporise the west wall at 39B (they can't be taken back)."
+  },
+  {
+   "n": "39B",
+   "x": 14,
+   "y": 6,
+   "text": "When the west wall is vaporised (39A): a hole in the ceiling and a big ring - pull it and you're sucked up to crimson tower level 2, location 1."
+  }
+ ]
+}

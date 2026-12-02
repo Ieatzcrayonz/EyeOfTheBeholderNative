@@ -1,0 +1,428 @@
+{
+ "level": 6,
+ "name": "Temple Level 2",
+ "summary": "Finely carved, glossy stone. Darkmoon priests anywhere. Many copper locks. T1- notes: temple level 1's sublevel.",
+ "source": "Location numbers from the SSI clue book maps (p.27, p.15); notes summarised in our own words. Coordinates matched to the game data.",
+ "notes": [
+  {
+   "n": "1",
+   "x": 10,
+   "y": 3,
+   "text": "Stairs down to temple level 1, location 12."
+  },
+  {
+   "n": "2",
+   "x": 10,
+   "y": 2,
+   "text": "First time here a Darkmoon priest says you aren't allowed on this level. Leave and come back and he attacks; he must die to go on."
+  },
+  {
+   "n": "3",
+   "x": 11,
+   "y": 2,
+   "text": "Copper lock in the north wall: copper key opens the door."
+  },
+  {
+   "n": "3",
+   "x": 13,
+   "y": 2,
+   "text": "Copper lock in the north wall: copper key opens the door."
+  },
+  {
+   "n": "4",
+   "x": 8,
+   "y": 4,
+   "text": "Copper lock in the west wall: copper key opens the door."
+  },
+  {
+   "n": "5",
+   "x": 16,
+   "y": 2,
+   "text": "Shelf on the north wall: mage scroll of Invisibility."
+  },
+  {
+   "n": "6",
+   "x": 17,
+   "y": 5,
+   "text": "A Darkmoon priest guards this corridor."
+  },
+  {
+   "n": "7",
+   "x": 20,
+   "y": 5,
+   "text": "Shelf on the east wall: a spellbook and lock picks."
+  },
+  {
+   "n": "8",
+   "x": 17,
+   "y": 8,
+   "text": "Copper lock in the west wall: copper key opens the door."
+  },
+  {
+   "n": "8",
+   "x": 17,
+   "y": 10,
+   "text": "Copper lock in the west wall: copper key opens the door."
+  },
+  {
+   "n": "9",
+   "x": 19,
+   "y": 7,
+   "text": "Click the bed: a copper key."
+  },
+  {
+   "n": "10",
+   "x": 20,
+   "y": 10,
+   "text": "Three Darkmoon priests; one drops a copper key."
+  },
+  {
+   "n": "11",
+   "x": 18,
+   "y": 12,
+   "text": "Magic mouth on the south wall: removes the east wall if you have the Mark of Darkmoon (from silver tower level 3, location 41)."
+  },
+  {
+   "n": "12",
+   "x": 15,
+   "y": 16,
+   "text": "Smash the statue: a secret button behind it opens a passage beyond."
+  },
+  {
+   "n": "13A",
+   "x": 14,
+   "y": 19,
+   "text": "Alcove with a teleporter to sublevel 1, 13B."
+  },
+  {
+   "n": "14B",
+   "x": 15,
+   "y": 19,
+   "text": "You arrive here from the grown teleporter at 14A."
+  },
+  {
+   "n": "27A",
+   "x": 15,
+   "y": 20,
+   "text": "Teleporter to 27B."
+  },
+  {
+   "n": "27B",
+   "x": 17,
+   "y": 15,
+   "text": "You arrive here from 27A."
+  },
+  {
+   "n": "28A",
+   "x": 16,
+   "y": 19,
+   "text": "Teleporter to 28B."
+  },
+  {
+   "n": "28B",
+   "x": 8,
+   "y": 14,
+   "text": "You arrive here from 28A."
+  },
+  {
+   "n": "29",
+   "x": 15,
+   "y": 4,
+   "text": "A different copper lock with no key - a thief must pick it."
+  },
+  {
+   "n": "29",
+   "x": 14,
+   "y": 15,
+   "text": "A different copper lock with no key - a thief must pick it."
+  },
+  {
+   "n": "30",
+   "x": 15,
+   "y": 13,
+   "text": "Shelf on the north wall: two bags of magic dust (cures medusa/basilisk stoning)."
+  },
+  {
+   "n": "31",
+   "x": 12,
+   "y": 15,
+   "text": "South wall: a different copper lock with no key - a thief must pick it."
+  },
+  {
+   "n": "32",
+   "x": 13,
+   "y": 17,
+   "text": "Magic dust, the decomposed body of Amber (Khelben's scout) and her letter to Khelben. Raise her: she knows many spells."
+  },
+  {
+   "n": "33",
+   "x": 10,
+   "y": 15,
+   "text": "Crimson lock in the south wall: the crimson key from azure tower level 2, location 48."
+  },
+  {
+   "n": "34",
+   "x": 9,
+   "y": 17,
+   "text": "An angry Darkmoon priest rushes out when you near the door."
+  },
+  {
+   "n": "35",
+   "x": 8,
+   "y": 15,
+   "text": "West wall: a different copper lock with no key - a thief must pick it."
+  },
+  {
+   "n": "36",
+   "x": 5,
+   "y": 14,
+   "text": "Portal on the west wall. Stone gem: to catacomb level 3, location 17. Stone dagger: to the frost giant prison level, location 6."
+  },
+  {
+   "n": "37",
+   "x": 6,
+   "y": 13,
+   "text": "Shelf on the north wall: a copper key and a mage scroll of Improved Identify."
+  },
+  {
+   "n": "38",
+   "x": 8,
+   "y": 11,
+   "text": "Copper lock in the east wall: copper key opens the door."
+  },
+  {
+   "n": "38",
+   "x": 8,
+   "y": 13,
+   "text": "Copper lock in the east wall: copper key opens the door."
+  },
+  {
+   "n": "39",
+   "x": 6,
+   "y": 11,
+   "text": "Two Darkmoon priests guard the hallway."
+  },
+  {
+   "n": "40",
+   "x": 3,
+   "y": 11,
+   "text": "Shelf on the west wall: two cleric scrolls of Create Food."
+  },
+  {
+   "n": "41A",
+   "x": 6,
+   "y": 9,
+   "text": "You overhear two priests at 41B - they hear you and attack."
+  },
+  {
+   "n": "41B",
+   "x": 4,
+   "y": 9,
+   "text": "Two Darkmoon priests talking (see 41A)."
+  },
+  {
+   "n": "42",
+   "x": 21,
+   "y": 13,
+   "text": "The azure seal on the east wall: bash it with the crystal hammer +2 (silver tower level 3, location 22)."
+  },
+  {
+   "n": "43A",
+   "x": 28,
+   "y": 15,
+   "text": "Shifting walls. Shortcut: put any small item in this north-wall niche - the west wall goes and a secret button appears at 43B. Leave the item there to keep it open."
+  },
+  {
+   "n": "43B",
+   "x": 26,
+   "y": 15,
+   "text": "Secret button (see 43A): opens another passage."
+  },
+  {
+   "n": "43C",
+   "x": 22,
+   "y": 17,
+   "text": "Four Darkmoon priests on guard."
+  },
+  {
+   "n": "43D",
+   "x": 22,
+   "y": 16,
+   "text": "Stairs up to azure tower level 1, location 1."
+  },
+  {
+   "n": "44",
+   "x": 10,
+   "y": 19,
+   "text": "Crimson tower seal on the west wall: put in the Eye, Hilt and Tongue of Talon and the wall melts - Talon, a long sword +4, lies behind it. Pieces can't be taken back out, so have all three first."
+  },
+  {
+   "n": "45",
+   "x": 6,
+   "y": 19,
+   "text": "Stairs west down to temple level 1, location 15."
+  },
+  {
+   "n": "46A",
+   "x": 6,
+   "y": 17,
+   "text": "Pressure plate: a fireball shoots east from the skull in the west wall at 46B. Resets when you go up the stairs."
+  },
+  {
+   "n": "46B",
+   "x": 4,
+   "y": 17,
+   "text": "Skull in the west wall (see 46A)."
+  },
+  {
+   "n": "47",
+   "x": 4,
+   "y": 16,
+   "text": "Pit that opens and closes every couple of seconds - drops you to temple level 1, location 16."
+  },
+  {
+   "n": "48",
+   "x": 3,
+   "y": 16,
+   "text": "Stairs west up to crimson tower level 1, location 1."
+  },
+  {
+   "n": "49A",
+   "x": 6,
+   "y": 21,
+   "text": "Pressure plate: weigh down 49A and 49B and the walls at 49B and 50 vanish."
+  },
+  {
+   "n": "49B",
+   "x": 5,
+   "y": 21,
+   "text": "Pressure plate (see 49A)."
+  },
+  {
+   "n": "50",
+   "x": 3,
+   "y": 22,
+   "text": "Four Darkmoon priests guard the stairs west and never leave their post. Stairs up to crimson tower level 1, location 5."
+  },
+  {
+   "n": "13B",
+   "x": 22,
+   "y": 25,
+   "text": "From 13A. West-wall niche with a blue gem. When the blue gem (13B), green gem (16) and red gem (17) are all placed in one of these niches, a secret passage opens."
+  },
+  {
+   "n": "14A",
+   "x": 23,
+   "y": 25,
+   "text": "Dent in the floor: plant a tropelet seed here (not standing on it) and a teleporter grows - to 14B."
+  },
+  {
+   "n": "15",
+   "x": 23,
+   "y": 24,
+   "text": "North-wall niche with a copper key. When the blue gem (13B), green gem (16) and red gem (17) are all placed in one of these niches, a secret passage opens."
+  },
+  {
+   "n": "16",
+   "x": 24,
+   "y": 25,
+   "text": "East-wall niche with a green gem. When the blue gem (13B), green gem (16) and red gem (17) are all placed in one of these niches, a secret passage opens. The room it opens is a TRAP: the way shuts behind you."
+  },
+  {
+   "n": "17",
+   "x": 23,
+   "y": 26,
+   "text": "South-wall niche with a red gem. When the blue gem (13B), green gem (16) and red gem (17) are all placed in one of these niches, a secret passage opens."
+  },
+  {
+   "n": "18",
+   "x": 19,
+   "y": 29,
+   "text": "Niches in the north and east walls, two iron rations each."
+  },
+  {
+   "n": "19",
+   "x": 19,
+   "y": 30,
+   "text": "Niches east and south, two iron rations each. A two-handed sword and a tropelet seed on the floor."
+  },
+  {
+   "n": "20",
+   "x": 19,
+   "y": 20,
+   "text": "Invisible plate: poison darts from the south wall, and three Darkmoon priests attack."
+  },
+  {
+   "n": "21",
+   "x": 18,
+   "y": 21,
+   "text": "Tropelet seed - plant it in the dent in the floor at 14A to grow a teleporter. Plaque on the west wall: you shouldn't be here."
+  },
+  {
+   "n": "22",
+   "x": 28,
+   "y": 20,
+   "text": "The trap room: plate mail +3, two-handed sword +2, cleric scroll of Raise Dead, a ring, a tropelet seed, a note... and no way out. Load your save!"
+  },
+  {
+   "n": "23",
+   "x": 27,
+   "y": 20,
+   "text": "Plaque on the north wall: so much to take, nowhere to take it."
+  },
+  {
+   "n": "24",
+   "x": 28,
+   "y": 30,
+   "text": "Plaque on the east wall: \"Emergency supplies\"."
+  },
+  {
+   "n": "25",
+   "x": 27,
+   "y": 29,
+   "text": "North-wall niche: two potions of extra healing, a potion of healing, a potion of vitality."
+  },
+  {
+   "n": "26",
+   "x": 28,
+   "y": 29,
+   "text": "North-wall niche: wand of magic missiles (5 charges), mage scroll of Lightning Bolt, a tropelet seed."
+  },
+  {
+   "n": "T1-15",
+   "x": 4,
+   "y": 29,
+   "text": "Temple 1 sublevel: stairs up to temple level 2, location 45."
+  },
+  {
+   "n": "T1-16",
+   "x": 4,
+   "y": 26,
+   "text": "Temple 1 sublevel: you land here from the pit at 47."
+  },
+  {
+   "n": "T1-17",
+   "x": 4,
+   "y": 24,
+   "text": "A Darkmoon priest stands guard."
+  },
+  {
+   "n": "T1-17",
+   "x": 2,
+   "y": 26,
+   "text": "A Darkmoon priest stands guard."
+  },
+  {
+   "n": "T1-17",
+   "x": 6,
+   "y": 26,
+   "text": "A Darkmoon priest stands guard."
+  },
+  {
+   "n": "T1-18",
+   "x": 4,
+   "y": 27,
+   "text": "A Darkmoon priest guards a mage scroll of True Seeing on the floor."
+  }
+ ]
+}

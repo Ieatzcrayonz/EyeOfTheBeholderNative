@@ -1,0 +1,650 @@
+{
+ "level": 12,
+ "name": "Azure Tower Level 3",
+ "summary": "Aqua-coloured glossy stone. Greater guardian daemons. Get the six chrome shields and the shell/crystal keys for level 4.",
+ "source": "Location numbers from the SSI clue book map (p.51); notes summarised in our own words. Coordinates matched to the game data.",
+ "notes": [
+  {
+   "n": "1",
+   "x": 28,
+   "y": 23,
+   "text": "Stairs south down to azure tower level 2, location 78. Greater guardian daemons on this level."
+  },
+  {
+   "n": "2",
+   "x": 26,
+   "y": 25,
+   "text": "The west wall is an illusion."
+  },
+  {
+   "n": "3",
+   "x": 23,
+   "y": 25,
+   "text": "A pressure plate that does nothing. The button in the west wall opens the southernmost door (after using the teleporter at 7A it opens the northernmost one)."
+  },
+  {
+   "n": "4",
+   "x": 23,
+   "y": 24,
+   "text": "Pressure plate - does nothing."
+  },
+  {
+   "n": "4",
+   "x": 23,
+   "y": 26,
+   "text": "Pressure plate - does nothing."
+  },
+  {
+   "n": "5",
+   "x": 23,
+   "y": 23,
+   "text": "Plaque on the north wall: \"Guards and wards\"."
+  },
+  {
+   "n": "6",
+   "x": 23,
+   "y": 27,
+   "text": "Plaque on the south wall: \"Short cut...\""
+  },
+  {
+   "n": "7A",
+   "x": 20,
+   "y": 27,
+   "text": "Teleporter to 7B."
+  },
+  {
+   "n": "7B",
+   "x": 18,
+   "y": 27,
+   "text": "Arrival from 7A."
+  },
+  {
+   "n": "8",
+   "x": 19,
+   "y": 30,
+   "text": "A shell key."
+  },
+  {
+   "n": "9A",
+   "x": 20,
+   "y": 30,
+   "text": "Teleporter to 9B."
+  },
+  {
+   "n": "9A",
+   "x": 24,
+   "y": 30,
+   "text": "Teleporter to 9B."
+  },
+  {
+   "n": "9A",
+   "x": 6,
+   "y": 31,
+   "text": "Teleporter to 9B."
+  },
+  {
+   "n": "9B",
+   "x": 24,
+   "y": 25,
+   "text": "Arrival from 9A."
+  },
+  {
+   "n": "10A",
+   "x": 22,
+   "y": 21,
+   "text": "Moving pits 10C -> 10B -> 10A. When 10A closes, step between 10A and 10B; wait for 10B to open and close, then go north of 10C. They drop to azure tower level 2, 24/25/26."
+  },
+  {
+   "n": "10B",
+   "x": 24,
+   "y": 21,
+   "text": "Moving pit (see 10A)."
+  },
+  {
+   "n": "10C",
+   "x": 25,
+   "y": 21,
+   "text": "Moving pit (see 10A)."
+  },
+  {
+   "n": "11A",
+   "x": 25,
+   "y": 17,
+   "text": "Teleporter to 11B."
+  },
+  {
+   "n": "11B",
+   "x": 5,
+   "y": 31,
+   "text": "Arrival from 11A."
+  },
+  {
+   "n": "12",
+   "x": 5,
+   "y": 28,
+   "text": "A greater guardian daemon. Attack one and the ones at 13 come from east and west. One drops a crystal key."
+  },
+  {
+   "n": "12",
+   "x": 6,
+   "y": 28,
+   "text": "A greater guardian daemon. (see the other 12)."
+  },
+  {
+   "n": "13",
+   "x": 2,
+   "y": 26,
+   "text": "A greater guardian daemon. - joins in when 12 is attacked."
+  },
+  {
+   "n": "13",
+   "x": 3,
+   "y": 26,
+   "text": "A greater guardian daemon."
+  },
+  {
+   "n": "13",
+   "x": 3,
+   "y": 27,
+   "text": "A greater guardian daemon."
+  },
+  {
+   "n": "13",
+   "x": 2,
+   "y": 29,
+   "text": "A greater guardian daemon."
+  },
+  {
+   "n": "13",
+   "x": 2,
+   "y": 30,
+   "text": "A greater guardian daemon."
+  },
+  {
+   "n": "13",
+   "x": 9,
+   "y": 29,
+   "text": "A greater guardian daemon."
+  },
+  {
+   "n": "13",
+   "x": 9,
+   "y": 30,
+   "text": "A greater guardian daemon."
+  },
+  {
+   "n": "14",
+   "x": 10,
+   "y": 31,
+   "text": "Polished chrome shield +2 (+2 saves against basilisk/medusa paralysis) - one of six shields needed for azure tower level 4."
+  },
+  {
+   "n": "15",
+   "x": 6,
+   "y": 26,
+   "text": "Crystal lock in the north wall: crystal key."
+  },
+  {
+   "n": "16",
+   "x": 1,
+   "y": 29,
+   "text": "The north wall is an illusion."
+  },
+  {
+   "n": "17",
+   "x": 4,
+   "y": 24,
+   "text": "Magic mouth on the south wall yells for help - if the daemons in the room to the south-west are alive, they come out and attack."
+  },
+  {
+   "n": "18",
+   "x": 5,
+   "y": 21,
+   "text": "Magic glyph in the floor: serious damage, opens the door, and a greater guardian daemon from 20 attacks."
+  },
+  {
+   "n": "19",
+   "x": 7,
+   "y": 21,
+   "text": "Pressure plate: closes the west door; stepping off opens the north door."
+  },
+  {
+   "n": "20",
+   "x": 8,
+   "y": 21,
+   "text": "A greater guardian daemon. (see 18)."
+  },
+  {
+   "n": "20",
+   "x": 7,
+   "y": 22,
+   "text": "A greater guardian daemon. (see 18)."
+  },
+  {
+   "n": "21A",
+   "x": 9,
+   "y": 23,
+   "text": "Pressure plate weighed down by a mage scroll of Ice Storm and Brahma's boots, with two fireballs circling it - time the gap. Take the items and walls appear at 21F-21I and fireballs shoot from the holes 21B-21E at you."
+  },
+  {
+   "n": "21B",
+   "x": 9,
+   "y": 21,
+   "text": "Fireball ring (see 21A)."
+  },
+  {
+   "n": "21C",
+   "x": 11,
+   "y": 23,
+   "text": "Fireball ring (see 21A)."
+  },
+  {
+   "n": "21D",
+   "x": 9,
+   "y": 25,
+   "text": "Fireball ring (see 21A)."
+  },
+  {
+   "n": "21E",
+   "x": 7,
+   "y": 23,
+   "text": "Fireball ring (see 21A)."
+  },
+  {
+   "n": "21F",
+   "x": 8,
+   "y": 22,
+   "text": "Fireball ring (see 21A)."
+  },
+  {
+   "n": "21G",
+   "x": 10,
+   "y": 22,
+   "text": "Fireball ring (see 21A)."
+  },
+  {
+   "n": "21H",
+   "x": 8,
+   "y": 24,
+   "text": "Fireball ring (see 21A)."
+  },
+  {
+   "n": "21I",
+   "x": 10,
+   "y": 24,
+   "text": "Fireball ring (see 21A)."
+  },
+  {
+   "n": "22",
+   "x": 8,
+   "y": 19,
+   "text": "Two greater guardian daemons guard the room."
+  },
+  {
+   "n": "23A",
+   "x": 7,
+   "y": 19,
+   "text": "Secret button low on the west wall: opens a hidden passage at 23B."
+  },
+  {
+   "n": "23B",
+   "x": 7,
+   "y": 18,
+   "text": "Hidden passage (23A)."
+  },
+  {
+   "n": "24A",
+   "x": 7,
+   "y": 13,
+   "text": "Pressure plate: a fireball from 24B in the south wall, stepping on and off. Use it: open the door, step on, then hop into the alcove east - fireballs hit the daemon at 25, and the daemons at 26 set it off again. Afterwards stand on the plate and press the west-wall button to shut the door."
+  },
+  {
+   "n": "24B",
+   "x": 7,
+   "y": 16,
+   "text": "Fireball hole (see 24A)."
+  },
+  {
+   "n": "25",
+   "x": 7,
+   "y": 11,
+   "text": "A greater guardian daemon. The plate here does nothing."
+  },
+  {
+   "n": "26",
+   "x": 5,
+   "y": 11,
+   "text": "Six greater guardian daemons."
+  },
+  {
+   "n": "26",
+   "x": 9,
+   "y": 11,
+   "text": "Six greater guardian daemons."
+  },
+  {
+   "n": "27A",
+   "x": 4,
+   "y": 10,
+   "text": "Lever in the north wall: the north walls at 27B vanish - you can reach the transparent walls by 27C, and the nine daemons at 29 can reach you. Hit a transparent wall 4 times to break it."
+  },
+  {
+   "n": "27B",
+   "x": 5,
+   "y": 10,
+   "text": "This north wall vanishes (27A)."
+  },
+  {
+   "n": "27B",
+   "x": 9,
+   "y": 10,
+   "text": "This north wall vanishes (27A)."
+  },
+  {
+   "n": "27C",
+   "x": 7,
+   "y": 9,
+   "text": "The starfire scepter (some protection from Dran's fire) and a mage scroll of Stone to Flesh."
+  },
+  {
+   "n": "28",
+   "x": 5,
+   "y": 14,
+   "text": "Polished chrome shield +2 (+2 saves against basilisk/medusa paralysis) - one of six shields needed for azure tower level 4."
+  },
+  {
+   "n": "29",
+   "x": 7,
+   "y": 6,
+   "text": "Nine greater guardian daemons - they rush out when the walls at 27B go."
+  },
+  {
+   "n": "30",
+   "x": 11,
+   "y": 15,
+   "text": "Put the starfire scepter into the odd hole in the south wall (then take it back): the door opens."
+  },
+  {
+   "n": "31",
+   "x": 13,
+   "y": 27,
+   "text": "The west wall is an illusion."
+  },
+  {
+   "n": "32",
+   "x": 8,
+   "y": 27,
+   "text": "Jhona's cloak of protection +2 (speeds a fighter's combat recovery), a partial map of azure tower level 4 and a polished chrome shield +2 (one of the six)."
+  },
+  {
+   "n": "33",
+   "x": 13,
+   "y": 28,
+   "text": "\"Khelben\" contacts you - it's Dran in disguise. He gives you a talisman and says to let the daemons next door kill you. A LIE: don't. The east-wall button opens the door."
+  },
+  {
+   "n": "34",
+   "x": 13,
+   "y": 30,
+   "text": "Pressure plate shuts the door behind you; the west-wall button opens the east door."
+  },
+  {
+   "n": "35",
+   "x": 15,
+   "y": 28,
+   "text": "Four greater guardian daemons rush out when the door opens; one drops a tooth key. A sling +1 on the floor."
+  },
+  {
+   "n": "36",
+   "x": 16,
+   "y": 27,
+   "text": "Tooth lock in the north wall: tooth key opens a passage. Dran gloats again."
+  },
+  {
+   "n": "37",
+   "x": 19,
+   "y": 24,
+   "text": "A rock."
+  },
+  {
+   "n": "38A",
+   "x": 18,
+   "y": 18,
+   "text": "Plates 38A-38E steer what the teleporters 39A/39B send to plates 38F-38K; all six must be weighted to open the north door. Recipe: on 38A step off west; on 38D face 39A and throw (-> 38F). 38D->38B->38D, throw (-> 38G). North, east onto 38C, back west, south onto 38D, throw (-> 38H). South, onto 38A, east, north onto 38E, throw into 39B (-> 38K). 38E->38B->38E, throw (-> 38J). North, west onto 38C, east, south onto 38E, throw (-> 38I). Items come back when the door opens."
+  },
+  {
+   "n": "38B",
+   "x": 18,
+   "y": 17,
+   "text": "Pressure plate (see 38A)."
+  },
+  {
+   "n": "38C",
+   "x": 18,
+   "y": 16,
+   "text": "Pressure plate (see 38A)."
+  },
+  {
+   "n": "38D",
+   "x": 17,
+   "y": 17,
+   "text": "Pressure plate (see 38A)."
+  },
+  {
+   "n": "38E",
+   "x": 19,
+   "y": 17,
+   "text": "Pressure plate (see 38A)."
+  },
+  {
+   "n": "38F",
+   "x": 15,
+   "y": 19,
+   "text": "Plate behind the transparent wall - an item must land here (see 38A)."
+  },
+  {
+   "n": "38G",
+   "x": 15,
+   "y": 17,
+   "text": "Plate behind the transparent wall - an item must land here (see 38A)."
+  },
+  {
+   "n": "38H",
+   "x": 15,
+   "y": 15,
+   "text": "Plate behind the transparent wall - an item must land here (see 38A)."
+  },
+  {
+   "n": "38I",
+   "x": 21,
+   "y": 15,
+   "text": "Plate behind the transparent wall - an item must land here (see 38A)."
+  },
+  {
+   "n": "38J",
+   "x": 21,
+   "y": 17,
+   "text": "Plate behind the transparent wall - an item must land here (see 38A)."
+  },
+  {
+   "n": "38K",
+   "x": 21,
+   "y": 19,
+   "text": "Plate behind the transparent wall - an item must land here (see 38A)."
+  },
+  {
+   "n": "39A",
+   "x": 17,
+   "y": 21,
+   "text": "Item teleporter (see 38A)."
+  },
+  {
+   "n": "39B",
+   "x": 19,
+   "y": 13,
+   "text": "Item teleporter (see 38A)."
+  },
+  {
+   "n": "40",
+   "x": 15,
+   "y": 16,
+   "text": "A mage scroll of Wall of Force."
+  },
+  {
+   "n": "41",
+   "x": 17,
+   "y": 20,
+   "text": "Pit down to azure tower level 2, location 20."
+  },
+  {
+   "n": "42",
+   "x": 19,
+   "y": 14,
+   "text": "Pit down to azure tower level 2, location 19."
+  },
+  {
+   "n": "43",
+   "x": 24,
+   "y": 13,
+   "text": "Stairs north down to location 44."
+  },
+  {
+   "n": "54",
+   "x": 23,
+   "y": 30,
+   "text": "Niche in the west wall: a ring of feather falling and a crystal key."
+  },
+  {
+   "n": "55A",
+   "x": 26,
+   "y": 26,
+   "text": "Shell lock in the south wall. A shell key here and a crystal key at 55B remove the transparent wall at 55C."
+  },
+  {
+   "n": "55B",
+   "x": 28,
+   "y": 26,
+   "text": "Crystal lock in the south wall (see 55A)."
+  },
+  {
+   "n": "55C",
+   "x": 27,
+   "y": 26,
+   "text": "Transparent wall (see 55A); the stairs beyond lead up to azure tower level 4, location 1."
+  },
+  {
+   "n": "44",
+   "x": 6,
+   "y": 2,
+   "text": "Stairs south up to azure tower level 3, location 43."
+  },
+  {
+   "n": "45",
+   "x": 11,
+   "y": 4,
+   "text": "You end up in this room falling through the pits at 48A-48L."
+  },
+  {
+   "n": "46",
+   "x": 12,
+   "y": 8,
+   "text": "Stairs south up to location 47."
+  },
+  {
+   "n": "47",
+   "x": 31,
+   "y": 19,
+   "text": "Stairs north down to location 46."
+  },
+  {
+   "n": "48A",
+   "x": 29,
+   "y": 15,
+   "text": "Pits 48A-48L keep opening and closing. When 48B closes step onto it; 48E and 48H close soon after - go north two onto 48H. When 48K closes step onto it, then onto 48L when it closes, and north to 49. Falling in drops you to 45. (The pits at 51 land you in this room.)"
+  },
+  {
+   "n": "48B",
+   "x": 30,
+   "y": 15,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48C",
+   "x": 31,
+   "y": 15,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48D",
+   "x": 29,
+   "y": 14,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48E",
+   "x": 30,
+   "y": 14,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48F",
+   "x": 31,
+   "y": 14,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48G",
+   "x": 29,
+   "y": 13,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48H",
+   "x": 30,
+   "y": 13,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48I",
+   "x": 31,
+   "y": 13,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48J",
+   "x": 29,
+   "y": 12,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48K",
+   "x": 30,
+   "y": 12,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "48L",
+   "x": 31,
+   "y": 12,
+   "text": "Pit that keeps opening and closing (see 48A)."
+  },
+  {
+   "n": "49",
+   "x": 31,
+   "y": 10,
+   "text": "Stairs north up to location 50."
+  },
+  {
+   "n": "52",
+   "x": 3,
+   "y": 16,
+   "text": "Stairs south down to location 53."
+  },
+  {
+   "n": "53",
+   "x": 30,
+   "y": 24,
+   "text": "Stairs north up to location 52."
+  }
+ ]
+}

@@ -1,0 +1,578 @@
+{
+ "level": 7,
+ "name": "Silver Tower Level 1",
+ "summary": "Glossy carved stone. Mantis warriors (thri-kreen) first, giant wasps later. A spirit runs a \"test\" - and lies.",
+ "source": "Location numbers from the SSI clue book map (p.31); notes summarised in our own words. Coordinates matched to the game data.",
+ "notes": [
+  {
+   "n": "1",
+   "x": 15,
+   "y": 6,
+   "text": "Stairs down to temple level 1, location 14. A spirit welcomes you to the \"test\"."
+  },
+  {
+   "n": "2A",
+   "x": 17,
+   "y": 5,
+   "text": "Light pad - hurts badly to step on (see 2C)."
+  },
+  {
+   "n": "2B",
+   "x": 17,
+   "y": 6,
+   "text": "Light pad - hurts badly to step on (see 2C)."
+  },
+  {
+   "n": "2D",
+   "x": 17,
+   "y": 8,
+   "text": "Light pad - hurts badly to step on (see 2C)."
+  },
+  {
+   "n": "2E",
+   "x": 17,
+   "y": 9,
+   "text": "Light pad - hurts badly to step on (see 2C)."
+  },
+  {
+   "n": "2C",
+   "x": 17,
+   "y": 7,
+   "text": "Light pad maze (2A-2W). Safest route, stepping on each pad only while it is off: 2C, 2F, 2I, 2J, 2K, 2O, 2S, 2R, 2V. 2J never quite goes off. Reaching 2R removes the east walls at 2U and 2V - mantis warriors from 3 attack; kill the front one and step forward off the pads."
+  },
+  {
+   "n": "2F",
+   "x": 18,
+   "y": 7,
+   "text": "Blinking light pad: safe only while it's off."
+  },
+  {
+   "n": "2G",
+   "x": 18,
+   "y": 8,
+   "text": "Blinking light pad: safe only while it's off."
+  },
+  {
+   "n": "2H",
+   "x": 19,
+   "y": 6,
+   "text": "Blinking light pad: safe only while it's off."
+  },
+  {
+   "n": "2I",
+   "x": 19,
+   "y": 7,
+   "text": "Blinking light pad: safe only while it's off."
+  },
+  {
+   "n": "2J",
+   "x": 19,
+   "y": 8,
+   "text": "Blinking pad that never really switches off - you take damage here."
+  },
+  {
+   "n": "2K",
+   "x": 19,
+   "y": 9,
+   "text": "Blinking light pad: safe only while it's off."
+  },
+  {
+   "n": "2L",
+   "x": 20,
+   "y": 6,
+   "text": "Blinking light pad: safe only while it's off."
+  },
+  {
+   "n": "2M",
+   "x": 20,
+   "y": 7,
+   "text": "Blinking light pad: safe only while it's off."
+  },
+  {
+   "n": "2N",
+   "x": 20,
+   "y": 8,
+   "text": "Blinking light pad: safe only while it's off."
+  },
+  {
+   "n": "2O",
+   "x": 20,
+   "y": 9,
+   "text": "Blinking light pad: safe only while it's off."
+  },
+  {
+   "n": "2P",
+   "x": 21,
+   "y": 6,
+   "text": "Blinking light pad: safe only while it's off. A cursed axe -2 lies here."
+  },
+  {
+   "n": "2Q",
+   "x": 21,
+   "y": 7,
+   "text": "Blinking light pad: safe only while it's off."
+  },
+  {
+   "n": "2R",
+   "x": 21,
+   "y": 8,
+   "text": "Blinking light pad: safe only while it's off. Entering it opens the east walls at 2U and 2V."
+  },
+  {
+   "n": "2S",
+   "x": 21,
+   "y": 9,
+   "text": "Blinking light pad: safe only while it's off."
+  },
+  {
+   "n": "2T",
+   "x": 22,
+   "y": 6,
+   "text": "Blinking light pad: safe only while it's off."
+  },
+  {
+   "n": "2U",
+   "x": 22,
+   "y": 7,
+   "text": "Blinking light pad: safe only while it's off."
+  },
+  {
+   "n": "2V",
+   "x": 22,
+   "y": 8,
+   "text": "Blinking light pad: safe only while it's off."
+  },
+  {
+   "n": "2W",
+   "x": 22,
+   "y": 9,
+   "text": "Blinking light pad: safe only while it's off."
+  },
+  {
+   "n": "3",
+   "x": 24,
+   "y": 8,
+   "text": "Four mantis warriors attack when the wall opens, trying to keep you on the pads. One drops a bone key."
+  },
+  {
+   "n": "4",
+   "x": 27,
+   "y": 8,
+   "text": "Lever in the south wall: turns the blinking pads (and 2A, 2B, 2D, 2E) on and off. It starts on."
+  },
+  {
+   "n": "5",
+   "x": 27,
+   "y": 7,
+   "text": "Bone lock in the east wall: bone key opens the door."
+  },
+  {
+   "n": "6",
+   "x": 26,
+   "y": 3,
+   "text": "Button in the north wall opens the west door."
+  },
+  {
+   "n": "7",
+   "x": 23,
+   "y": 4,
+   "text": "Mantis egg on the floor: hack it open and a young mantis warrior attacks."
+  },
+  {
+   "n": "7",
+   "x": 0,
+   "y": 5,
+   "text": "Mantis egg on the floor: hack it open and a young mantis warrior attacks."
+  },
+  {
+   "n": "7",
+   "x": 2,
+   "y": 5,
+   "text": "Mantis egg on the floor: hack it open and a young mantis warrior attacks."
+  },
+  {
+   "n": "7",
+   "x": 0,
+   "y": 6,
+   "text": "Mantis egg on the floor: hack it open and a young mantis warrior attacks."
+  },
+  {
+   "n": "7",
+   "x": 2,
+   "y": 6,
+   "text": "Mantis egg on the floor: hack it open and a young mantis warrior attacks."
+  },
+  {
+   "n": "7",
+   "x": 0,
+   "y": 7,
+   "text": "Mantis egg on the floor: hack it open and a young mantis warrior attacks."
+  },
+  {
+   "n": "7",
+   "x": 2,
+   "y": 7,
+   "text": "Mantis egg on the floor: hack it open and a young mantis warrior attacks."
+  },
+  {
+   "n": "7",
+   "x": 0,
+   "y": 8,
+   "text": "Mantis egg on the floor: hack it open and a young mantis warrior attacks."
+  },
+  {
+   "n": "7",
+   "x": 2,
+   "y": 8,
+   "text": "Mantis egg on the floor: hack it open and a young mantis warrior attacks."
+  },
+  {
+   "n": "8",
+   "x": 29,
+   "y": 16,
+   "text": "Cursed long sword -2 \"Hunger\": whoever readies it eats rations twice as fast."
+  },
+  {
+   "n": "9",
+   "x": 23,
+   "y": 12,
+   "text": "Plaque on the north wall: what can be trusted?"
+  },
+  {
+   "n": "10",
+   "x": 22,
+   "y": 12,
+   "text": "Triangular niche in the north wall: put a small item in and it turns into a wand of lightning (2 charges)."
+  },
+  {
+   "n": "11",
+   "x": 21,
+   "y": 12,
+   "text": "Plaque on the north wall: nothing ventured, nothing gained."
+  },
+  {
+   "n": "12",
+   "x": 13,
+   "y": 4,
+   "text": "A mantis warrior guards a polearm +1."
+  },
+  {
+   "n": "13",
+   "x": 15,
+   "y": 1,
+   "text": "A mantis warrior guards this room."
+  },
+  {
+   "n": "14",
+   "x": 19,
+   "y": 1,
+   "text": "A dying mantis warrior. Heal it and it attacks; it drops a mantis key."
+  },
+  {
+   "n": "15",
+   "x": 21,
+   "y": 4,
+   "text": "Tanglor, a half-elf fighter/cleric, asleep (plate mail, dagger, holy symbol) - asks to join. A short sword +1 and shield +1 on the ground."
+  },
+  {
+   "n": "16",
+   "x": 17,
+   "y": 10,
+   "text": "A lone mantis warrior guards this room."
+  },
+  {
+   "n": "17",
+   "x": 16,
+   "y": 15,
+   "text": "Magic mouth on the west wall: after it speaks, give it three bones for a bone key."
+  },
+  {
+   "n": "18",
+   "x": 11,
+   "y": 11,
+   "text": "Mantis lock in the north wall: mantis key opens the door."
+  },
+  {
+   "n": "19",
+   "x": 11,
+   "y": 13,
+   "text": "Copper lock in the south wall: copper key opens the door. Stairs west up to 33."
+  },
+  {
+   "n": "20",
+   "x": 9,
+   "y": 11,
+   "text": "Two mantis warriors guard this room."
+  },
+  {
+   "n": "21",
+   "x": 8,
+   "y": 2,
+   "text": "Two mantis warriors to the west - one throws a fire sphere. Step back into the corridor south and the fireball misses."
+  },
+  {
+   "n": "22A",
+   "x": 10,
+   "y": 4,
+   "text": "Button in the east wall: removes the pit at 22B, opening the way to 23."
+  },
+  {
+   "n": "22B",
+   "x": 10,
+   "y": 5,
+   "text": "A pit appears here after hitting the button at 22C. Falls to 24."
+  },
+  {
+   "n": "22C",
+   "x": 10,
+   "y": 6,
+   "text": "Pit and a button in the south wall: throw an item at the button - the south wall goes and a pit opens at 22B. Falls to 25."
+  },
+  {
+   "n": "23",
+   "x": 10,
+   "y": 8,
+   "text": "A mantis key."
+  },
+  {
+   "n": "24",
+   "x": 12,
+   "y": 5,
+   "text": "You land here from the pit at 22B."
+  },
+  {
+   "n": "25",
+   "x": 12,
+   "y": 6,
+   "text": "You land here from the pit at 22C."
+  },
+  {
+   "n": "26A",
+   "x": 12,
+   "y": 7,
+   "text": "Teleporter to 26B."
+  },
+  {
+   "n": "26B",
+   "x": 8,
+   "y": 10,
+   "text": "You arrive here from 26A."
+  },
+  {
+   "n": "27",
+   "x": 6,
+   "y": 6,
+   "text": "A mantis warrior guards a mage scroll of Blur and one of Dispel Magic."
+  },
+  {
+   "n": "28",
+   "x": 2,
+   "y": 0,
+   "text": "An iron ration."
+  },
+  {
+   "n": "29",
+   "x": 1,
+   "y": 2,
+   "text": "Mantis lock in the north wall: mantis key opens the door to the south."
+  },
+  {
+   "n": "30",
+   "x": 1,
+   "y": 5,
+   "text": "A mantis warrior guards this room."
+  },
+  {
+   "n": "31",
+   "x": 1,
+   "y": 9,
+   "text": "Undamaged eggs hatch if you get here without dealing with them. Eyes with green gems in the south wall: take the left gem out and put it back - the wall opens on a hidden room."
+  },
+  {
+   "n": "32",
+   "x": 1,
+   "y": 11,
+   "text": "A copper key, a fire sphere and a mantis idol."
+  },
+  {
+   "n": "33",
+   "x": 7,
+   "y": 13,
+   "text": "Stairs east down to 19."
+  },
+  {
+   "n": "34",
+   "x": 5,
+   "y": 14,
+   "text": "Bone lock in the south wall: bone key opens the door."
+  },
+  {
+   "n": "35",
+   "x": 2,
+   "y": 20,
+   "text": "Three giant wasps."
+  },
+  {
+   "n": "35",
+   "x": 6,
+   "y": 20,
+   "text": "Three giant wasps."
+  },
+  {
+   "n": "35",
+   "x": 9,
+   "y": 23,
+   "text": "Three giant wasps."
+  },
+  {
+   "n": "36",
+   "x": 1,
+   "y": 24,
+   "text": "Two giant wasps."
+  },
+  {
+   "n": "36",
+   "x": 11,
+   "y": 26,
+   "text": "Two giant wasps."
+  },
+  {
+   "n": "37",
+   "x": 9,
+   "y": 20,
+   "text": "Four giant wasps."
+  },
+  {
+   "n": "37",
+   "x": 6,
+   "y": 23,
+   "text": "Four giant wasps."
+  },
+  {
+   "n": "38",
+   "x": 5,
+   "y": 26,
+   "text": "A copper key, a femur and a potion of cure poison."
+  },
+  {
+   "n": "39",
+   "x": 5,
+   "y": 24,
+   "text": "The giant wasp nest in the west wall - nothing harms it; wasps keep coming out."
+  },
+  {
+   "n": "40A",
+   "x": 19,
+   "y": 18,
+   "text": "Pressure plate: resets the levers and pits 40B-40E. Pull the levers down in the order 40B, 40C, 40E - each opens a pit under the one before. 40E opens the south door; use 47's button, then come back for 40D (last door)."
+  },
+  {
+   "n": "40B",
+   "x": 20,
+   "y": 17,
+   "text": "Lever (see 40A). Its pit drops to 41."
+  },
+  {
+   "n": "40C",
+   "x": 20,
+   "y": 19,
+   "text": "Lever (see 40A). Its pit drops to 42."
+  },
+  {
+   "n": "40D",
+   "x": 22,
+   "y": 17,
+   "text": "Lever (see 40A) - pull it last, after the button at 47. Its pit drops to 43."
+  },
+  {
+   "n": "40E",
+   "x": 22,
+   "y": 19,
+   "text": "Lever (see 40A): opens the south door. Its pit drops to 44."
+  },
+  {
+   "n": "41",
+   "x": 24,
+   "y": 18,
+   "text": "Landing from the pit at 40B."
+  },
+  {
+   "n": "42",
+   "x": 24,
+   "y": 20,
+   "text": "Landing from the pit at 40C."
+  },
+  {
+   "n": "43",
+   "x": 26,
+   "y": 18,
+   "text": "Landing from the pit at 40D."
+  },
+  {
+   "n": "44",
+   "x": 26,
+   "y": 20,
+   "text": "Landing from the pit at 40E."
+  },
+  {
+   "n": "45A",
+   "x": 25,
+   "y": 17,
+   "text": "Teleporter to 45B."
+  },
+  {
+   "n": "45B",
+   "x": 18,
+   "y": 18,
+   "text": "You arrive here from 45A."
+  },
+  {
+   "n": "46",
+   "x": 22,
+   "y": 18,
+   "text": "Plaque on the east wall: faith is the key."
+  },
+  {
+   "n": "47",
+   "x": 16,
+   "y": 22,
+   "text": "Secret button low on the west wall: an invisible barrier covers the pit at 40D so you can pull that lever. Pulling it opens the door west of here."
+  },
+  {
+   "n": "48",
+   "x": 16,
+   "y": 25,
+   "text": "Copper lock in the east wall: copper key opens the door."
+  },
+  {
+   "n": "49",
+   "x": 22,
+   "y": 27,
+   "text": "The spirit from location 1 returns."
+  },
+  {
+   "n": "50",
+   "x": 23,
+   "y": 29,
+   "text": "The spirit says this teleporter continues the test - it lies: you get hurt and sent back to 33."
+  },
+  {
+   "n": "51A",
+   "x": 21,
+   "y": 29,
+   "text": "The spirit says this one is certain death - it lies: it takes you on to 51B."
+  },
+  {
+   "n": "51B",
+   "x": 26,
+   "y": 29,
+   "text": "Arrival from 51A. Stairs south up to silver tower level 2, location 1."
+  },
+  {
+   "n": "52",
+   "x": 26,
+   "y": 27,
+   "text": "Teleporter to the doorway at 51A."
+  }
+ ]
+}

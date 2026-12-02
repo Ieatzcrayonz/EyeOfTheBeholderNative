@@ -1,0 +1,554 @@
+{
+ "level": 8,
+ "name": "Drow Outcasts",
+ "summary": "Purple bloodstone and onyx. Driders and hell hounds. Fireball halls, the key-to-gem shelf at 19.",
+ "source": "Location numbers from the SSI clue book map (p.23); notes summarised in our own words.",
+ "notes": [
+  {
+   "n": "57",
+   "x": 5,
+   "y": 1,
+   "text": "West-wall spider button opens the four south doors - and lets out four hell hounds."
+  },
+  {
+   "n": "58",
+   "x": 5,
+   "y": 4,
+   "text": "A plain ring and medallion."
+  },
+  {
+   "n": "47",
+   "x": 3,
+   "y": 5,
+   "text": "Green-gem Ring of Sustenance in the east shelf."
+  },
+  {
+   "n": "54",
+   "x": 14,
+   "y": 6,
+   "text": "East-wall text \"Turn around.\" Reading it teleports you to 56, facing west."
+  },
+  {
+   "n": "52",
+   "x": 11,
+   "y": 8,
+   "text": "North-wall spider button opens the way north."
+  },
+  {
+   "n": "49",
+   "x": 6,
+   "y": 9,
+   "text": "Many hell hounds roam here - beware!"
+  },
+  {
+   "n": "51",
+   "x": 9,
+   "y": 9,
+   "text": "Secret button on the south wall opens the way east."
+  },
+  {
+   "n": "53",
+   "x": 12,
+   "y": 9,
+   "text": "Cleric scroll of Hold Person."
+  },
+  {
+   "n": "46",
+   "x": 1,
+   "y": 10,
+   "text": "Teleports you to 48."
+  },
+  {
+   "n": "48",
+   "x": 3,
+   "y": 10,
+   "text": "Teleports you to 46."
+  },
+  {
+   "n": "5",
+   "x": 15,
+   "y": 13,
+   "text": "A ruby key."
+  },
+  {
+   "n": "50",
+   "x": 9,
+   "y": 14,
+   "text": "Mage scroll of Invisibility 10'."
+  },
+  {
+   "n": "6",
+   "x": 15,
+   "y": 14,
+   "text": "Drow bow and a mage scroll of Vampiric Touch."
+  },
+  {
+   "n": "45",
+   "x": 1,
+   "y": 15,
+   "text": "Two hell hounds in this hall."
+  },
+  {
+   "n": "44",
+   "x": 2,
+   "y": 15,
+   "text": "Flame gauntlet on the north wall."
+  },
+  {
+   "n": "36",
+   "x": 5,
+   "y": 15,
+   "text": "Cleric scroll of Protection from Evil."
+  },
+  {
+   "n": "34",
+   "x": 6,
+   "y": 15,
+   "text": "North-wall portal, key = stone sceptre (blank brick): to level 10, location 7."
+  },
+  {
+   "n": "35",
+   "x": 7,
+   "y": 15,
+   "text": "Drow boots."
+  },
+  {
+   "n": "60",
+   "x": 24,
+   "y": 3,
+   "text": "A pressure plate. Twelve flame gauntlets in this room."
+  },
+  {
+   "n": "61",
+   "x": 28,
+   "y": 3,
+   "text": "Cleric scrolls of Cure Critical Wounds, Neutralize Poison and Prayer."
+  },
+  {
+   "n": "59",
+   "x": 19,
+   "y": 4,
+   "text": "Stairs down to level 9, location 38."
+  },
+  {
+   "n": "56",
+   "x": 16,
+   "y": 6,
+   "text": "West-wall text \"Turn around.\" Reading it teleports you to 54, facing east."
+  },
+  {
+   "n": "63",
+   "x": 20,
+   "y": 6,
+   "text": "This door can't be opened from this side."
+  },
+  {
+   "n": "64",
+   "x": 23,
+   "y": 6,
+   "text": "This door can't be opened from this side - get in by dropping through the pit east of level 7's location 16."
+  },
+  {
+   "n": "62",
+   "x": 30,
+   "y": 6,
+   "text": "Two driders."
+  },
+  {
+   "n": "65",
+   "x": 25,
+   "y": 7,
+   "text": "One hell hound and two ceiling pits from level 7 (16). The teleporter in the north-east corner takes you to 1."
+  },
+  {
+   "n": "86",
+   "x": 18,
+   "y": 8,
+   "text": "+3 long sword \"Nightstalker\" in this alcove."
+  },
+  {
+   "n": "55",
+   "x": 16,
+   "y": 9,
+   "text": "The east wall is an illusion."
+  },
+  {
+   "n": "A",
+   "x": 29,
+   "y": 11,
+   "text": "Pit (spider button at 70)."
+  },
+  {
+   "n": "68",
+   "x": 30,
+   "y": 11,
+   "text": "East-wall spider button opens/closes pit C."
+  },
+  {
+   "n": "67",
+   "x": 28,
+   "y": 12,
+   "text": "Four plates in a row by the pits - each opens/closes the pit next to it. A glowing rock."
+  },
+  {
+   "n": "B",
+   "x": 29,
+   "y": 12,
+   "text": "Pit (spider button at 71)."
+  },
+  {
+   "n": "69",
+   "x": 30,
+   "y": 12,
+   "text": "East-wall spider button opens/closes pit D."
+  },
+  {
+   "n": "13",
+   "x": 19,
+   "y": 13,
+   "text": "Stairs down to level 9, location 3."
+  },
+  {
+   "n": "66",
+   "x": 25,
+   "y": 13,
+   "text": "Two hell hounds."
+  },
+  {
+   "n": "C",
+   "x": 29,
+   "y": 13,
+   "text": "Pit (spider button at 68)."
+  },
+  {
+   "n": "70",
+   "x": 30,
+   "y": 13,
+   "text": "East-wall spider button opens/closes pit A."
+  },
+  {
+   "n": "79",
+   "x": 17,
+   "y": 14,
+   "text": "Teleporter to 85."
+  },
+  {
+   "n": "12",
+   "x": 20,
+   "y": 14,
+   "text": "A drow key."
+  },
+  {
+   "n": "D",
+   "x": 29,
+   "y": 14,
+   "text": "Pit (spider button at 69)."
+  },
+  {
+   "n": "71",
+   "x": 30,
+   "y": 14,
+   "text": "East-wall spider button opens/closes pit B."
+  },
+  {
+   "n": "81",
+   "x": 16,
+   "y": 15,
+   "text": "Reached by falling through the pit at level 7, location 38."
+  },
+  {
+   "n": "80",
+   "x": 17,
+   "y": 15,
+   "text": "East-wall text: \"One's faith repaid.\""
+  },
+  {
+   "n": "82",
+   "x": 21,
+   "y": 15,
+   "text": "Cleric scroll of Raise Dead and a Potion of Extra Healing."
+  },
+  {
+   "n": "33",
+   "x": 6,
+   "y": 16,
+   "text": "Two driders."
+  },
+  {
+   "n": "4",
+   "x": 13,
+   "y": 16,
+   "text": "West-wall spider keyhole: a ruby key opens the north door."
+  },
+  {
+   "n": "43",
+   "x": 1,
+   "y": 17,
+   "text": "A pit - careful when sidestepping Fireballs."
+  },
+  {
+   "n": "42",
+   "x": 2,
+   "y": 17,
+   "text": "A Fireball flies down the hall from the south."
+  },
+  {
+   "n": "1",
+   "x": 13,
+   "y": 18,
+   "text": "Stairs up to level 7, location 26."
+  },
+  {
+   "n": "3",
+   "x": 15,
+   "y": 18,
+   "text": "Spider carving on the illusory north wall."
+  },
+  {
+   "n": "41",
+   "x": 2,
+   "y": 19,
+   "text": "A Fireball flies down from the north - step forward, then sidestep west."
+  },
+  {
+   "n": "32",
+   "x": 6,
+   "y": 19,
+   "text": "Two driders and a hell hound."
+  },
+  {
+   "n": "2",
+   "x": 14,
+   "y": 19,
+   "text": "Stairs up to the western stairs of level 7, location 32."
+  },
+  {
+   "n": "39",
+   "x": 2,
+   "y": 21,
+   "text": "A Fireball flies down the hall from the north."
+  },
+  {
+   "n": "40",
+   "x": 3,
+   "y": 21,
+   "text": "A pit - careful when sidestepping Fireballs."
+  },
+  {
+   "n": "31",
+   "x": 4,
+   "y": 23,
+   "text": "\"Plate Mail of Great Beauty\" - beware, it's -3 plate mail."
+  },
+  {
+   "n": "30",
+   "x": 8,
+   "y": 23,
+   "text": "A plain flail."
+  },
+  {
+   "n": "87",
+   "x": 13,
+   "y": 23,
+   "text": "Driders wander here."
+  },
+  {
+   "n": "38",
+   "x": 2,
+   "y": 24,
+   "text": "A Fireball flies down the hall from the north - sidestep west."
+  },
+  {
+   "n": "37",
+   "x": 2,
+   "y": 26,
+   "text": "Flame gauntlet on the south wall. The west-wall spider button opens the north door."
+  },
+  {
+   "n": "28",
+   "x": 1,
+   "y": 28,
+   "text": "Sceptre of Kingly Might and a plain robe."
+  },
+  {
+   "n": "27",
+   "x": 3,
+   "y": 28,
+   "text": "Arrival from 29."
+  },
+  {
+   "n": "24",
+   "x": 7,
+   "y": 28,
+   "text": "Stairs up to level 7, location 69."
+  },
+  {
+   "n": "77",
+   "x": 14,
+   "y": 28,
+   "text": "Mage scroll of Ice Storm."
+  },
+  {
+   "n": "26",
+   "x": 4,
+   "y": 29,
+   "text": "Driders patrol here."
+  },
+  {
+   "n": "78",
+   "x": 12,
+   "y": 29,
+   "text": "A set of lockpicks."
+  },
+  {
+   "n": "29",
+   "x": 2,
+   "y": 30,
+   "text": "Teleports you to 27 turned around."
+  },
+  {
+   "n": "25",
+   "x": 7,
+   "y": 30,
+   "text": "Spinner: turns you 180 degrees."
+  },
+  {
+   "n": "14",
+   "x": 24,
+   "y": 16,
+   "text": "Stairs up to level 7, location 40."
+  },
+  {
+   "n": "15",
+   "x": 25,
+   "y": 16,
+   "text": "A ruby key."
+  },
+  {
+   "n": "16",
+   "x": 27,
+   "y": 16,
+   "text": "Stairs up to level 7, location 33."
+  },
+  {
+   "n": "7",
+   "x": 18,
+   "y": 17,
+   "text": "Stairs down to level 9, location 1."
+  },
+  {
+   "n": "85",
+   "x": 20,
+   "y": 17,
+   "text": "Arrival point of the teleporter at 79."
+  },
+  {
+   "n": "83",
+   "x": 21,
+   "y": 17,
+   "text": "This door opens only with the button on this side."
+  },
+  {
+   "n": "84",
+   "x": 21,
+   "y": 18,
+   "text": "Teleporter to 18."
+  },
+  {
+   "n": "17",
+   "x": 24,
+   "y": 18,
+   "text": "Gem carving on the north wall: a red gem opens the north door."
+  },
+  {
+   "n": "18",
+   "x": 25,
+   "y": 18,
+   "text": "Arrival point of the teleporter at 84."
+  },
+  {
+   "n": "19",
+   "x": 27,
+   "y": 18,
+   "text": "East wall: a shelf and a spider button. Put a key on the shelf, press the button and a red gem appears - one gem per key."
+  },
+  {
+   "n": "20",
+   "x": 25,
+   "y": 19,
+   "text": "South-wall text: \"One gem for one key.\""
+  },
+  {
+   "n": "9",
+   "x": 16,
+   "y": 21,
+   "text": "Stairs up to the eastern stairs of level 7, location 32."
+  },
+  {
+   "n": "8",
+   "x": 20,
+   "y": 20,
+   "text": "A drow key and a red gem."
+  },
+  {
+   "n": "72",
+   "x": 29,
+   "y": 20,
+   "text": "North-wall portal: arrival from level 10, location 7. Can't be used from here."
+  },
+  {
+   "n": "11",
+   "x": 21,
+   "y": 21,
+   "text": "A jewelled key and a mage scroll of Shield."
+  },
+  {
+   "n": "73",
+   "x": 29,
+   "y": 21,
+   "text": "Wand of Lightning Bolt in the wall shelf."
+  },
+  {
+   "n": "10",
+   "x": 18,
+   "y": 22,
+   "text": "Stairs down to level 9, location 86."
+  },
+  {
+   "n": "21",
+   "x": 25,
+   "y": 23,
+   "text": "Stairs down to level 9, location 10. A secret button on the south wall opens a way south."
+  },
+  {
+   "n": "23",
+   "x": 28,
+   "y": 23,
+   "text": "A drow key."
+  },
+  {
+   "n": "22",
+   "x": 28,
+   "y": 25,
+   "text": "Spider carving on the north wall - it's an illusion."
+  },
+  {
+   "n": "75",
+   "x": 20,
+   "y": 27,
+   "text": "Plate removes the wall to the west - but the lockpicks at 78 can't be reached after."
+  },
+  {
+   "n": "74",
+   "x": 21,
+   "y": 27,
+   "text": "One hell hound roams here."
+  },
+  {
+   "n": "76",
+   "x": 20,
+   "y": 29,
+   "text": "Plate removes the wall to the south-west - but the hall at 75 is closed for good, and the Ice Storm scroll at 77 with it."
+  }
+ ]
+}

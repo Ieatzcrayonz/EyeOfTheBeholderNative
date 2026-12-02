@@ -1,0 +1,47 @@
+"""Level 4 clue book notes (positions read from the map with tools/cluegrid.py)."""
+import json
+P = {'53': (15, 1), '54': (15, 2), '77': (1, 3), '87': (3, 3), '86': (5, 3), '52': (9, 3), '91': (10, 3), '51': (11, 3), '41': (12, 3), '55': (15, 3), '40': (13, 4), '74': (1, 5), '75': (4, 5), '73': (1, 6), '72': (3, 7), '38': (15, 7), '76': (5, 8), '71': (2, 9), '42': (13, 9), '50': (9, 10), '70': (2, 11), '48': (9, 12), '44': (10, 12), '43': (12, 12), '78': (4, 13), '65': (6, 13), '39': (15, 13), '79': (3, 14), '45': (14, 14), '80': (4, 15), '49': (9, 15),
+     '59': (16, 1), '58': (17, 1), '62': (24, 1), '23': (27, 2), '56': (16, 3), '57': (17, 3), '60': (20, 3), '22': (28, 3), '61': (20, 4), '63': (23, 4), '64': (24, 4), '24': (26, 4), '37': (16, 5), '89': (30, 5), '36': (18, 6), '35': (22, 6), '25': (24, 6), '34': (21, 8), '33': (21, 10), '21': (29, 10), '29': (17, 11), '19': (28, 11), '20': (29, 11), '18': (30, 12), '27': (26, 12), '32': (21, 13), '1': (16, 14), '31': (21, 15), '81': (24, 15),
+     '88': (6, 17), '47': (10, 17), '82': (11, 17), '46': (12, 17), '83': (3, 19), '84': (8, 20), '85': (10, 20), '28': (15, 23), '67': (11, 25), '68': (12, 26), '69': (14, 26), '7': (13, 28), '66': (10, 29),
+     '30': (21, 17), '26': (26, 17), '4': (19, 19), '5': (20, 19), '17': (26, 19), '2': (16, 20), '3': (16, 21), '6': (16, 23), '90': (29, 23), '16': (19, 24), '14': (20, 24), '13': (29, 24), '93': (18, 25), '15': (20, 25), '8': (25, 26), '9': (25, 28), '12': (28, 28), '11': (30, 28), '10': (28, 29), '92': (29, 30)}
+T = {
+    '1': "Stairs up to level 3, location 66.", '2': "Stairs up to level 3, location 67.",
+    '3': "West-wall button opens the south door and a hidden way east - a giant spider attacks from it.",
+    '4': "One giant spider.", '5': "Three iron rations.", '6': "Plate closes the north door.", '7': "Plate closes the north door.",
+    '8': "Two giant spiders.", '9': "One giant spider.", '10': "Spider area (spiders roam - these are hot spots).", '11': "A rock.",
+    '12': "A dwarven key.", '13': "Spider area.", '14': "Spider area.", '15': "An arrow.", '16': "A rock.", '17': "Plate closes the west door.",
+    '18': "A rock.", '19': "Spider area.", '20': "Blue-gem ring (no magic).", '21': "An arrow.", '22': "Spider area.",
+    '23': "Stone sceptre (a portal key) and four spiders.", '24': "An arrow.", '25': "Green-gem +3 Ring of Protection.",
+    '26': "Wall vanishes when you step on 89.", '27': "Wall vanishes when you step on 90.", '28': "Dwarven key in the south-wall keyhole opens the west door.",
+    '29': "Moving blocks: they back away as you approach, only anticlockwise - go up the east corridor. The chain at 36 locks them.",
+    '30': "Spider area.", '31': "Spider area.", '32': "A mace.", '33': "Empty room.", '34': "Gargoyle's arm closes the pit at 91. South-wall text: \"Access control lever\".",
+    '35': "A mace.", '36': "Chain on the south wall locks/unlocks the moving blocks at 29.", '37': "Gargoyle on the north wall; the way north opens from 87.",
+    '38': "A dwarven key.", '39': "Taghor, an injured dwarf - offers to join; a fine companion (axe, chain mail, dwarven helmet).",
+    '40': "Gargoyle with its arm up: pull it down to close the pit at 41.", '41': "Pit - close it from 40.", '42': "Dwarvish text: \"Kruen - King under the mountain\".",
+    '43': "Gargoyle keyhole: a dwarven key opens the middle south door. The west and east doors must be shut for 82 to open.",
+    '44': "Gargoyle decoration, south wall.", '45': "Pull the lever down to remove the pit at 51.", '46': "Gargoyle decoration, south wall.",
+    '47': "Gargoyle decoration, south wall. Plain robe and medallion.", '48': "Dwarvish text, west wall: \"Kruen - The fearless one\".", '49': "A dwarven key.",
+    '50': "Dwarvish text, west wall: \"Kruen - the holder of wisdom\".", '51': "Pit - removed from 45.", '52': "Plate opens/closes the three pits to the east.",
+    '53': "Spider area.", '54': "Jewelled lever opens/closes the west door.", '55': "Gargoyle decoration, west wall.", '56': "Gargoyle on the south wall; the way south opens from 87.",
+    '57': "Gargoyle decoration, east wall.", '58': "Wall text: \"There is evil which lies beyond this room\".",
+    '59': "Portal on the north wall - the stone medallion is its key. Takes you to level 7, location 63.",
+    '60': "Two Cure Poison potions.", '61': "Two Cure Poison potions.", '62': "Push the button on the door to open it.", '63': "South-wall text: \"Oracle of Knowledge\".",
+    '64': "Empty south-wall shelf: put an Orb of Power on it and the party's magic items are identified.", '65': "Gargoyle decoration, west wall.",
+    '66': "Gargoyle's arm (west wall): spiders appear at 92 and 93.", '67': "Stairs down to level 5, location 1.", '68': "Gargoyle decoration, north wall.",
+    '69': "Button opens/closes the south door.", '70': "Dwarven key in the north-wall gargoyle keyhole opens the north door. Another keyhole north-east of the door.",
+    '71': "North-wall button opens the south door into 72.",
+    '72': "Magic room: first visit has a spider, a Potion of Healing and a dwarven key. Leave closing the door behind you; each of the four doors gives one more potion.",
+    '73': "East-wall button opens the west door into 72.", '74': "Dwarven key in the gargoyle keyhole opens the north door.", '75': "South-wall button opens the north door into 72.",
+    '76': "West-wall button opens the east door into 72.", '77': "Dwarven key in the gargoyle keyhole opens the south door.", '78': "Stairs down to level 5, location 17.",
+    '79': "Potion of Healing.", '80': "Gargoyle keyhole on the east wall: a dwarven key opens the door.", '81': "Two Cure Poison potions.",
+    '82': "+3 axe \"Drow Cleaver\" behind the secret wall. The south-wall chain opens the secret way at 50. Closed? See 43.",
+    '83': "Cleric scroll of Slow Poison, mage scroll of Flame Arrow, Potion of Healing.", '84': "Hidden plate opens/closes the pit in the middle of the room.",
+    '85': "East-wall text \"Emergency Exit\". Dwarven shield and dwarven helmet.", '86': "The south wall is an illusion.",
+    '87': "Gargoyle lever on the north wall opens/closes the way between 37 and 56.", '88': "Secret button on the west wall opens/closes the passage west of 84.",
+    '89': "Step here to open the passage at 26.", '90': "Step here to open the passage at 27.", '91': "Pit, worked by the lever at 34.",
+    '92': "A spider appears here after the lever at 66.", '93': "A spider appears here after the lever at 66."}
+N = [{"n": k, "x": P[k][0], "y": P[k][1], "text": T[k]} for k in sorted(P, key=int)]
+print('missing positions:', [k for k in T if k not in P], 'notes', len(N))
+json.dump({"level": 4, "name": "Upper Level Dwarven Ruins", "summary": "Fitted stone. Giant spiders roam (spider areas are hot spots). Gargoyle keyholes take dwarven keys.",
+           "source": "Location numbers from the SSI clue book map (p.19); notes summarised in our own words.", "notes": N},
+          open('notes/level4.json', 'w', encoding='utf-8'), indent=1)

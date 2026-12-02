@@ -1,0 +1,2 @@
+# keep every file byte-for-byte (build.sh needs LF, eobmap.dat is parsed as-is)
+* -text

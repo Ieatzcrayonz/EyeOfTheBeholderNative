@@ -1,0 +1,548 @@
+{
+ "level": 7,
+ "name": "Upper Reaches of the Drow",
+ "summary": "Purple bloodstone and onyx. Skeletal lords and drow - bribe the drow with kenku eggs. Portal room 62-67, the Weapon/Armour/Magic choice at 73-81.",
+ "source": "Location numbers from the SSI clue book map (p.22); notes summarised in our own words.",
+ "notes": [
+  {
+   "n": "7",
+   "x": 2,
+   "y": 3,
+   "text": "Mage scroll of Fireball."
+  },
+  {
+   "n": "3",
+   "x": 2,
+   "y": 5,
+   "text": "North-wall text: \"Don't delay.\""
+  },
+  {
+   "n": "4A",
+   "x": 4,
+   "y": 5,
+   "text": "Plates 4A-4D set off a Fireball that flies east from 4A, turns north at 4B and up the corridor into the wall - beware!"
+  },
+  {
+   "n": "4B",
+   "x": 6,
+   "y": 5,
+   "text": "Plates 4A-4D set off a Fireball that flies east from 4A, turns north at 4B and up the corridor into the wall - beware!"
+  },
+  {
+   "n": "10",
+   "x": 14,
+   "y": 7,
+   "text": "This door opens only from this side."
+  },
+  {
+   "n": "2",
+   "x": 1,
+   "y": 9,
+   "text": "Drow patrol."
+  },
+  {
+   "n": "4C",
+   "x": 4,
+   "y": 9,
+   "text": "Plates 4A-4D set off a Fireball that flies east from 4A, turns north at 4B and up the corridor into the wall - beware!"
+  },
+  {
+   "n": "4D",
+   "x": 6,
+   "y": 9,
+   "text": "Plates 4A-4D set off a Fireball that flies east from 4A, turns north at 4B and up the corridor into the wall - beware!"
+  },
+  {
+   "n": "8",
+   "x": 12,
+   "y": 9,
+   "text": "Spider keyhole on the east wall: a gold key opens the door."
+  },
+  {
+   "n": "9",
+   "x": 12,
+   "y": 10,
+   "text": "Behind this door, east: stairs up to level 6, location 48."
+  },
+  {
+   "n": "5",
+   "x": 3,
+   "y": 12,
+   "text": "Cleric scroll of Slow Poison."
+  },
+  {
+   "n": "6",
+   "x": 6,
+   "y": 12,
+   "text": "Cleric scroll of Create Food."
+  },
+  {
+   "n": "22",
+   "x": 11,
+   "y": 12,
+   "text": "Two drow patrol."
+  },
+  {
+   "n": "23",
+   "x": 11,
+   "y": 13,
+   "text": "A key in this keyhole opens the south door."
+  },
+  {
+   "n": "25",
+   "x": 3,
+   "y": 14,
+   "text": "Luckstone Medallion."
+  },
+  {
+   "n": "39",
+   "x": 14,
+   "y": 15,
+   "text": "North-wall text: \"One leap of faith.\" A +2 ring of protection."
+  },
+  {
+   "n": "18",
+   "x": 23,
+   "y": 2,
+   "text": "This door opens from either side."
+  },
+  {
+   "n": "11",
+   "x": 17,
+   "y": 3,
+   "text": "One drow guard. Cleric scroll of Bless, a necklace and rations in the south-west corner."
+  },
+  {
+   "n": "17",
+   "x": 25,
+   "y": 4,
+   "text": "Scorch holes in the north wall from the trap at 15."
+  },
+  {
+   "n": "19A",
+   "x": 29,
+   "y": 4,
+   "text": "Alcove: a skeletal lord is released by the plate at 20. Human bones of the cleric Ileria and a cleric holy symbol."
+  },
+  {
+   "n": "19B",
+   "x": 30,
+   "y": 7,
+   "text": "Alcove: a skeletal lord is released by the plate at 20."
+  },
+  {
+   "n": "12",
+   "x": 22,
+   "y": 8,
+   "text": "An arrow."
+  },
+  {
+   "n": "16",
+   "x": 25,
+   "y": 8,
+   "text": "Where the Fireball turns east."
+  },
+  {
+   "n": "15",
+   "x": 25,
+   "y": 9,
+   "text": "Plate fires a Fireball from 17 at you - stand still, it turns east at 16 first."
+  },
+  {
+   "n": "19C",
+   "x": 30,
+   "y": 9,
+   "text": "Alcove: a skeletal lord is released by the plate at 20."
+  },
+  {
+   "n": "14",
+   "x": 26,
+   "y": 10,
+   "text": "Two pits to the north. The west-wall button closes the near one - and a Fireball flies south from 17, turns east at 16 and hits the wall."
+  },
+  {
+   "n": "20",
+   "x": 29,
+   "y": 11,
+   "text": "Plate opens the three alcoves at 19, releasing three skeletal lords."
+  },
+  {
+   "n": "21",
+   "x": 30,
+   "y": 11,
+   "text": "A key, cleric scrolls of Remove Paralysis and Protection from Evil 10'."
+  },
+  {
+   "n": "37",
+   "x": 20,
+   "y": 14,
+   "text": "Spider button (north wall) and an empty shelf (west): put an item on the shelf, then press the button to open the way south."
+  },
+  {
+   "n": "36",
+   "x": 22,
+   "y": 14,
+   "text": "North-wall text: \"One sacrifice made.\""
+  },
+  {
+   "n": "13",
+   "x": 30,
+   "y": 14,
+   "text": "Ornate, non-magical shield."
+  },
+  {
+   "n": "38",
+   "x": 16,
+   "y": 15,
+   "text": "Pit to level 8, location 81 - jump in, it doesn't hurt."
+  },
+  {
+   "n": "24",
+   "x": 12,
+   "y": 16,
+   "text": "Arrows."
+  },
+  {
+   "n": "26",
+   "x": 10,
+   "y": 18,
+   "text": "Stairs down to level 8, location 1."
+  },
+  {
+   "n": "1",
+   "x": 1,
+   "y": 19,
+   "text": "Stairs up to level 6, location 46. Drow guard the entrance: don't attack - bribe them with kenku eggs and no drow patrol attacks unless you do."
+  },
+  {
+   "n": "27",
+   "x": 6,
+   "y": 19,
+   "text": "A drow patrols."
+  },
+  {
+   "n": "32",
+   "x": 13,
+   "y": 20,
+   "text": "Stairs west: down to level 8, location 2. South-wall spider keyhole takes a drow key: opens the east door to stairs down to level 8, location 9."
+  },
+  {
+   "n": "28",
+   "x": 7,
+   "y": 22,
+   "text": "An arrow."
+  },
+  {
+   "n": "57",
+   "x": 14,
+   "y": 25,
+   "text": "Alcove with a skeletal lord. Stepping in opens the door at 50. A drow key."
+  },
+  {
+   "n": "29",
+   "x": 2,
+   "y": 26,
+   "text": "Three drow patrol."
+  },
+  {
+   "n": "31",
+   "x": 4,
+   "y": 26,
+   "text": "Scorch holes in the east and west walls. Potion of Healing and a key."
+  },
+  {
+   "n": "30",
+   "x": 4,
+   "y": 28,
+   "text": "Scorch holes in the east and west walls."
+  },
+  {
+   "n": "69",
+   "x": 9,
+   "y": 28,
+   "text": "Stairs down to level 8, location 24."
+  },
+  {
+   "n": "67",
+   "x": 12,
+   "y": 28,
+   "text": "West-wall portal, key = stone holy symbol: to level 11, location 3. North-wall portal, key = stone necklace: to level 5, location 24."
+  },
+  {
+   "n": "65",
+   "x": 13,
+   "y": 28,
+   "text": "North-wall portal, key = stone dagger (blank brick): to level 9, location 11."
+  },
+  {
+   "n": "63",
+   "x": 14,
+   "y": 28,
+   "text": "North-wall portal, key = stone medallion: put it on the blank brick to go to level 4, location 59. The east-wall portal is inactive."
+  },
+  {
+   "n": "68",
+   "x": 11,
+   "y": 30,
+   "text": "North-wall silver spider keyhole: a ruby key opens the door."
+  },
+  {
+   "n": "66",
+   "x": 12,
+   "y": 30,
+   "text": "A glowing rock."
+  },
+  {
+   "n": "64",
+   "x": 13,
+   "y": 30,
+   "text": "A useless wand and a rock."
+  },
+  {
+   "n": "62",
+   "x": 14,
+   "y": 30,
+   "text": "Empty shelf carved in the south wall."
+  },
+  {
+   "n": "40",
+   "x": 22,
+   "y": 17,
+   "text": "Stairs down to level 8, location 14. West-wall text: \"No turning back.\""
+  },
+  {
+   "n": "33",
+   "x": 28,
+   "y": 17,
+   "text": "Stairs down to level 8, location 16."
+  },
+  {
+   "n": "71",
+   "x": 20,
+   "y": 18,
+   "text": "Alcove with two skeletal lords."
+  },
+  {
+   "n": "41",
+   "x": 22,
+   "y": 18,
+   "text": "East-wall text: \"One way.\""
+  },
+  {
+   "n": "35",
+   "x": 26,
+   "y": 18,
+   "text": "One skeletal lord guards this room."
+  },
+  {
+   "n": "34",
+   "x": 28,
+   "y": 18,
+   "text": "South-wall text: \"One battle for glory.\""
+  },
+  {
+   "n": "82",
+   "x": 29,
+   "y": 19,
+   "text": "Arrival point of the teleporter at 72."
+  },
+  {
+   "n": "70",
+   "x": 20,
+   "y": 20,
+   "text": "Arrival point of the teleporter at 83."
+  },
+  {
+   "n": "73",
+   "x": 24,
+   "y": 20,
+   "text": "North-wall text: \"Weapon.\""
+  },
+  {
+   "n": "75",
+   "x": 25,
+   "y": 20,
+   "text": "Gold lever (south wall) opens the door to 74 - then 77 and 80 can't be reached. Choose one of 74, 77, 80."
+  },
+  {
+   "n": "76",
+   "x": 26,
+   "y": 20,
+   "text": "North-wall text: \"Armor.\""
+  },
+  {
+   "n": "78",
+   "x": 27,
+   "y": 20,
+   "text": "Gold lever (south wall) opens the door to 77 - then 74 and 80 can't be reached."
+  },
+  {
+   "n": "79",
+   "x": 28,
+   "y": 20,
+   "text": "North-wall text: \"Magic.\""
+  },
+  {
+   "n": "81",
+   "x": 29,
+   "y": 20,
+   "text": "Gold lever (south wall) opens the door to 80 - then 74 and 77 can't be reached."
+  },
+  {
+   "n": "83",
+   "x": 30,
+   "y": 20,
+   "text": "Teleporter to 70."
+  },
+  {
+   "n": "72",
+   "x": 20,
+   "y": 22,
+   "text": "Teleporter to 82."
+  },
+  {
+   "n": "42",
+   "x": 22,
+   "y": 22,
+   "text": "East-wall text: \"Fight for your freedom.\""
+  },
+  {
+   "n": "74",
+   "x": 24,
+   "y": 22,
+   "text": "+3 short sword \"Slicer\"."
+  },
+  {
+   "n": "77",
+   "x": 26,
+   "y": 22,
+   "text": "+3 elven Bracers of Defense."
+  },
+  {
+   "n": "80",
+   "x": 28,
+   "y": 22,
+   "text": "A Ring of Wizardry."
+  },
+  {
+   "n": "56",
+   "x": 17,
+   "y": 23,
+   "text": "Alcove with a skeletal lord. Stepping in opens the door at 48. Mage scroll of Fear."
+  },
+  {
+   "n": "51B",
+   "x": 19,
+   "y": 23,
+   "text": "Stepping in opens the door at 45. A jewelled key."
+  },
+  {
+   "n": "44",
+   "x": 25,
+   "y": 23,
+   "text": "Alcove with a skeletal lord. Stepping in opens the door at 53. Banded armour."
+  },
+  {
+   "n": "47",
+   "x": 27,
+   "y": 23,
+   "text": "Alcove with a skeletal lord. Stepping in opens the door at 54. Three arrows."
+  },
+  {
+   "n": "55",
+   "x": 16,
+   "y": 25,
+   "text": "North-wall spider button opens the door to 57."
+  },
+  {
+   "n": "52",
+   "x": 18,
+   "y": 25,
+   "text": "Spider buttons: north opens the door to 56, south the door to 54."
+  },
+  {
+   "n": "51A",
+   "x": 21,
+   "y": 25,
+   "text": "Walled up until the button at 43. Spider buttons: north opens the door to 51B, south the door to 53."
+  },
+  {
+   "n": "46A",
+   "x": 23,
+   "y": 25,
+   "text": "Spider buttons, north and south: north opens the door to 44, south the door to 45."
+  },
+  {
+   "n": "46B",
+   "x": 26,
+   "y": 25,
+   "text": "Spider buttons, north and south: north opens the door to 47, south the door to 48."
+  },
+  {
+   "n": "49",
+   "x": 28,
+   "y": 25,
+   "text": "South-wall spider button opens the door to 50."
+  },
+  {
+   "n": "50",
+   "x": 30,
+   "y": 25,
+   "text": "Alcove with skeletal lords. Stepping in opens the door at 57. Mage scroll of Lightning Bolt."
+  },
+  {
+   "n": "43",
+   "x": 22,
+   "y": 26,
+   "text": "South-wall button reveals four passages: west, east, and two south."
+  },
+  {
+   "n": "54",
+   "x": 17,
+   "y": 27,
+   "text": "Alcove with a skeletal lord. Stepping in opens the door at 44. A drow key."
+  },
+  {
+   "n": "53",
+   "x": 19,
+   "y": 27,
+   "text": "Alcove with a skeletal lord. Stepping in opens the door at 44. Cleric scroll of Cure Light Wounds."
+  },
+  {
+   "n": "45",
+   "x": 25,
+   "y": 27,
+   "text": "Stepping in opens the door at 51B. A jewelled key here."
+  },
+  {
+   "n": "48",
+   "x": 27,
+   "y": 27,
+   "text": "Alcove with two skeletal lords. Stepping in opens the door at 56. A ruby key."
+  },
+  {
+   "n": "61",
+   "x": 16,
+   "y": 30,
+   "text": "South-wall silver spider keyhole: a jewelled key opens the west door."
+  },
+  {
+   "n": "60",
+   "x": 18,
+   "y": 30,
+   "text": "South-wall silver spider keyhole: a drow key opens the west door."
+  },
+  {
+   "n": "59",
+   "x": 20,
+   "y": 30,
+   "text": "South-wall silver spider keyhole: a drow key opens the west door."
+  },
+  {
+   "n": "58",
+   "x": 22,
+   "y": 30,
+   "text": "South-wall silver spider keyhole: a jewelled key opens the west door."
+  }
+ ]
+}

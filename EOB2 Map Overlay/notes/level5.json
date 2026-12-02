@@ -1,0 +1,128 @@
+{
+ "level": 5,
+ "name": "Temple Level 1",
+ "summary": "Finely carved, glossy stone. Darkmoon priests anywhere.",
+ "source": "Location numbers from the SSI clue book map (p.15-16); notes summarised in our own words. Coordinates matched to the game data.",
+ "notes": [
+  {
+   "n": "1",
+   "x": 14,
+   "y": 9,
+   "text": "Temple entrance. The door east leads back to the forest (location 10)."
+  },
+  {
+   "n": "2",
+   "x": 13,
+   "y": 8,
+   "text": "Two priests welcome you and swear nothing evil goes on here. Attack them and Ira at 3 won't appear; try the west door or smash windows and they shut the east door and attack. To meet Ira, let them greet you, go straight to 3, then fight. The priests must die before you can go on."
+  },
+  {
+   "n": "3",
+   "x": 13,
+   "y": 11,
+   "text": "Ira may be resting here: she tells you about her sister Calandra and leaves to find her."
+  },
+  {
+   "n": "4",
+   "x": 12,
+   "y": 8,
+   "text": "Seal of the Four Winds on the north wall. Blow the four horns from catacomb levels 1-4 while facing it (any order, any character) and it vanishes - the way to the silver tower."
+  },
+  {
+   "n": "5A",
+   "x": 10,
+   "y": 8,
+   "text": "Secret button in the west wall reveals a teleporter - to sublevel 2, 5B."
+  },
+  {
+   "n": "12",
+   "x": 10,
+   "y": 7,
+   "text": "Stairs up to temple level 2, location 1."
+  },
+  {
+   "n": "13",
+   "x": 10,
+   "y": 10,
+   "text": "Stairs down to catacomb level 1, location 1."
+  },
+  {
+   "n": "14",
+   "x": 13,
+   "y": 6,
+   "text": "Stairs up to silver tower level 1, location 1."
+  },
+  {
+   "n": "6",
+   "x": 3,
+   "y": 1,
+   "text": "Wall plaque: it will undo death, but only three times."
+  },
+  {
+   "n": "6",
+   "x": 3,
+   "y": 3,
+   "text": "Wall plaque: it will undo death, but only three times."
+  },
+  {
+   "n": "7",
+   "x": 2,
+   "y": 2,
+   "text": "Holy symbol on the wall: click it to raise dead or decomposed party members - three in all, then it goes dead."
+  },
+  {
+   "n": "5B",
+   "x": 3,
+   "y": 2,
+   "text": "You arrive here from 5A."
+  },
+  {
+   "n": "8A",
+   "x": 6,
+   "y": 1,
+   "text": "Teleporter to sublevel 3, 8B."
+  },
+  {
+   "n": "9",
+   "x": 6,
+   "y": 3,
+   "text": "Teleporter back to 5A."
+  },
+  {
+   "n": "10",
+   "x": 24,
+   "y": 2,
+   "text": "Teleporter to sublevel 2, 5B."
+  },
+  {
+   "n": "11",
+   "x": 24,
+   "y": 4,
+   "text": "Teleporter back to 5A."
+  },
+  {
+   "n": "6",
+   "x": 27,
+   "y": 2,
+   "text": "Wall plaque: it will undo death, but only three times."
+  },
+  {
+   "n": "6",
+   "x": 27,
+   "y": 4,
+   "text": "Wall plaque: it will undo death, but only three times."
+  },
+  {
+   "n": "8B",
+   "x": 27,
+   "y": 3,
+   "text": "You arrive here from 8A."
+  },
+  {
+   "n": "7",
+   "x": 28,
+   "y": 3,
+   "text": "Holy symbol on the wall: click it to raise dead or decomposed party members - three in all, then it goes dead."
+  }
+ ]
+}

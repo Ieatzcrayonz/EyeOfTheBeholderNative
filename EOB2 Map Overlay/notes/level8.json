@@ -1,0 +1,440 @@
+{
+ "level": 8,
+ "name": "Silver Tower Level 2",
+ "summary": "Glossy carved stone. Flying snakes and gas spores. Magic mouth riddles open the way to Dran.",
+ "source": "Location numbers from the SSI clue book map (p.35); notes summarised in our own words. Coordinates matched to the game data.",
+ "notes": [
+  {
+   "n": "1",
+   "x": 29,
+   "y": 30,
+   "text": "Stairs north down to silver tower level 1, location 51B."
+  },
+  {
+   "n": "2",
+   "x": 27,
+   "y": 30,
+   "text": "Stairs north up to location 3."
+  },
+  {
+   "n": "3",
+   "x": 22,
+   "y": 29,
+   "text": "Stairs south down to location 2."
+  },
+  {
+   "n": "4",
+   "x": 18,
+   "y": 28,
+   "text": "Plaque on the west wall: the way through three is two, not four."
+  },
+  {
+   "n": "5",
+   "x": 17,
+   "y": 25,
+   "text": "Plaques with \"I\" on the north and south walls."
+  },
+  {
+   "n": "6",
+   "x": 15,
+   "y": 25,
+   "text": "A fireball comes at you as you enter this room."
+  },
+  {
+   "n": "7",
+   "x": 19,
+   "y": 25,
+   "text": "Plaques with \"III\" on the north and south walls."
+  },
+  {
+   "n": "8",
+   "x": 21,
+   "y": 25,
+   "text": "A gas spore attacks when this door opens."
+  },
+  {
+   "n": "9",
+   "x": 18,
+   "y": 24,
+   "text": "Plaques with \"II\" on the west and east walls."
+  },
+  {
+   "n": "10",
+   "x": 18,
+   "y": 21,
+   "text": "Magic mouth in the north wall speaks - then move east or west fast, a fireball follows."
+  },
+  {
+   "n": "11",
+   "x": 22,
+   "y": 21,
+   "text": "A flying snake guards this corridor."
+  },
+  {
+   "n": "12",
+   "x": 12,
+   "y": 19,
+   "text": "The south door is stuck - force it."
+  },
+  {
+   "n": "13",
+   "x": 12,
+   "y": 23,
+   "text": "Two packs of rotten food (one is the answer at 38)."
+  },
+  {
+   "n": "14",
+   "x": 7,
+   "y": 19,
+   "text": "A flying snake guards this corridor."
+  },
+  {
+   "n": "15",
+   "x": 6,
+   "y": 24,
+   "text": "Four flying snakes; one drops a darkmoon key."
+  },
+  {
+   "n": "16",
+   "x": 5,
+   "y": 26,
+   "text": "An apparition sets you a test. Once you enter 17 or 18 this corridor is sealed."
+  },
+  {
+   "n": "17",
+   "x": 2,
+   "y": 29,
+   "text": "A bone key - the right choice: the apparition lets you out."
+  },
+  {
+   "n": "18",
+   "x": 8,
+   "y": 28,
+   "text": "The wrong choice: heavy damage and you're sent to 27 with a bone key at your feet."
+  },
+  {
+   "n": "19",
+   "x": 3,
+   "y": 21,
+   "text": "This door opens only when the magic mouth at 40 is satisfied."
+  },
+  {
+   "n": "20",
+   "x": 1,
+   "y": 21,
+   "text": "A red gem (the answer at 41)."
+  },
+  {
+   "n": "21",
+   "x": 4,
+   "y": 18,
+   "text": "A gas spore attacks when the door opens."
+  },
+  {
+   "n": "22",
+   "x": 3,
+   "y": 17,
+   "text": "A flying snake guards this room."
+  },
+  {
+   "n": "22",
+   "x": 5,
+   "y": 17,
+   "text": "A flying snake guards this room."
+  },
+  {
+   "n": "23",
+   "x": 4,
+   "y": 15,
+   "text": "Triangular niche in the north wall: five potions of cure poison and a cleric scroll of Raise Dead."
+  },
+  {
+   "n": "24",
+   "x": 6,
+   "y": 16,
+   "text": "Secret button on the east wall reveals a hidden room."
+  },
+  {
+   "n": "25",
+   "x": 10,
+   "y": 15,
+   "text": "Leather boots, banded armour +2, short sword +3 and the cursed polearm -2 \"Leech\"."
+  },
+  {
+   "n": "26",
+   "x": 23,
+   "y": 25,
+   "text": "Magic mouth in the west wall. A femur and a skull on the floor."
+  },
+  {
+   "n": "27",
+   "x": 26,
+   "y": 24,
+   "text": "Bone lock in the east wall: bone key opens the door."
+  },
+  {
+   "n": "28",
+   "x": 24,
+   "y": 18,
+   "text": "A gas spore guards the room - attacks when you come in."
+  },
+  {
+   "n": "28",
+   "x": 26,
+   "y": 18,
+   "text": "A gas spore guards the room - attacks when you come in."
+  },
+  {
+   "n": "28",
+   "x": 24,
+   "y": 19,
+   "text": "A gas spore guards the room - attacks when you come in."
+  },
+  {
+   "n": "28",
+   "x": 26,
+   "y": 19,
+   "text": "A gas spore guards the room - attacks when you come in."
+  },
+  {
+   "n": "29",
+   "x": 28,
+   "y": 16,
+   "text": "A flying snake guards the corridor; one of these drops a ring of adornment (does nothing)."
+  },
+  {
+   "n": "29",
+   "x": 28,
+   "y": 19,
+   "text": "A flying snake guards the corridor; one of these drops a ring of adornment (does nothing)."
+  },
+  {
+   "n": "30",
+   "x": 27,
+   "y": 11,
+   "text": "Darkmoon lock in the east wall: darkmoon key opens the door."
+  },
+  {
+   "n": "31",
+   "x": 26,
+   "y": 1,
+   "text": "A flying snake guards this room."
+  },
+  {
+   "n": "31",
+   "x": 28,
+   "y": 1,
+   "text": "A flying snake guards this room."
+  },
+  {
+   "n": "31",
+   "x": 25,
+   "y": 2,
+   "text": "A flying snake guards this room."
+  },
+  {
+   "n": "31",
+   "x": 29,
+   "y": 2,
+   "text": "A flying snake guards this room."
+  },
+  {
+   "n": "31",
+   "x": 27,
+   "y": 5,
+   "text": "A flying snake guards this room."
+  },
+  {
+   "n": "31",
+   "x": 27,
+   "y": 8,
+   "text": "A flying snake guards this room."
+  },
+  {
+   "n": "32",
+   "x": 27,
+   "y": 2,
+   "text": "Composite bow, five arrows +1, potion of extra healing and a partial map of silver tower level 3 (16A-16C)."
+  },
+  {
+   "n": "33",
+   "x": 20,
+   "y": 15,
+   "text": "The south wall is an illusion."
+  },
+  {
+   "n": "34",
+   "x": 20,
+   "y": 18,
+   "text": "Plaque in the south wall: greed may be your downfall - give what you need not."
+  },
+  {
+   "n": "35",
+   "x": 21,
+   "y": 18,
+   "text": "Triangular niche in the south wall turns any small item into a rock (not books, holy symbols, Khelben's coin, keys or the mantis idol)."
+  },
+  {
+   "n": "36A",
+   "x": 14,
+   "y": 14,
+   "text": "A warning to turn back - a trap."
+  },
+  {
+   "n": "36B",
+   "x": 12,
+   "y": 15,
+   "text": "A dying Darkmoon priest holds down a pressure plate. Kill him and the door shuts you in forever - leave him alone."
+  },
+  {
+   "n": "36C",
+   "x": 12,
+   "y": 16,
+   "text": "Three fire spheres, a helm, potion of healing, plate mail +2 - unobtainable if you want to finish (see 36B)."
+  },
+  {
+   "n": "37",
+   "x": 21,
+   "y": 10,
+   "text": "Darkmoon lock in the north wall: darkmoon key opens the door."
+  },
+  {
+   "n": "38",
+   "x": 18,
+   "y": 7,
+   "text": "Magic mouth riddle (all of 38-41 and 44-46 open the door at 47). Wants a pack of rotten food."
+  },
+  {
+   "n": "39",
+   "x": 18,
+   "y": 13,
+   "text": "Magic mouth riddle (all of 38-41 and 44-46 open the door at 47). Wants five rocks."
+  },
+  {
+   "n": "40",
+   "x": 14,
+   "y": 8,
+   "text": "Magic mouth riddle (all of 38-41 and 44-46 open the door at 47). Wants the mantis idol (silver tower level 1, location 32); it also opens the door at 19."
+  },
+  {
+   "n": "41",
+   "x": 14,
+   "y": 12,
+   "text": "Magic mouth riddle (all of 38-41 and 44-46 open the door at 47). Wants the red gem from 20."
+  },
+  {
+   "n": "42",
+   "x": 10,
+   "y": 7,
+   "text": "A carved stone mouth - just decoration."
+  },
+  {
+   "n": "43A",
+   "x": 10,
+   "y": 12,
+   "text": "Hack the west wall down: the east wall goes too and flying snakes from 43B and 43C attack."
+  },
+  {
+   "n": "43B",
+   "x": 8,
+   "y": 12,
+   "text": "Flying snake. A two-handed sword +3 or a mage scroll of Disintegrate on the floor."
+  },
+  {
+   "n": "43C",
+   "x": 12,
+   "y": 12,
+   "text": "Flying snake (see 43A)."
+  },
+  {
+   "n": "44",
+   "x": 10,
+   "y": 13,
+   "text": "Magic mouth riddle (all of 38-41 and 44-46 open the door at 47). Wants \"Hunger\" (silver tower level 1, 8) or \"Leech\" (25)."
+  },
+  {
+   "n": "45",
+   "x": 6,
+   "y": 8,
+   "text": "Magic mouth riddle (all of 38-41 and 44-46 open the door at 47). Wants any potion."
+  },
+  {
+   "n": "46",
+   "x": 6,
+   "y": 12,
+   "text": "Magic mouth riddle (all of 38-41 and 44-46 open the door at 47). Wants any scroll or parchment."
+  },
+  {
+   "n": "47",
+   "x": 6,
+   "y": 10,
+   "text": "Opens when all the mouths (38, 39, 40, 41, 44, 45, 46) are answered."
+  },
+  {
+   "n": "48",
+   "x": 3,
+   "y": 10,
+   "text": "Dran Draggore mockingly welcomes you to the temple and shuts the door at 47 behind you."
+  },
+  {
+   "n": "49",
+   "x": 1,
+   "y": 10,
+   "text": "Stairs up to silver tower level 3, location 1."
+  },
+  {
+   "n": "50A",
+   "x": 20,
+   "y": 5,
+   "text": "Secret button low on the north wall: turns off the invisible teleporter at 50B (otherwise the corridor seems endless)."
+  },
+  {
+   "n": "50B",
+   "x": 16,
+   "y": 5,
+   "text": "Invisible teleporter back to 50A until it's turned off."
+  },
+  {
+   "n": "51",
+   "x": 12,
+   "y": 4,
+   "text": "Spinner: you're turned 180 degrees - check the compass."
+  },
+  {
+   "n": "52",
+   "x": 10,
+   "y": 3,
+   "text": "A flying snake guards this room."
+  },
+  {
+   "n": "53",
+   "x": 6,
+   "y": 2,
+   "text": "A flying snake attacks when the door opens."
+  },
+  {
+   "n": "54",
+   "x": 4,
+   "y": 2,
+   "text": "A gas spore that never moves - kill it to reach the triangular niche in the west wall: a potion of vitality."
+  },
+  {
+   "n": "55",
+   "x": 16,
+   "y": 3,
+   "text": "A flying snake; drops a darkmoon key."
+  },
+  {
+   "n": "56",
+   "x": 12,
+   "y": 0,
+   "text": "A gas spore guards this room."
+  },
+  {
+   "n": "57",
+   "x": 17,
+   "y": 0,
+   "text": "Mage scroll of Disintegrate."
+  }
+ ]
+}

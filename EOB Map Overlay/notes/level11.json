@@ -1,0 +1,368 @@
+{
+ "level": 11,
+ "name": "Xanathar's Outer Sanctum, Lower Reaches",
+ "summary": "Mossy, slimy fitted stone. Mind flayers and xorn. The Celestial Stars rings 1-11, teleporter pairs 24-36.",
+ "source": "Location numbers from the SSI clue book map (p.26); notes summarised in our own words.",
+ "notes": [
+  {
+   "n": "14",
+   "x": 1,
+   "y": 1,
+   "text": "+3 banded armour and a +4 long sword \"Slasher\"."
+  },
+  {
+   "n": "38",
+   "x": 14,
+   "y": 3,
+   "text": "An ordinary door - no key needed."
+  },
+  {
+   "n": "35",
+   "x": 2,
+   "y": 4,
+   "text": "Teleports you to 26."
+  },
+  {
+   "n": "15",
+   "x": 12,
+   "y": 4,
+   "text": "A plain ring."
+  },
+  {
+   "n": "36",
+   "x": 1,
+   "y": 5,
+   "text": "Arrival from 32."
+  },
+  {
+   "n": "34",
+   "x": 3,
+   "y": 5,
+   "text": "Arrival from 30."
+  },
+  {
+   "n": "33",
+   "x": 2,
+   "y": 6,
+   "text": "Teleports you to 29."
+  },
+  {
+   "n": "37",
+   "x": 5,
+   "y": 6,
+   "text": "Luckstone Medallion and a cleric scroll of Raise Dead."
+  },
+  {
+   "n": "9",
+   "x": 14,
+   "y": 6,
+   "text": "\"Celestial Star of Navigation\" button/opening (see 3)."
+  },
+  {
+   "n": "31",
+   "x": 2,
+   "y": 8,
+   "text": "Arrival from 24."
+  },
+  {
+   "n": "5",
+   "x": 14,
+   "y": 8,
+   "text": "Text: \"Leave no stone unturned.\""
+  },
+  {
+   "n": "32",
+   "x": 1,
+   "y": 9,
+   "text": "Teleports you to 36."
+  },
+  {
+   "n": "30",
+   "x": 3,
+   "y": 9,
+   "text": "Teleports you to 34."
+  },
+  {
+   "n": "29",
+   "x": 2,
+   "y": 10,
+   "text": "Arrival from 33."
+  },
+  {
+   "n": "1",
+   "x": 14,
+   "y": 10,
+   "text": "Reached only by falling through the pit at level 10, location 41."
+  },
+  {
+   "n": "16",
+   "x": 6,
+   "y": 11,
+   "text": "An ordinary door - no key needed."
+  },
+  {
+   "n": "10",
+   "x": 9,
+   "y": 11,
+   "text": "A mossy rock."
+  },
+  {
+   "n": "7",
+   "x": 11,
+   "y": 11,
+   "text": "\"Celestial Star of Navigation\" button/opening (see 3)."
+  },
+  {
+   "n": "2",
+   "x": 13,
+   "y": 11,
+   "text": "West-wall text: \"Your fate lies in the stars.\""
+  },
+  {
+   "n": "3",
+   "x": 15,
+   "y": 11,
+   "text": "West-wall portal, key = stone holy symbol (blank brick): to level 7, location 67. Also part of the Celestial Stars of Navigation: three concentric rings (1-11) - the perimeter buttons turn a ring's opening 90 degrees clockwise. Line them up from the inner ring outwards, again for each section."
+  },
+  {
+   "n": "24",
+   "x": 2,
+   "y": 12,
+   "text": "Teleports you to 31."
+  },
+  {
+   "n": "23",
+   "x": 3,
+   "y": 8,
+   "text": "A Wand of Lightning Bolt. (The book prints 23 at (3,12); the game has the wand here.)"
+  },
+  {
+   "n": "4",
+   "x": 14,
+   "y": 12,
+   "text": "\"Celestial Star of Navigation\" button/opening (see 3)."
+  },
+  {
+   "n": "25",
+   "x": 2,
+   "y": 14,
+   "text": "Arrival from 28."
+  },
+  {
+   "n": "6",
+   "x": 14,
+   "y": 14,
+   "text": "\"Celestial Star of Navigation\" button/opening (see 3)."
+  },
+  {
+   "n": "43",
+   "x": 25,
+   "y": 1,
+   "text": "A mossy rock and a cleric scroll of Raise Dead."
+  },
+  {
+   "n": "42",
+   "x": 23,
+   "y": 2,
+   "text": "Three xorn."
+  },
+  {
+   "n": "44",
+   "x": 28,
+   "y": 2,
+   "text": "Seven xorn patrol the maze between 44 and 45."
+  },
+  {
+   "n": "39",
+   "x": 24,
+   "y": 9,
+   "text": "Levers all down the east wall of this hall: keep walking up and down pushing every lever up (some flip back) until all stay up - a Wand of Frost appears on the shelf at 40."
+  },
+  {
+   "n": "45",
+   "x": 28,
+   "y": 9,
+   "text": "Xorn patrol."
+  },
+  {
+   "n": "8",
+   "x": 19,
+   "y": 11,
+   "text": "\"Celestial Star of Navigation\" button/opening (see 3)."
+  },
+  {
+   "n": "49",
+   "x": 22,
+   "y": 11,
+   "text": "An ordinary door - no key needed."
+  },
+  {
+   "n": "48",
+   "x": 26,
+   "y": 15,
+   "text": "A drow key and the stone orb portal key."
+  },
+  {
+   "n": "47",
+   "x": 28,
+   "y": 15,
+   "text": "Secret button on the west wall opens a way west."
+  },
+  {
+   "n": "46",
+   "x": 30,
+   "y": 15,
+   "text": "South-wall text: \"Room of the Key.\""
+  },
+  {
+   "n": "26",
+   "x": 2,
+   "y": 16,
+   "text": "Arrival from 35."
+  },
+  {
+   "n": "11",
+   "x": 14,
+   "y": 16,
+   "text": "South-wall text: \"Alignment must be true.\""
+  },
+  {
+   "n": "27",
+   "x": 3,
+   "y": 17,
+   "text": "Mage scroll of Hold Monster."
+  },
+  {
+   "n": "28",
+   "x": 2,
+   "y": 18,
+   "text": "Teleports you to 25."
+  },
+  {
+   "n": "13",
+   "x": 9,
+   "y": 18,
+   "text": "South-wall keyhole: a drow key opens the west door."
+  },
+  {
+   "n": "12",
+   "x": 14,
+   "y": 19,
+   "text": "An ordinary door - no key needed."
+  },
+  {
+   "n": "17",
+   "x": 4,
+   "y": 22,
+   "text": "Secret button on the south wall opens a way south."
+  },
+  {
+   "n": "18",
+   "x": 3,
+   "y": 25,
+   "text": "South-wall keyhole: a drow key opens the south door. Two xorn."
+  },
+  {
+   "n": "19",
+   "x": 4,
+   "y": 27,
+   "text": "A mind flayer. South-wall portal, key = stone orb (blank brick): to level 12, location 1."
+  },
+  {
+   "n": "20",
+   "x": 9,
+   "y": 27,
+   "text": "Secret button on the west wall opens a way west."
+  },
+  {
+   "n": "21",
+   "x": 10,
+   "y": 28,
+   "text": "One mind flayer."
+  },
+  {
+   "n": "22",
+   "x": 14,
+   "y": 29,
+   "text": "One mind flayer."
+  },
+  {
+   "n": "41",
+   "x": 23,
+   "y": 16,
+   "text": "Cleric scroll of Cure Serious Wounds."
+  },
+  {
+   "n": "40",
+   "x": 24,
+   "y": 16,
+   "text": "South shelf: a dwarven Potion of Healing - take it to the dwarves on level 5 to wake their king. The Wand of Frost appears here once the levers at 39 are done."
+  },
+  {
+   "n": "50",
+   "x": 26,
+   "y": 17,
+   "text": "One mind flayer."
+  },
+  {
+   "n": "53",
+   "x": 30,
+   "y": 18,
+   "text": "One mind flayer."
+  },
+  {
+   "n": "51",
+   "x": 18,
+   "y": 21,
+   "text": "East-wall text: \"Chwat.\""
+  },
+  {
+   "n": "52",
+   "x": 22,
+   "y": 21,
+   "text": "Secret button on the west wall opens a way south. One xorn."
+  },
+  {
+   "n": "58",
+   "x": 27,
+   "y": 23,
+   "text": "One mind flayer."
+  },
+  {
+   "n": "57",
+   "x": 16,
+   "y": 24,
+   "text": "One mind flayer guards this room, and a drow key."
+  },
+  {
+   "n": "54",
+   "x": 30,
+   "y": 24,
+   "text": "One mind flayer."
+  },
+  {
+   "n": "55",
+   "x": 30,
+   "y": 25,
+   "text": "Secret button on the south wall opens a hidden way south."
+  },
+  {
+   "n": "60",
+   "x": 16,
+   "y": 27,
+   "text": "Bones of the mage Kirath, a spellbook, +2 Bracers of Defense, +2 Ring of Protection, +5 dagger \"Flicka\" and a Robe of Protection +5."
+  },
+  {
+   "n": "59",
+   "x": 17,
+   "y": 27,
+   "text": "One mind flayer, and a stone holy symbol."
+  },
+  {
+   "n": "56",
+   "x": 28,
+   "y": 30,
+   "text": "An Orb of Power."
+  }
+ ]
+}

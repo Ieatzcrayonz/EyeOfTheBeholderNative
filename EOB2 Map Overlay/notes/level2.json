@@ -1,0 +1,398 @@
+{
+ "level": 2,
+ "name": "Catacomb Level 2",
+ "summary": "Fitted stones, dead moss. Darkmoon priests and skeletal warriors. Calandra, Shorn and San-Raal can join here.",
+ "source": "Location numbers from the SSI clue book map (p.21); notes summarised in our own words. Coordinates matched to the game data.",
+ "notes": [
+  {
+   "n": "1",
+   "x": 10,
+   "y": 12,
+   "text": "Stairs up to catacomb level 1 sublevel 2, location 32."
+  },
+  {
+   "n": "2",
+   "x": 6,
+   "y": 13,
+   "text": "Keyhole in the north wall: grey key opens the west door."
+  },
+  {
+   "n": "3A",
+   "x": 3,
+   "y": 11,
+   "text": "Lever in the west wall sets off a fireball from 3C - step back after pulling it. When the fireball hits the wall a skull key appears in the niche at 3B."
+  },
+  {
+   "n": "3B",
+   "x": 3,
+   "y": 10,
+   "text": "Niche: the skull key appears here (see 3A)."
+  },
+  {
+   "n": "3C",
+   "x": 3,
+   "y": 8,
+   "text": "Fireball trap (see 3A)."
+  },
+  {
+   "n": "4",
+   "x": 3,
+   "y": 9,
+   "text": "Skull lock: skull key opens the north door."
+  },
+  {
+   "n": "5",
+   "x": 2,
+   "y": 4,
+   "text": "Walking in here opens the north door and four skeletal warriors from 6 charge."
+  },
+  {
+   "n": "6",
+   "x": 2,
+   "y": 2,
+   "text": "Four skeletal warriors lie in wait (see 5)."
+  },
+  {
+   "n": "7",
+   "x": 9,
+   "y": 7,
+   "text": "Walking in here opens the east door: three skeletal warriors and a Darkmoon priest attack."
+  },
+  {
+   "n": "8",
+   "x": 11,
+   "y": 7,
+   "text": "Three skeletal warriors and a Darkmoon priest; the priest drops a skull key."
+  },
+  {
+   "n": "9",
+   "x": 8,
+   "y": 7,
+   "text": "Skull lock in the west wall: skull key opens the north door."
+  },
+  {
+   "n": "10",
+   "x": 8,
+   "y": 5,
+   "text": "Three skeletal warriors and a Darkmoon priest on guard."
+  },
+  {
+   "n": "11",
+   "x": 9,
+   "y": 4,
+   "text": "Robe +1, dagger +2 and a skull key."
+  },
+  {
+   "n": "12",
+   "x": 8,
+   "y": 4,
+   "text": "Jammed door - force it open."
+  },
+  {
+   "n": "13",
+   "x": 5,
+   "y": 1,
+   "text": "Four skeletal warriors - they attack when you come in."
+  },
+  {
+   "n": "13",
+   "x": 11,
+   "y": 2,
+   "text": "Four skeletal warriors - they attack when you come in."
+  },
+  {
+   "n": "13",
+   "x": 10,
+   "y": 3,
+   "text": "Four skeletal warriors - they attack when you come in."
+  },
+  {
+   "n": "13",
+   "x": 11,
+   "y": 3,
+   "text": "Four skeletal warriors - they attack when you come in."
+  },
+  {
+   "n": "14",
+   "x": 12,
+   "y": 3,
+   "text": "Two skeletal warriors and two Darkmoon priests - they attack when you come in."
+  },
+  {
+   "n": "14A",
+   "x": 5,
+   "y": 2,
+   "text": "Two skeletal warriors and two Darkmoon priests. Scroll of Neutralize Poison on the floor."
+  },
+  {
+   "n": "15",
+   "x": 8,
+   "y": 1,
+   "text": "A pile: axe +2 \"The Bait\", short sword +2 \"Sting\", boots, helmet, two iron rations, two cleric scrolls of Cure Serious Wounds."
+  },
+  {
+   "n": "16",
+   "x": 13,
+   "y": 3,
+   "text": "Niche: a darkmoon key and a cleric scroll of Neutralize Poison."
+  },
+  {
+   "n": "17",
+   "x": 7,
+   "y": 15,
+   "text": "Secret button on the wall opens a passage west."
+  },
+  {
+   "n": "18",
+   "x": 2,
+   "y": 17,
+   "text": "Potion of vitality and a potion of cure poison."
+  },
+  {
+   "n": "19",
+   "x": 4,
+   "y": 18,
+   "text": "The south wall is an illusion."
+  },
+  {
+   "n": "20",
+   "x": 6,
+   "y": 20,
+   "text": "Button on the north wall raises/lowers the cell door to the south."
+  },
+  {
+   "n": "21",
+   "x": 7,
+   "y": 23,
+   "text": "A femur."
+  },
+  {
+   "n": "22",
+   "x": 7,
+   "y": 20,
+   "text": "Button on the south wall raises/lowers the cell door to the north."
+  },
+  {
+   "n": "23",
+   "x": 6,
+   "y": 18,
+   "text": "A skull."
+  },
+  {
+   "n": "24",
+   "x": 8,
+   "y": 20,
+   "text": "Button on the north wall raises/lowers the cell door to the south."
+  },
+  {
+   "n": "25",
+   "x": 9,
+   "y": 20,
+   "text": "Button on the south wall raises/lowers the cell door to the north."
+  },
+  {
+   "n": "26",
+   "x": 10,
+   "y": 20,
+   "text": "Button on the north wall raises/lowers the cell door to the south."
+  },
+  {
+   "n": "27",
+   "x": 9,
+   "y": 23,
+   "text": "Shorn Diergar, a dwarven cleric, is locked up here - he may ask to join."
+  },
+  {
+   "n": "28",
+   "x": 11,
+   "y": 20,
+   "text": "Button on the south wall raises/lowers the cell door to the north."
+  },
+  {
+   "n": "29",
+   "x": 12,
+   "y": 18,
+   "text": "The decomposed body of San-Raal, a drow mage. Raise him: a worthy companion."
+  },
+  {
+   "n": "30",
+   "x": 12,
+   "y": 20,
+   "text": "Button on the north wall raises/lowers the cell door to the south."
+  },
+  {
+   "n": "31",
+   "x": 14,
+   "y": 19,
+   "text": "Two Darkmoon priests guard the passage."
+  },
+  {
+   "n": "32",
+   "x": 16,
+   "y": 21,
+   "text": "Skull lock: skull key opens the south door."
+  },
+  {
+   "n": "33",
+   "x": 13,
+   "y": 25,
+   "text": "Two Darkmoon priests; they drop a holy symbol and a darkmoon key."
+  },
+  {
+   "n": "34",
+   "x": 12,
+   "y": 25,
+   "text": "Shield +1, plate mail +2, long sword +1, helm +1, iron ration, a mage spellbook and a skull key."
+  },
+  {
+   "n": "35",
+   "x": 14,
+   "y": 26,
+   "text": "Calandra, a female warrior, is chained to the wall. Free her and she asks to join."
+  },
+  {
+   "n": "36",
+   "x": 23,
+   "y": 24,
+   "text": "Two Darkmoon priests guard this room."
+  },
+  {
+   "n": "37",
+   "x": 22,
+   "y": 21,
+   "text": "Secret button on the north wall opens a passage beyond."
+  },
+  {
+   "n": "38",
+   "x": 23,
+   "y": 17,
+   "text": "The north wall is an illusion."
+  },
+  {
+   "n": "39",
+   "x": 23,
+   "y": 10,
+   "text": "Darkmoon lock in the north wall: darkmoon key opens its door."
+  },
+  {
+   "n": "39",
+   "x": 25,
+   "y": 13,
+   "text": "Darkmoon lock in the north wall: darkmoon key opens its door."
+  },
+  {
+   "n": "40",
+   "x": 16,
+   "y": 7,
+   "text": "Niches north and west. North: two potions of healing and a potion of speed. West: horn \"East Wind\" and a page from Wently Kelso's journal."
+  },
+  {
+   "n": "41",
+   "x": 25,
+   "y": 8,
+   "text": "Notes from Wently Kelso's journal."
+  },
+  {
+   "n": "42",
+   "x": 22,
+   "y": 6,
+   "text": "Blood on the floor. What happened to Wently?"
+  },
+  {
+   "n": "42",
+   "x": 22,
+   "y": 7,
+   "text": "Blood on the floor. What happened to Wently?"
+  },
+  {
+   "n": "43",
+   "x": 22,
+   "y": 5,
+   "text": "What is left of a letter from Wently to Dran."
+  },
+  {
+   "n": "44A",
+   "x": 21,
+   "y": 5,
+   "text": "Pressure plate: a fireball from 44B comes at you."
+  },
+  {
+   "n": "44B",
+   "x": 19,
+   "y": 5,
+   "text": "Fireball trap (see 44A)."
+  },
+  {
+   "n": "45A",
+   "x": 22,
+   "y": 4,
+   "text": "Pressure plate: a fireball from 45B comes at you."
+  },
+  {
+   "n": "45B",
+   "x": 22,
+   "y": 2,
+   "text": "Fireball trap (see 45A)."
+  },
+  {
+   "n": "45C",
+   "x": 22,
+   "y": 3,
+   "text": "The east wall is frail - bash it down: a rock and stairs down to catacomb level 3, location 1."
+  },
+  {
+   "n": "46A",
+   "x": 23,
+   "y": 5,
+   "text": "Pressure plate: a fireball from 46B comes at you."
+  },
+  {
+   "n": "46B",
+   "x": 25,
+   "y": 5,
+   "text": "Fireball trap (see 46A)."
+  },
+  {
+   "n": "49",
+   "x": 17,
+   "y": 16,
+   "text": "Stairs up to catacomb level 1, location 22."
+  },
+  {
+   "n": "50A",
+   "x": 15,
+   "y": 18,
+   "text": "You land here from the pit at catacomb level 1, 20B. Throw a rock or small item through the cell door to hit the button on the west wall at 50B - that raises the door."
+  },
+  {
+   "n": "50B",
+   "x": 17,
+   "y": 18,
+   "text": "The button that raises the cell door (see 50A)."
+  },
+  {
+   "n": "51",
+   "x": 17,
+   "y": 19,
+   "text": "Lock on the west wall with no key - a thief can pick it to open the east door."
+  },
+  {
+   "n": "52",
+   "x": 20,
+   "y": 19,
+   "text": "Mage scroll of Lightning Bolt and a skull."
+  },
+  {
+   "n": "47",
+   "x": 28,
+   "y": 1,
+   "text": "Stairs up to catacomb level 1 sublevel 3, location 33."
+  },
+  {
+   "n": "48",
+   "x": 29,
+   "y": 3,
+   "text": "Stairs down to catacomb level 3 sublevel 1, location 39."
+  }
+ ]
+}

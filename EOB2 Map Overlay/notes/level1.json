@@ -1,0 +1,368 @@
+{
+ "level": 1,
+ "name": "Catacomb Level 1",
+ "summary": "Large fitted stones, dead moss. Temple Darkmoon guards.",
+ "source": "Location numbers from the SSI clue book map (p.17); notes summarised in our own words. Coordinates matched to the game data. F5-F7: the forest's sublevel 1 (p.14).",
+ "notes": [
+  {
+   "n": "1",
+   "x": 10,
+   "y": 12,
+   "text": "Stairs up to temple level 1, location 13."
+  },
+  {
+   "n": "2",
+   "x": 6,
+   "y": 13,
+   "text": "A rock."
+  },
+  {
+   "n": "2",
+   "x": 11,
+   "y": 15,
+   "text": "A rock."
+  },
+  {
+   "n": "2",
+   "x": 22,
+   "y": 6,
+   "text": "A rock."
+  },
+  {
+   "n": "2",
+   "x": 22,
+   "y": 9,
+   "text": "A rock."
+  },
+  {
+   "n": "2",
+   "x": 21,
+   "y": 11,
+   "text": "A rock."
+  },
+  {
+   "n": "3",
+   "x": 9,
+   "y": 15,
+   "text": "Two rocks."
+  },
+  {
+   "n": "3",
+   "x": 14,
+   "y": 13,
+   "text": "Two rocks."
+  },
+  {
+   "n": "4",
+   "x": 6,
+   "y": 10,
+   "text": "Pressure plate: any weight opens the north door, once - it stays open."
+  },
+  {
+   "n": "5",
+   "x": 4,
+   "y": 7,
+   "text": "Two Darkmoon guards; one drops a grey key."
+  },
+  {
+   "n": "6",
+   "x": 4,
+   "y": 5,
+   "text": "Lever: opens the north door."
+  },
+  {
+   "n": "7",
+   "x": 4,
+   "y": 2,
+   "text": "Wall niche (two of them hold iron rations). A Darkmoon guard attacks when the door opens."
+  },
+  {
+   "n": "7",
+   "x": 4,
+   "y": 3,
+   "text": "Wall niche (two of them hold iron rations). A Darkmoon guard attacks when the door opens."
+  },
+  {
+   "n": "7",
+   "x": 5,
+   "y": 3,
+   "text": "Wall niche (two of them hold iron rations). A Darkmoon guard attacks when the door opens."
+  },
+  {
+   "n": "8",
+   "x": 5,
+   "y": 2,
+   "text": "Frail iron-bound barrel: hack it apart, sometimes rations inside."
+  },
+  {
+   "n": "8",
+   "x": 15,
+   "y": 1,
+   "text": "Frail iron-bound barrel: hack it apart, sometimes rations inside."
+  },
+  {
+   "n": "8",
+   "x": 14,
+   "y": 2,
+   "text": "Frail iron-bound barrel: hack it apart, sometimes rations inside."
+  },
+  {
+   "n": "8",
+   "x": 15,
+   "y": 2,
+   "text": "Frail iron-bound barrel: hack it apart, sometimes rations inside."
+  },
+  {
+   "n": "8A",
+   "x": 16,
+   "y": 2,
+   "text": "This barrel holds 3 pouches of magic dust - cures being turned to stone by a medusa or basilisk."
+  },
+  {
+   "n": "9",
+   "x": 11,
+   "y": 8,
+   "text": "Pressure plate opens the east door - keep weight on it to hold it open."
+  },
+  {
+   "n": "10",
+   "x": 14,
+   "y": 9,
+   "text": "Niche with a grey key."
+  },
+  {
+   "n": "11",
+   "x": 15,
+   "y": 9,
+   "text": "Keyhole: grey key opens the south door."
+  },
+  {
+   "n": "12",
+   "x": 14,
+   "y": 11,
+   "text": "Insal the halfling thief is locked up here and asks to join. If he does, he steals some items and runs off the first time you rest."
+  },
+  {
+   "n": "13",
+   "x": 15,
+   "y": 3,
+   "text": "A Darkmoon guard patrols here."
+  },
+  {
+   "n": "14",
+   "x": 15,
+   "y": 5,
+   "text": "Secret button in the east wall: stairs down to sublevel 1, location 15."
+  },
+  {
+   "n": "18",
+   "x": 11,
+   "y": 14,
+   "text": "Keyhole: grey key opens the north door."
+  },
+  {
+   "n": "19",
+   "x": 13,
+   "y": 13,
+   "text": "Two temple guards."
+  },
+  {
+   "n": "20A",
+   "x": 14,
+   "y": 16,
+   "text": "Lever: closes the pit at 20B."
+  },
+  {
+   "n": "20B",
+   "x": 14,
+   "y": 17,
+   "text": "Pit down to catacomb level 2 sublevel 1, location 50A."
+  },
+  {
+   "n": "20C",
+   "x": 15,
+   "y": 17,
+   "text": "Stepping here opens the pit at 20B and the east door - four temple guards wait behind it (two drop grey keys)."
+  },
+  {
+   "n": "20D",
+   "x": 18,
+   "y": 17,
+   "text": "Lever: closes the pit at 20B."
+  },
+  {
+   "n": "21",
+   "x": 18,
+   "y": 18,
+   "text": "Secret button on the east wall opens a passage east."
+  },
+  {
+   "n": "22",
+   "x": 17,
+   "y": 14,
+   "text": "Stairs down to catacomb level 2 sublevel 1, location 49."
+  },
+  {
+   "n": "23",
+   "x": 11,
+   "y": 17,
+   "text": "Keyhole: grey key opens the south door."
+  },
+  {
+   "n": "24",
+   "x": 6,
+   "y": 17,
+   "text": "South keyhole: grey key opens the south door. The north keyhole has no key - pick it with a thief, or step on 28."
+  },
+  {
+   "n": "25",
+   "x": 6,
+   "y": 20,
+   "text": "Four temple guards."
+  },
+  {
+   "n": "25",
+   "x": 10,
+   "y": 20,
+   "text": "Four temple guards."
+  },
+  {
+   "n": "26",
+   "x": 10,
+   "y": 22,
+   "text": "Water basin in the south wall holds a dagger +1."
+  },
+  {
+   "n": "27",
+   "x": 5,
+   "y": 22,
+   "text": "Horn \"North Wind\" (one of the four for the Seal of the Four Winds) and a scroll of orders for the temple guards."
+  },
+  {
+   "n": "28",
+   "x": 4,
+   "y": 17,
+   "text": "Stepping here opens the north door at 24."
+  },
+  {
+   "n": "29",
+   "x": 6,
+   "y": 15,
+   "text": "Two temple guards; one drops a grey key."
+  },
+  {
+   "n": "30",
+   "x": 3,
+   "y": 14,
+   "text": "Stairs down to sublevel 2, location 31."
+  },
+  {
+   "n": "15",
+   "x": 20,
+   "y": 5,
+   "text": "Stairs back up to location 14."
+  },
+  {
+   "n": "16A",
+   "x": 28,
+   "y": 5,
+   "text": "A giant spider appears here when you step on 16B."
+  },
+  {
+   "n": "16A",
+   "x": 28,
+   "y": 9,
+   "text": "A giant spider appears here when you step on 16B."
+  },
+  {
+   "n": "16B",
+   "x": 29,
+   "y": 7,
+   "text": "Stepping here brings giant spiders to both 16A."
+  },
+  {
+   "n": "17",
+   "x": 23,
+   "y": 11,
+   "text": "Elf remains crumble to dust when touched. Underneath: cleric scroll of Neutralize Poison, mage scroll of Magic Missile, copper key, and a partial map of this level."
+  },
+  {
+   "n": "35",
+   "x": 20,
+   "y": 1,
+   "text": "Stairs down to sublevel 3, location 34."
+  },
+  {
+   "n": "36",
+   "x": 18,
+   "y": 1,
+   "text": "Cursed mace -2 \"Thumper\", long sword -3 and dagger -2 \"Yargon\" - only Remove Curse lets you drop them."
+  },
+  {
+   "n": "37A",
+   "x": 21,
+   "y": 3,
+   "text": "A large spider appears here when the secret passage at 37B is entered."
+  },
+  {
+   "n": "37A",
+   "x": 22,
+   "y": 7,
+   "text": "A large spider appears here (see 37B)."
+  },
+  {
+   "n": "37A",
+   "x": 24,
+   "y": 7,
+   "text": "A large spider appears here (see 37B)."
+  },
+  {
+   "n": "37B",
+   "x": 27,
+   "y": 3,
+   "text": "A darkmoon key in the south-wall lock opens a secret passage."
+  },
+  {
+   "n": "31",
+   "x": 3,
+   "y": 28,
+   "text": "Stairs up to location 30. Secret button in the east wall: a niche with a sling and a cleric scroll of Raise Dead."
+  },
+  {
+   "n": "32",
+   "x": 10,
+   "y": 26,
+   "text": "Stairs down to catacomb level 2, location 1."
+  },
+  {
+   "n": "34",
+   "x": 24,
+   "y": 1,
+   "text": "Stairs up to sublevel 1, location 35."
+  },
+  {
+   "n": "33",
+   "x": 26,
+   "y": 1,
+   "text": "Stairs down to catacomb level 2 sublevel 2, location 47."
+  },
+  {
+   "n": "F5",
+   "x": 29,
+   "y": 15,
+   "text": "Forest sublevel: stairs back up to the forest, location 4."
+  },
+  {
+   "n": "F6",
+   "x": 23,
+   "y": 15,
+   "text": "Forest sublevel: leather armour +2 with some rotten food."
+  },
+  {
+   "n": "F7",
+   "x": 22,
+   "y": 15,
+   "text": "Forest sublevel: mage scroll of Blur."
+  }
+ ]
+}

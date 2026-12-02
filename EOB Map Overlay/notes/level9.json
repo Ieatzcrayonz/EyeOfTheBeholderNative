@@ -1,0 +1,614 @@
+{
+ "level": 9,
+ "name": "Lower Reaches of the Drow",
+ "summary": "Purple bloodstone and onyx. Rust monsters and displacer beasts. Hall of Thieves, the Donate plates 39-42, gem/key shelves.",
+ "source": "Location numbers from the SSI clue book map (p.24); notes summarised in our own words.",
+ "notes": [
+  {
+   "n": "52B",
+   "x": 3,
+   "y": 1,
+   "text": "South-wall spider keyhole: a drow key opens the west door."
+  },
+  {
+   "n": "52A",
+   "x": 5,
+   "y": 1,
+   "text": "South-wall spider keyhole: a drow key opens the west door."
+  },
+  {
+   "n": "50",
+   "x": 10,
+   "y": 1,
+   "text": "Displacer beasts guard this area."
+  },
+  {
+   "n": "49",
+   "x": 12,
+   "y": 3,
+   "text": "Cleric scroll of Detect Magic."
+  },
+  {
+   "n": "48",
+   "x": 12,
+   "y": 4,
+   "text": "One displacer beast."
+  },
+  {
+   "n": "51",
+   "x": 3,
+   "y": 5,
+   "text": "Two rust monsters wander here."
+  },
+  {
+   "n": "44",
+   "x": 15,
+   "y": 6,
+   "text": "A poison potion - do NOT drink it."
+  },
+  {
+   "n": "46",
+   "x": 7,
+   "y": 7,
+   "text": "One displacer beast."
+  },
+  {
+   "n": "45",
+   "x": 10,
+   "y": 7,
+   "text": "One displacer beast guards each of these rooms."
+  },
+  {
+   "n": "45",
+   "x": 13,
+   "y": 7,
+   "text": "One displacer beast guards each of these rooms."
+  },
+  {
+   "n": "53",
+   "x": 3,
+   "y": 8,
+   "text": "One rust monster wanders here."
+  },
+  {
+   "n": "55",
+   "x": 8,
+   "y": 11,
+   "text": "Plate sets off dart traps from the illusory walls."
+  },
+  {
+   "n": "56",
+   "x": 10,
+   "y": 11,
+   "text": "Plate sets off dart traps from the illusory walls."
+  },
+  {
+   "n": "57",
+   "x": 11,
+   "y": 11,
+   "text": "Bones of the fighter Beorham and his gear: dagger, shield, plate mail, helmet, holy symbol and the ancient +5 long sword \"Severious\"."
+  },
+  {
+   "n": "58",
+   "x": 14,
+   "y": 11,
+   "text": "Plate sets off dart traps from the illusory walls."
+  },
+  {
+   "n": "59",
+   "x": 15,
+   "y": 11,
+   "text": "The wall to the south is an illusion."
+  },
+  {
+   "n": "54",
+   "x": 5,
+   "y": 12,
+   "text": "Text: \"The cunning and agile shall survive.\" Run east down the hall to dodge the dart traps in the illusory walls north and south."
+  },
+  {
+   "n": "76",
+   "x": 1,
+   "y": 13,
+   "text": "Stairs down to level 10, location 47. (The book draws these one square lower than the game.)"
+  },
+  {
+   "n": "61",
+   "x": 12,
+   "y": 14,
+   "text": "West-wall text: \"Drow word for button.\""
+  },
+  {
+   "n": "60",
+   "x": 14,
+   "y": 14,
+   "text": "An uncharged Magic Missile gauntlet in the south wall."
+  },
+  {
+   "n": "75",
+   "x": 3,
+   "y": 15,
+   "text": "Throw an item through the north wall and the west wall vanishes; then throw one at the plate revealed to the west to clear the wall at 69. Pits west and south."
+  },
+  {
+   "n": "D",
+   "x": 7,
+   "y": 15,
+   "text": "Magic Missile gauntlet (fired from 66)."
+  },
+  {
+   "n": "66",
+   "x": 9,
+   "y": 15,
+   "text": "North-wall spider button fires the gauntlet at D. A drow key."
+  },
+  {
+   "n": "A",
+   "x": 11,
+   "y": 15,
+   "text": "Magic Missile gauntlet (fired from 63)."
+  },
+  {
+   "n": "62",
+   "x": 12,
+   "y": 15,
+   "text": "Plate fires a Magic Missile from the area to the west."
+  },
+  {
+   "n": "47",
+   "x": 16,
+   "y": 4,
+   "text": "One displacer beast."
+  },
+  {
+   "n": "38",
+   "x": 21,
+   "y": 4,
+   "text": "Stairs up to level 8, location 59."
+  },
+  {
+   "n": "30",
+   "x": 27,
+   "y": 4,
+   "text": "Gem carving on the east wall: a glowing rock opens the east door."
+  },
+  {
+   "n": "32",
+   "x": 30,
+   "y": 2,
+   "text": "A drow key."
+  },
+  {
+   "n": "31",
+   "x": 29,
+   "y": 3,
+   "text": "Two displacer beasts."
+  },
+  {
+   "n": "39",
+   "x": 21,
+   "y": 6,
+   "text": "West/east-wall text above a plate: \"Donate sword.\" Put any sword here - with the right items on all four plates (39-42) the south door at 43 opens."
+  },
+  {
+   "n": "40",
+   "x": 23,
+   "y": 6,
+   "text": "West/east-wall text above a plate: \"Donate armor.\" Put any armour here - with the right items on all four plates (39-42) the south door at 43 opens."
+  },
+  {
+   "n": "29",
+   "x": 25,
+   "y": 6,
+   "text": "West-wall text: \"Hall of Thieves.\""
+  },
+  {
+   "n": "28",
+   "x": 25,
+   "y": 7,
+   "text": "Hall of Thieves: walking past the west-wall shelves leaves some of your items on them. Stop it with the plate at 26."
+  },
+  {
+   "n": "41",
+   "x": 21,
+   "y": 8,
+   "text": "West/east-wall text above a plate: \"Donate food.\" Put rations here - with the right items on all four plates (39-42) the south door at 43 opens."
+  },
+  {
+   "n": "42",
+   "x": 23,
+   "y": 8,
+   "text": "West/east-wall text above a plate: \"Donate missile.\" Put a rock or arrow here - with the right items on all four plates (39-42) the south door at 43 opens."
+  },
+  {
+   "n": "33",
+   "x": 27,
+   "y": 8,
+   "text": "Gem carving on the east wall: a glowing rock opens the east door."
+  },
+  {
+   "n": "34",
+   "x": 30,
+   "y": 8,
+   "text": "Mage scroll of Stoneskin."
+  },
+  {
+   "n": "43",
+   "x": 22,
+   "y": 10,
+   "text": "Door opens once the four plates 39-42 hold their items. Two displacer beasts."
+  },
+  {
+   "n": "35",
+   "x": 29,
+   "y": 10,
+   "text": "East-wall text: \"Watch your head.\" Pits in the ceiling."
+  },
+  {
+   "n": "27",
+   "x": 25,
+   "y": 12,
+   "text": "South-wall text: \"Thank you\" or \"You forgot something.\""
+  },
+  {
+   "n": "26",
+   "x": 26,
+   "y": 12,
+   "text": "Plate switches off the Hall of Thieves at 28."
+  },
+  {
+   "n": "36",
+   "x": 29,
+   "y": 12,
+   "text": "Step here and a glowing rock flies in from the east. Step on 37 for a second one."
+  },
+  {
+   "n": "3",
+   "x": 17,
+   "y": 13,
+   "text": "Stairs up to level 8, location 13."
+  },
+  {
+   "n": "4",
+   "x": 22,
+   "y": 13,
+   "text": "East-wall keyhole: a drow key opens the south door."
+  },
+  {
+   "n": "37",
+   "x": 29,
+   "y": 13,
+   "text": "Step here and a glowing rock flies from the east, landing at 36."
+  },
+  {
+   "n": "25",
+   "x": 25,
+   "y": 14,
+   "text": "Three arrows."
+  },
+  {
+   "n": "2",
+   "x": 16,
+   "y": 15,
+   "text": "West-wall spider keyhole: a jewelled key opens the north door."
+  },
+  {
+   "n": "93",
+   "x": 1,
+   "y": 16,
+   "text": "Plate that opens 69."
+  },
+  {
+   "n": "F",
+   "x": 7,
+   "y": 16,
+   "text": "Magic Missile gauntlet (fired from 67)."
+  },
+  {
+   "n": "63",
+   "x": 11,
+   "y": 16,
+   "text": "East-wall spider button fires the Magic Missile gauntlet at A."
+  },
+  {
+   "n": "74",
+   "x": 2,
+   "y": 17,
+   "text": "Five darts and a cleric scroll of Dispel Magic."
+  },
+  {
+   "n": "67",
+   "x": 7,
+   "y": 17,
+   "text": "West-wall spider button fires the gauntlet at F."
+  },
+  {
+   "n": "B",
+   "x": 11,
+   "y": 17,
+   "text": "Magic Missile gauntlet (fired from 64)."
+  },
+  {
+   "n": "E",
+   "x": 7,
+   "y": 18,
+   "text": "Magic Missile gauntlet (fired from 68)."
+  },
+  {
+   "n": "64",
+   "x": 11,
+   "y": 18,
+   "text": "East-wall spider button fires the gauntlet at B."
+  },
+  {
+   "n": "71",
+   "x": 2,
+   "y": 19,
+   "text": "The wall to the north is an illusion."
+  },
+  {
+   "n": "69",
+   "x": 5,
+   "y": 19,
+   "text": "The west wall vanishes after doing the throws at 75."
+  },
+  {
+   "n": "68",
+   "x": 7,
+   "y": 19,
+   "text": "Plate fires the gauntlet at E; the spider button to the south fires one too. East-wall spider keyhole: a drow key opens the west door."
+  },
+  {
+   "n": "C",
+   "x": 9,
+   "y": 19,
+   "text": "Magic Missile gauntlet (fired from 65)."
+  },
+  {
+   "n": "65",
+   "x": 11,
+   "y": 19,
+   "text": "South-wall spider button fires the gauntlet at C."
+  },
+  {
+   "n": "90",
+   "x": 13,
+   "y": 19,
+   "text": "Cleric scroll of Flame Blade."
+  },
+  {
+   "n": "73",
+   "x": 1,
+   "y": 20,
+   "text": "Cleric scroll of Protection from Evil 10'."
+  },
+  {
+   "n": "72",
+   "x": 2,
+   "y": 20,
+   "text": "Nothing here."
+  },
+  {
+   "n": "89",
+   "x": 14,
+   "y": 20,
+   "text": "The wall to the north is an illusion. Mage scroll of Armor."
+  },
+  {
+   "n": "79",
+   "x": 12,
+   "y": 21,
+   "text": "Cleric scroll of Raise Dead."
+  },
+  {
+   "n": "70",
+   "x": 3,
+   "y": 22,
+   "text": "Reached only by falling through the pit at level 8, location 40. Potion of Extra Healing."
+  },
+  {
+   "n": "88",
+   "x": 14,
+   "y": 23,
+   "text": "A spear."
+  },
+  {
+   "n": "78",
+   "x": 9,
+   "y": 24,
+   "text": "Secret button on the south wall opens the way north."
+  },
+  {
+   "n": "77",
+   "x": 7,
+   "y": 26,
+   "text": "Stairs down to level 10, location 33 (the book's text says 58)."
+  },
+  {
+   "n": "84",
+   "x": 7,
+   "y": 28,
+   "text": "Stairs down to level 10, location 1."
+  },
+  {
+   "n": "85",
+   "x": 8,
+   "y": 28,
+   "text": "Cleric scroll of Raise Dead."
+  },
+  {
+   "n": "80",
+   "x": 12,
+   "y": 29,
+   "text": "One rust monster wanders here."
+  },
+  {
+   "n": "1",
+   "x": 17,
+   "y": 16,
+   "text": "Stairs up to level 8, location 7."
+  },
+  {
+   "n": "24",
+   "x": 25,
+   "y": 16,
+   "text": "Plate closes/opens the door. Two displacer beasts inside."
+  },
+  {
+   "n": "23",
+   "x": 29,
+   "y": 16,
+   "text": "This door opens only from this side."
+  },
+  {
+   "n": "5",
+   "x": 19,
+   "y": 17,
+   "text": "West-wall text: \"One key for one gem.\""
+  },
+  {
+   "n": "91",
+   "x": 16,
+   "y": 18,
+   "text": "One displacer beast in this alcove."
+  },
+  {
+   "n": "6",
+   "x": 19,
+   "y": 18,
+   "text": "Shelf in the west wall: put a gem in, press the spider button at 7, and a jewelled key appears - one per gem."
+  },
+  {
+   "n": "8",
+   "x": 22,
+   "y": 18,
+   "text": "East-wall text: \"It is written, the key lies on the other side.\""
+  },
+  {
+   "n": "7",
+   "x": 19,
+   "y": 19,
+   "text": "Spider button on the west wall (see 6)."
+  },
+  {
+   "n": "21",
+   "x": 29,
+   "y": 18,
+   "text": "Mage scroll of Invisibility."
+  },
+  {
+   "n": "22",
+   "x": 30,
+   "y": 18,
+   "text": "The wall to the south is an illusion."
+  },
+  {
+   "n": "9",
+   "x": 22,
+   "y": 20,
+   "text": "East-wall spider keyhole: a jewelled key opens the south door."
+  },
+  {
+   "n": "14",
+   "x": 24,
+   "y": 20,
+   "text": "A +3 drow shield."
+  },
+  {
+   "n": "13",
+   "x": 26,
+   "y": 20,
+   "text": "The wall to the west is an illusion."
+  },
+  {
+   "n": "11",
+   "x": 28,
+   "y": 20,
+   "text": "East-wall portal, key = stone dagger (blank brick): to level 7, location 65."
+  },
+  {
+   "n": "12",
+   "x": 28,
+   "y": 21,
+   "text": "Drow boots."
+  },
+  {
+   "n": "86",
+   "x": 20,
+   "y": 22,
+   "text": "Stairs up to level 8, location 10."
+  },
+  {
+   "n": "87",
+   "x": 20,
+   "y": 23,
+   "text": "South-wall text: \"Storage.\""
+  },
+  {
+   "n": "10",
+   "x": 23,
+   "y": 23,
+   "text": "Stairs up to level 8, location 21."
+  },
+  {
+   "n": "92",
+   "x": 22,
+   "y": 25,
+   "text": "This door opens with a button on the other side."
+  },
+  {
+   "n": "18",
+   "x": 24,
+   "y": 25,
+   "text": "Text: \"Oracle of Devouring.\""
+  },
+  {
+   "n": "81",
+   "x": 20,
+   "y": 26,
+   "text": "A Wand of Fireballs."
+  },
+  {
+   "n": "17",
+   "x": 24,
+   "y": 26,
+   "text": "West-wall shelf: put an Orb of Power (levels 11/12) on it and the party's magic items are identified - the Orb is used up."
+  },
+  {
+   "n": "16",
+   "x": 25,
+   "y": 26,
+   "text": "One displacer beast."
+  },
+  {
+   "n": "15",
+   "x": 29,
+   "y": 26,
+   "text": "One displacer beast."
+  },
+  {
+   "n": "82",
+   "x": 19,
+   "y": 28,
+   "text": "West-wall spider button: with an item on the shelf at 83 it's devoured and the way north opens."
+  },
+  {
+   "n": "83",
+   "x": 19,
+   "y": 29,
+   "text": "Empty shelf on the west wall."
+  },
+  {
+   "n": "20",
+   "x": 30,
+   "y": 29,
+   "text": "Chain mail."
+  },
+  {
+   "n": "19",
+   "x": 27,
+   "y": 30,
+   "text": "The wall to the east is an illusion."
+  }
+ ]
+}
